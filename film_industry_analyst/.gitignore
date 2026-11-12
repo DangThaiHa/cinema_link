@@ -1,0 +1,7 @@
+data/raw/
+data/processed/docs.jsonl
+neo4j_data/
+arangodb_data/
+__pycache__/
+*.pyc
+.env

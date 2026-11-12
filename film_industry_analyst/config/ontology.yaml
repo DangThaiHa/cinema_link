@@ -1,0 +1,19 @@
+# Ontology của mạng: 7 loại nút, 15 loại quan hệ có ràng buộc kiểu (head -> tail)
+node_types: [PERSON, FILM, STUDIO, PLATFORM, AGENCY, AWARD, FRANCHISE]
+
+relations:
+  STARRED_IN:        {head: [PERSON],       tail: [FILM],             directed: true,  desc: "Diễn viên đóng phim/series"}
+  DIRECTED:          {head: [PERSON],       tail: [FILM],             directed: true,  desc: "Đạo diễn phim/series"}
+  WROTE:             {head: [PERSON],       tail: [FILM],             directed: true,  desc: "Biên kịch phim"}
+  PRODUCED_BY:       {head: [FILM],         tail: [STUDIO, PLATFORM], directed: true,  desc: "Phim do hãng hoặc nền tảng (phim gốc Netflix...) sản xuất/đầu tư"}
+  DISTRIBUTED_BY:    {head: [FILM],         tail: [STUDIO, PLATFORM], directed: true,  desc: "Phim phát hành rạp/streaming bởi hãng hoặc nền tảng"}
+  SIGNED_WITH:       {head: [PERSON],       tail: [STUDIO, PLATFORM, AGENCY], directed: true,  desc: "Ngôi sao/đạo diễn ký hợp đồng (bom tấn, overall deal) với hãng, nền tảng hoặc đại diện"}
+  REPLACED_BY:       {head: [PERSON],       tail: [PERSON],           directed: true,  desc: "Diễn viên bị thay thế bởi diễn viên khác (có thể do bê bối)"}
+  BOX_OFFICE_RIVAL:  {head: [FILM],         tail: [FILM],             directed: false, desc: "Hai phim cạnh tranh phòng vé (cùng ngày/tuần chiếu)"}
+  WON_AWARD:         {head: [PERSON, FILM], tail: [AWARD],            directed: true,  desc: "Đoạt giải tại liên hoan phim/lễ trao giải"}
+  NOMINATED_FOR:     {head: [PERSON, FILM], tail: [AWARD],            directed: true,  desc: "Được đề cử giải"}
+  PART_OF_FRANCHISE: {head: [FILM],         tail: [FRANCHISE],        directed: true,  desc: "Phim thuộc thương hiệu/vũ trụ điện ảnh (MCU, DCU, ...)"}
+  OWNED_BY:          {head: [STUDIO, PLATFORM], tail: [STUDIO, PLATFORM], directed: true,  desc: "Hãng phim thuộc sở hữu / bị mua lại bởi hãng khác"}
+  CO_MENTIONED_WITH: {head: [PERSON],       tail: [PERSON],           directed: false, desc: "Hai người được nêu tên cùng câu trong bài; chỉ là đồng xuất hiện trên báo, không khẳng định họ hợp tác"}
+  CO_STARRED_WITH:   {head: [PERSON],       tail: [PERSON],           directed: false, desc: "Hai diễn viên được nêu trong cùng câu dàn diễn viên của cùng một phim"}
+  JOINS_FRANCHISE:  {head: [PERSON],       tail: [FRANCHISE],        directed: true,  desc: "Người được bài báo xác nhận tham gia một thương hiệu/vũ trụ phim"}

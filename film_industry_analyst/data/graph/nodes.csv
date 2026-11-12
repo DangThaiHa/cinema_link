@@ -1,0 +1,1716 @@
+﻿id,name,type,aliases,n_docs,degree
+film:also,Also,FILM,,18,101
+film:it,It,FILM,,38,79
+film:the,The,FILM,the,33,75
+person:ego-nwodim,Ego Nwodim,PERSON,,3,68
+person:alex-borstein,Alex Borstein,PERSON,,1,48
+person:dan-mintz,Dan Mintz,PERSON,,1,48
+person:alanis-morissette,Alanis Morissette,PERSON,,1,48
+person:amy-poehler,Amy Poehler,PERSON,,1,48
+person:kadiff-kirwan,Kadiff Kirwan,PERSON,,2,40
+person:jr,Jr.,PERSON,Jr,3,37
+person:eric-andre,Eric Andre,PERSON,,2,36
+film:pic,Pic,FILM,The Pic | the pic,12,33
+person:kathryn-hunter,Kathryn Hunter,PERSON,,1,29
+person:michelle-monaghan,Michelle Monaghan,PERSON,,1,29
+person:chris-meloni,Chris Meloni,PERSON,,1,29
+person:caleb-hearon,Caleb Hearon,PERSON,,1,29
+person:ben-ahlers,Ben Ahlers,PERSON,,1,29
+person:bryce-gheisar,Bryce Gheisar,PERSON,,1,29
+person:gabriel-ripsteinproducers-christian-gabela,Gabriel RipsteinPRODUCERS: Christian Gabela,PERSON,,1,29
+person:nicolas-atlan,Nicolas Atlan,PERSON,,1,29
+person:fra-fee,Fra Fee,PERSON,,2,29
+person:cleopatra-coleman,Cleopatra Coleman,PERSON,,2,29
+person:ingvar-eggert-sigurdsson,Ingvar Eggert Sigurðsson,PERSON,Ingvar Sigurðsson,2,29
+person:alfonso-herrera,Alfonso Herrera,PERSON,,2,29
+person:cary-elwes,Cary Elwes,PERSON,,2,29
+person:e-duffy,E. Duffy,PERSON,,2,29
+person:jena-malone,Jena Malone,PERSON,,1,29
+person:charlotte-maggi,Charlotte Maggi,PERSON,,2,29
+person:corey-stolllogline-from-zack-snyder,Corey StollLOGLINE: From Zack Snyder,PERSON,,1,29
+platform:netflix,Netflix,PLATFORM,,28,28
+person:anson-mount,Anson Mount,PERSON,,2,28
+person:rebecca-romijn,Rebecca Romijn,PERSON,,2,28
+person:ethan-peck,Ethan Peck,PERSON,,2,28
+person:jess-bush,Jess Bush,PERSON,,2,28
+person:christina-chong,Christina Chong,PERSON,,2,28
+person:celia-rose-gooding,Celia Rose Gooding,PERSON,,2,28
+person:melissa-navia,Melissa Navia,PERSON,,2,28
+person:babs-olusanmokun,Babs Olusanmokun,PERSON,,2,28
+person:carol-kane,Carol Kane,PERSON,,2,28
+person:busy-philipps,Busy Philipps,PERSON,,2,28
+person:eugene-mirman,Eugene Mirman,PERSON,,1,28
+person:martin-quinn,Martin Quinn,PERSON,,1,27
+person:patton-oswalt,Patton Oswalt,PERSON,,1,27
+person:cillian-o-sullivan,Cillian O'Sullivan,PERSON,,1,27
+person:melanie-scrofano,Melanie Scrofano,PERSON,,1,27
+person:paul-wesley,Paul Wesley,PERSON,,1,27
+person:glenn-close,Glenn Close,PERSON,,2,26
+person:norway,Norway,PERSON,,2,26
+person:ortega,Ortega,PERSON,,2,26
+person:man-of-steel,Man of Steel,PERSON,,1,26
+person:ruben-fleischerkey-cast-john-cena,Ruben FleischerKEY CAST: John Cena,PERSON,,1,25
+person:sherry-cola,Sherry Cola,PERSON,,1,25
+person:melissa-barrera,Melissa Barrera,PERSON,,1,25
+person:jasmin-savoy-brown,Jasmin Savoy Brown,PERSON,,1,25
+person:jack-champion,Jack Champion,PERSON,,1,25
+person:henry-czerny,Henry Czerny,PERSON,,1,25
+person:mason-gooding,Mason Gooding,PERSON,,1,25
+person:liana-liberato,Liana Liberato,PERSON,,1,25
+person:dermot-mulroney,Dermot Mulroney,PERSON,,1,25
+person:devyn-nekoda,Devyn Nekoda,PERSON,,1,25
+person:tony-revolori,Tony Revolori,PERSON,,1,25
+person:josh-segarra,Josh Segarra,PERSON,,1,25
+person:samara-weaving-with-hayden-panettiere,Samara Weaving with Hayden Panettiere,PERSON,,1,25
+person:courteney-cox,Courteney Cox,PERSON,,1,25
+person:joel-courtney,Joel Courtney,PERSON,,1,25
+person:augustus-prew,Augustus Prew,PERSON,,1,25
+person:liza-koshy,Liza Koshy,PERSON,,1,25
+person:produced-by-ross-m-dinerstein,produced by Ross M. Dinerstein,PERSON,,1,25
+person:marc-platt,Marc Platt,PERSON,,1,25
+person:adam-siegel,Adam Siegel,PERSON,,1,25
+person:ryan-christiansexecutive-producer-ross-girard,Ryan ChristiansEXECUTIVE PRODUCER: Ross Girard,PERSON,,1,25
+person:sophia-lin,Sophia Lin,PERSON,,1,25
+person:gina-rodriguez,Gina Rodriguez,PERSON,,1,25
+person:molly-breeskincast-gina-rodriguez,Molly BreeskinCAST: Gina Rodriguez,PERSON,,1,25
+person:damon-wayans-jr,Damon Wayans Jr.,PERSON,,1,25
+person:marin-hinkle,Marin Hinkle,PERSON,,1,25
+person:small-axe,Small Axe,PERSON,,2,24
+person:rhian-rees,Rhian Rees,PERSON,,2,24
+person:netherlands,Netherlands,PERSON,,1,23
+person:bahrain,Bahrain,PERSON,,1,23
+person:lebanon,Lebanon,PERSON,,1,23
+person:oman,Oman,PERSON,,1,23
+person:portugal,Portugal,PERSON,,1,23
+person:qatar,Qatar,PERSON,,1,23
+person:southern-africa,Southern Africa,PERSON,,1,23
+person:uae,UAE,PERSON,,1,23
+person:new-zealand,New Zealand,PERSON,,1,23
+person:thailand,Thailand,PERSON,,1,23
+person:ecuador,Ecuador,PERSON,,1,23
+person:weruche-opia,Weruche Opia,PERSON,,1,23
+person:gallows-humor,gallows humor,PERSON,,1,23
+person:sky-yang,Sky Yang,PERSON,,2,22
+person:staz-nair,Staz Nair,PERSON,,2,21
+person:stuart-martin,Stuart Martin,PERSON,,2,21
+person:angourie-rice,Angourie Rice,PERSON,,1,21
+person:auli-i-cravalho,Auli'i Cravalho,PERSON,,1,21
+person:renee-rapp,Reneé Rapp,PERSON,,1,21
+person:jaquel-spivey,Jaquel Spivey,PERSON,,1,21
+person:avantika,Avantika,PERSON,,1,21
+person:bebe-wood,Bebe Wood,PERSON,,1,21
+person:christopher-briney,Christopher Briney,PERSON,,1,21
+person:jenna-fischer,Jenna Fischer,PERSON,,1,21
+person:fey,Fey,PERSON,,1,21
+person:tim-meadows,Tim Meadows,PERSON,,1,21
+person:comes-rebel-moon,comes REBEL MOON,PERSON,,1,20
+person:assets-for-over-1,assets for over 1,PERSON,,1,19
+person:700-first-run,700 first run,PERSON,,1,19
+person:reparatory-titles,reparatory titles,PERSON,,1,19
+person:indie-distributors,indie distributors,PERSON,,1,19
+person:event-cinema-companies,event cinema companies,PERSON,,1,19
+person:marketplace-partners-like-imax,marketplace partners like IMAX,PERSON,,1,19
+person:reald,RealD,PERSON,,1,19
+person:dolby,Dolby,PERSON,,1,19
+person:barco,Barco,PERSON,,1,19
+person:cinity,Cinity,PERSON,,1,19
+person:zo-in-sung,Zo In-sung,PERSON,,2,18
+person:adeel-akhtar,Adeel Akhtar,PERSON,,2,18
+person:zhou-xun,Zhou Xun,PERSON,,1,17
+person:fan-bingbing,Fan Bingbing,PERSON,,1,17
+person:sul-kyung-gu,Sul Kyung-gu,PERSON,,1,17
+person:shin-min-a,Shin Min-a,PERSON,,1,17
+person:ju-ji-hoon,Ju Ji-hoon,PERSON,,1,17
+person:lee-min-ho,Lee Min-ho,PERSON,,1,17
+person:hyun-bin,Hyun Bin,PERSON,,1,17
+person:jung-woo-sung,Jung Woo-sung,PERSON,,1,17
+film:her,Her,FILM,,5,17
+person:ira-sachs-sr-with-lynne-sachs,Ira Sachs Sr. with Lynne Sachs,PERSON,Ira Sachs | Ira Sachs Sr.,1,17
+person:dana-sachs,Dana Sachs,PERSON,,1,17
+person:beth-evans,Beth Evans,PERSON,,1,17
+person:evan-sachs,Evan Sachs,PERSON,,1,17
+person:adam-sachs,Adam Sachs,PERSON,,1,17
+person:annabelle-sachs,Annabelle Sachs,PERSON,,1,17
+person:julia-sachs,Julia Sachs,PERSON,,1,17
+person:madison-geist,Madison Geist,PERSON,,1,17
+person:beauty,Beauty,PERSON,,1,17
+person:top-boy,Top Boy,PERSON,,1,17
+person:knightfall,Knightfall,PERSON,,1,17
+person:bone,Bone,PERSON,,1,17
+person:silent-witness,Silent Witness,PERSON,,1,17
+person:hollyoaks,Hollyoaks,PERSON,,1,17
+person:death-on-the-nile,Death on the Nile,PERSON,,1,17
+person:doctors,Doctors,PERSON,,1,17
+film:netflix-s,Netflix's,FILM,,7,16
+person:skip-to-main-content-november-5,Skip to main content November 5,PERSON,,1,15
+person:2026-9-00am-add-us,2026 9:00am Add us,PERSON,,1,15
+person:kate-mckinnon,Kate McKinnon,PERSON,,1,15
+person:chabely-ponce-jenna-berman,Chabely Ponce Jenna Berman,PERSON,,1,15
+person:alexandra-carillo-vaccino,Alexandra Carillo-Vaccino,PERSON,,1,15
+person:oriana-layendecker-ego-nwodim,Oriana Layendecker Ego Nwodim,PERSON,,1,15
+person:chabely-ponce-are-set-to,Chabely Ponce are set to,PERSON,,1,15
+person:skip-to-main-content-november-4,Skip to main content November 4,PERSON,,1,15
+person:2026-8-00am-add-us,2026 8:00am Add us,PERSON,,1,15
+person:daisy-ridley,Daisy Ridley,PERSON,,1,15
+person:sosie-bacon-matt-licari,Sosie Bacon Matt Licari,PERSON,,1,15
+person:gita-bass,Gita Bass,PERSON,,1,15
+person:leon-bennett-daisy-ridley,Leon Bennett Daisy Ridley,PERSON,,1,15
+person:sosie-bacon,Sosie Bacon,PERSON,,1,15
+person:simon-rex-are-set-to,Simon Rex are set to,PERSON,,1,15
+person:joseph-zada-stars,Joseph Zada stars,PERSON,,1,15
+person:whitney-peak,Whitney Peak,PERSON,,1,15
+person:jesse-plemons,Jesse Plemons,PERSON,,1,15
+person:elle-fanning,Elle Fanning,PERSON,,1,15
+person:kieran-culkin,Kieran Culkin,PERSON,,1,15
+person:ralph-fiennes,Ralph Fiennes,PERSON,,1,15
+person:billy-porter,Billy Porter,PERSON,,1,15
+person:lord,Lord,PERSON,,1,15
+person:france,France,PERSON,,1,15
+person:germany,Germany,PERSON,,1,15
+person:italy,Italy,PERSON,,1,15
+person:mexico,Mexico,PERSON,,1,15
+person:brazil,Brazil,PERSON,,1,15
+person:australia,Australia,PERSON,,1,15
+person:japan,Japan,PERSON,,1,15
+film:star-trek-strange-new-worlds,Star Trek: Strange New Worlds,FILM,,1,15
+award:best-actress,Best Actress,AWARD,best actress,11,14
+person:eddie-marsan,Eddie Marsan,PERSON,,2,14
+person:london,London,PERSON,,2,14
+award:academy-awards,Academy Awards,AWARD,Oscar,14,13
+film:scream-vi,Scream VI,FILM,,1,13
+person:interviews-with-the-driver-s-family,interviews with the driver's family,PERSON,,1,13
+person:bernie-ecclestone,Bernie Ecclestone,PERSON,,1,13
+person:sebastian-vettel,Sebastian Vettel,PERSON,,1,13
+person:mika-hakkinen,Mika Häkkinen,PERSON,,1,13
+person:damon-hill,Damon Hill,PERSON,,1,13
+person:flavio-briatore,Flavio Briatore,PERSON,,1,13
+person:david-coulthard,David Coulthard,PERSON,,1,13
+person:jimmi-simpson,Jimmi Simpson,PERSON,,1,13
+person:rob-delaney,Rob Delaney,PERSON,,1,13
+person:sonya-cassidy,Sonya Cassidy,PERSON,,1,13
+person:joana-ribeiro,Joana Ribeiro,PERSON,,1,13
+person:annelle-olaleye,Annelle Olaleye,PERSON,,1,13
+person:kate-mulgrew,Kate Mulgrew,PERSON,,1,13
+person:clarke-peters,Clarke Peters,PERSON,,1,13
+person:daisy-edgar-jones,Daisy Edgar-Jones,PERSON,,1,13
+person:taylor-john-smith,Taylor John Smith,PERSON,,1,13
+person:harris-dickinson,Harris Dickinson,PERSON,,1,13
+person:michael-hyatt,Michael Hyatt,PERSON,,1,13
+person:sterling-macer,Sterling Macer,PERSON,,1,13
+person:david-strathairn,David Strathairn,PERSON,,1,13
+award:best-director,Best Director,AWARD,best director,9,12
+film:the-dwayne-johnson,The Dwayne Johnson,FILM,,1,12
+person:produced-by-jean-charles-levy,produced by Jean-Charles Levy,PERSON,produced by Levy,2,12
+person:rami-malek,Rami Malek,PERSON,,2,12
+person:juan-daniel-garcia-trevino,Juan Daniel García Treviño,PERSON,,1,11
+person:leslie-grace,Leslie Grace,PERSON,,1,11
+person:ruben-blades,Rubén Blades,PERSON,,1,11
+person:rosario-dawson,Rosario Dawson,PERSON,,1,11
+person:cheech-marin,Cheech Marin,PERSON,,1,11
+person:talent-monica-dolan,"talent."" Monica Dolan",PERSON,,1,11
+person:juliet-stevenson,Juliet Stevenson,PERSON,,1,11
+person:matthew-beard,Matthew Beard,PERSON,,1,11
+person:david-dawson,David Dawson,PERSON,,1,11
+person:penelope-cruz,Penélope Cruz,PERSON,,1,11
+person:javier-bardem,Javier Bardem,PERSON,,1,11
+person:javier-bardem-alongside-stephen-graham,Javier Bardem alongside Stephen Graham,PERSON,,1,11
+person:paul-dano,Paul Dano,PERSON,,1,11
+person:filmed-in-madrid,filmed in Madrid,PERSON,,1,11
+person:of-this-book,of this book,PERSON,,1,11
+person:in-fact-its-tragic-hero,in fact its tragic hero,PERSON,,1,11
+person:is-hoffman-s-angry,is Hoffman's angry,PERSON,,1,11
+person:opinionated-dad,opinionated dad,PERSON,,1,11
+person:harry,Harry,PERSON,,1,11
+person:was-unreconciled-to-dustin-s,was unreconciled to Dustin's,PERSON,,1,11
+person:john-michael-finley,John Michael Finley,PERSON,,1,11
+person:milo-ventimiglia,Milo Ventimiglia,PERSON,,1,11
+person:sophie-skelton,Sophie Skelton,PERSON,,1,11
+person:arielle-kebbel,Arielle Kebbel,PERSON,,1,11
+person:sammy-dell,Sammy Dell,PERSON,,1,11
+person:dennis-quaid,Dennis Quaid,PERSON,,1,11
+person:singapore-s-christopher-lee,Singapore's Christopher Lee,PERSON,,1,11
+person:shou-lou,Shou Lou,PERSON,,1,11
+person:regina-lei,Regina Lei,PERSON,,1,11
+person:fu-meng-po,Fu Meng-po,PERSON,,1,11
+person:tuo-tsung-hua,Tuo Tsung-hua,PERSON,,1,11
+person:chang-yung-cheng,Chang Yung-cheng,PERSON,,1,11
+person:alongside-akshaye-khanna,alongside Akshaye Khanna,PERSON,,1,11
+person:dia-mirza,Dia Mirza,PERSON,,1,11
+person:tillotama-shome,Tillotama Shome,PERSON,,1,11
+person:sanjeeda-shaikh,Sanjeeda Shaikh,PERSON,,1,11
+person:sanjeeda-shaikh-shishir-sharma,Sanjeeda Shaikh Shishir Sharma,PERSON,,1,11
+person:akansha-ranja,Akansha Ranja,PERSON,,1,11
+person:torrance-coombs,Torrance Coombs,PERSON,,1,11
+person:christin-park,Christin Park,PERSON,,1,11
+person:emilija-baranac,Emilija Baranac,PERSON,,1,11
+person:hannah-stocking-additional-cast-veronica-long,Hannah Stocking.ADDITIONAL CAST: Veronica Long,PERSON,,1,11
+person:naika-toussaint,Naika Toussaint,PERSON,,1,11
+person:ava-bianchi,Ava Bianchi,PERSON,,1,11
+person:of-the-bear-ayo-edebiri,of The Bear – Ayo Edebiri,PERSON,,1,11
+person:ebon-moss-bachrach,Ebon Moss-Bachrach,PERSON,,1,11
+person:alien-earth-s-timothy-olyphant,Alien: Earth 's Timothy Olyphant,PERSON,,1,11
+person:daredevil-born-again-s-charlie-cox,Daredevil: Born Again 's Charlie Cox,PERSON,,1,11
+person:chris-o-donnell,Chris O'Donnell,PERSON,,1,11
+person:jessica-capshaw-from-9-1-1-nashville,Jessica Capshaw from 9-1-1: Nashville,PERSON,,1,11
+person:donny-damara,Donny Damara,PERSON,,1,11
+person:mikha-tambayong,Mikha Tambayong,PERSON,,1,11
+person:eva-celia,Eva Celia,PERSON,,1,11
+person:dimas-anggara,Dimas Anggara,PERSON,,1,11
+person:kiki-narendra,Kiki Narendra,PERSON,,1,11
+person:marthino-lio,Marthino Lio,PERSON,,1,11
+person:in-the-film-are-alban-ivanov,in the film are Alban Ivanov,PERSON,,1,11
+person:assa-sylla,Assa Sylla,PERSON,,1,11
+person:samir-decazza,Samir Decazza,PERSON,,1,11
+person:patrick-timsit,Patrick Timsit,PERSON,,1,11
+person:eric-judor,Eric Judor,PERSON,,1,11
+person:miou-miou,Miou-Miou,PERSON,,1,11
+person:andra-day,Andra Day,PERSON,,1,11
+person:who-ll-star-with-octavia-spencer,who'll star with Octavia Spencer,PERSON,,1,11
+person:rob-morgan,Rob Morgan,PERSON,,1,11
+person:caleb-mclaughlin,Caleb McLaughlin,PERSON,,1,11
+person:aunjanue-ellis,Aunjanue Ellis,PERSON,,1,11
+award:best-actor,best actor,AWARD,Best Actor,9,10
+platform:disney,Disney+,PLATFORM,Disney,13,10
+person:miles-teller,Miles Teller,PERSON,,2,10
+person:adam-driver,Adam Driver,PERSON,,3,10
+film:it-s,It's,FILM,Its,3,10
+film:the-hangar,The Hangar,FILM,,1,10
+person:h-jon-benjamin,H. Jon Benjamin,PERSON,,1,10
+person:josh-gad,Josh Gad,PERSON,,1,10
+person:mila-kunis,Mila Kunis,PERSON,,1,10
+person:rachael-macfarlane,Rachael MacFarlane,PERSON,,1,10
+person:larry-murphy,Larry Murphy,PERSON,,1,10
+person:leslie-odom-jr,Leslie Odom Jr.,PERSON,,1,10
+person:nick-offerman,Nick Offerman,PERSON,,1,10
+person:joy-osmanski,Joy Osmanski,PERSON,,1,10
+person:john-roberts,John Roberts,PERSON,,1,10
+person:paul-rust,Paul Rust,PERSON,,1,10
+person:robert-pattinson,Robert Pattinson,PERSON,,4,9
+person:run-by-peter-kujawski,run by Peter Kujawski,PERSON,,1,9
+person:has-released,has released,PERSON,,1,9
+person:werwulf,Werwulf,PERSON,,1,9
+person:reunites-him-with-aaron-taylor-johnson,reunites him with Aaron Taylor-Johnson,PERSON,,1,9
+person:lily-rose-depp,Lily Rose Depp,PERSON,,1,9
+film:chinese,Chinese,FILM,,1,9
+film:digger,Digger,FILM,,2,9
+person:alongside-cassavetes,alongside Cassavetes,PERSON,,1,9
+person:ben-gazzara,Ben Gazzara,PERSON,,1,9
+person:joan-blondell,Joan Blondell,PERSON,,1,9
+person:paul-stewart,Paul Stewart,PERSON,,1,9
+person:zohra-lampert,Zohra Lampert,PERSON,,1,9
+person:callina-liang,Callina Liang,PERSON,,2,9
+person:jane-levy,Jane Levy,PERSON,,1,9
+person:max-mattern,Max Mattern,PERSON,,1,9
+person:but-also-a-family-drama,but also a family drama,PERSON,,1,9
+person:super-hot-but-very-scary-man,super hot but very scary man,PERSON,,1,9
+person:according-to-the-actress,according to the actress,PERSON,,1,9
+person:are-ike-talbut,are Ike Talbut,PERSON,,1,9
+person:thomas-connor,Thomas Connor,PERSON,,1,9
+person:noah,Noah,PERSON,,1,9
+person:cassius-flemyng,Cassius Flemyng,PERSON,,1,9
+person:cornelius-brandreth,Cornelius Brandreth,PERSON,,1,9
+person:in-this-new-series,in this new series,PERSON,,1,9
+person:isaac-would-also-join,Isaac would also join,PERSON,,1,9
+person:his-sikelia-productions,his Sikelia Productions,PERSON,,1,9
+person:julie-yorn,Julie Yorn,PERSON,,1,9
+person:rick-yorn-for-expanded-media,Rick Yorn for Expanded Media,PERSON,,1,9
+person:oscar-nominees-chiwetel-ejiofor,Oscar nominees Chiwetel Ejiofor,PERSON,,1,9
+person:renate-reinsve,Renate Reinsve,PERSON,,1,9
+person:was-also-produced-by-blumhouse-atomic-monster,was also produced by Blumhouse-Atomic Monster,PERSON,,1,9
+person:21-laps,21 Laps,PERSON,,1,9
+person:phobos,Phobos,PERSON,,1,9
+person:russell-crowe,Russell Crowe,PERSON,,1,9
+person:michael-shannon,Michael Shannon,PERSON,,1,9
+person:john-slattery,John Slattery,PERSON,,1,9
+person:802-theaters,802 theaters,PERSON,,1,9
+person:christina-piovesan,Christina Piovesan,PERSON,,1,9
+person:sodec,SODEC,PERSON,,1,9
+person:eurimages,Eurimages,PERSON,,1,9
+person:canadian-federal-tax-credit-programs,Canadian federal tax credit programs,PERSON,,1,9
+person:in-coproduction-with-arte-france-cinema,in coproduction with Arte France Cinema,PERSON,,1,9
+person:national-geographic-explorers,National Geographic Explorers,PERSON,,1,9
+person:leading-abc-news-anchors,leading ABC News anchors,PERSON,,1,9
+person:celebrate-the-diversity,celebrate the diversity,PERSON,,1,9
+person:resilience-of-charismatic-baby-animals,resilience of charismatic baby animals,PERSON,,1,9
+person:their-families,their families,PERSON,,1,9
+person:new-interviews-with-paul-mccartney,new interviews with Paul McCartney,PERSON,,1,9
+person:roger-waters,Roger Waters,PERSON,,1,9
+person:jimmy-page,Jimmy Page,PERSON,,1,9
+person:robert-plant,Robert Plant,PERSON,,1,9
+person:noel-gallagher,Noel Gallagher,PERSON,,1,9
+person:logan-marshall-green,Logan Marshall Green,PERSON,,1,9
+person:famke-janssen,Famke Janssen,PERSON,,1,9
+person:nina-dobrev,Nina Dobrev,PERSON,,1,9
+person:leading-him-to-capture,leading him to capture,PERSON,,1,9
+person:steal-a-mermaid-s-life-force,steal a mermaid's life force,PERSON,,1,9
+person:cast-including-taylor-swift,cast including Taylor Swift,PERSON,,1,9
+person:jennifer-hudson,Jennifer Hudson,PERSON,,1,9
+person:james-corden,James Corden,PERSON,,1,9
+person:idris-elba,Idris Elba,PERSON,,1,9
+person:jason-derulo,Jason Derulo,PERSON,,1,9
+person:maisie-williams,Maisie Williams,PERSON,,1,9
+person:anya-taylor-joy,Anya Taylor-Joy,PERSON,,1,9
+person:charlie-heaton,Charlie Heaton,PERSON,,1,9
+person:henry-zaga,Henry Zaga,PERSON,,1,9
+person:alice-braga,Alice Braga,PERSON,,1,9
+film:about-a-father-who,About a Father Who,FILM,,1,9
+person:zendaya,Zendaya,PERSON,,2,8
+film:i-m-with-stupid,I'm With Stupid,FILM,,1,8
+person:one-of-those-people-being-rogue,one of those people being Rogue,PERSON,,1,8
+person:anna-marie-paying-homage,Anna Marie… paying homage,PERSON,,1,8
+person:taking-what-they-want-to-do,taking what they want to do,PERSON,,1,8
+person:adding-my-own-sauce,adding my own sauce,PERSON,,1,8
+person:will-next,will next,PERSON,,1,8
+film:get-rid-of-it,Get Rid of It,FILM,,1,8
+film:rising,Rising,FILM,,1,8
+person:georgina-campbell,Georgina Campbell,PERSON,,2,8
+film:the-ryan-gosling,The Ryan Gosling,FILM,,1,8
+person:talk-show-programming-from-bill-maher,talk-show programming from Bill Maher,PERSON,,1,8
+person:john-oliver,John Oliver,PERSON,,1,8
+person:popular-dramas-including-game-of-thrones,"popular dramas including ""Game of Thrones",PERSON,,1,8
+person:nickelodeon,Nickelodeon,PERSON,,1,8
+person:comedy-central,Comedy Central,PERSON,,1,8
+studio:walt-disney-studios,Walt Disney Studios,STUDIO,,7,8
+person:hsueh-shih-ling,Hsueh Shih-Ling,PERSON,Hsueh Shih-ling,2,8
+person:tituss-burgess,Tituss Burgess,PERSON,,1,8
+person:ty-burrell,Ty Burrell,PERSON,,1,8
+person:will-forte,Will Forte,PERSON,,1,8
+person:seth-green,Seth Green,PERSON,,1,8
+person:scott-grimes,Scott Grimes,PERSON,,1,8
+person:tony-hale,Tony Hale,PERSON,,1,8
+person:ryan-hurst,Ryan Hurst,PERSON,,1,8
+person:yassir-lester,Yassir Lester,PERSON,,1,8
+person:riki-lindhome,Riki Lindhome,PERSON,,1,8
+person:seth-macfarlane,Seth MacFarlane,PERSON,,1,8
+person:austin-abrams,Austin Abrams,PERSON,,3,7
+person:gary-pearl,Gary Pearl,PERSON,,1,7
+person:brothers-in-1986-queens,brothers in 1986 Queens,PERSON,,1,7
+studio:paramount-pictures,Paramount Pictures,STUDIO,,8,7
+person:credits-include-heart-of-dixie,credits include Heart of Dixie,PERSON,,1,7
+person:curtis-hanson-s-bad-influence,Curtis Hanson's Bad Influence,PERSON,,1,7
+person:brian-de-palma-s-raising-cain,Brian De Palma's Raising Cain,PERSON,,1,7
+person:shirley-maclaine-s-bruno,Shirley MacLaine's Bruno,PERSON,,1,7
+person:hails-from-spooky-pictures,hails from Spooky Pictures,PERSON,,1,7
+person:image-nation-studios,Image Nation Studios,PERSON,,1,7
+person:festival-titles-including-casey-affleck-s-company,festival titles including Casey Affleck's Company,PERSON,,1,7
+person:guy-nattiv-s-the-liberation,Guy Nattiv's The Liberation,PERSON,,1,7
+person:skip-to-main-content-october-10,Skip to main content October 10,PERSON,,1,7
+person:2026-5-14am-add-us,2026 5:14am Add us,PERSON,,1,7
+person:taylour-paige,Taylour Paige,PERSON,,1,7
+person:mariska-hargitay-hosted-the-ceremony,Mariska Hargitay hosted the ceremony,PERSON,,1,7
+person:pluribus,Pluribus,PERSON,,1,7
+person:widow-s-bay,Widow's Bay,PERSON,,1,7
+person:beef,Beef,PERSON,,1,7
+person:chiwetel-ejiofor,Chiwetel Ejiofor,PERSON,,2,7
+person:of-zombieland,of Zombieland,PERSON,,1,7
+person:now-you-see-me,Now You See Me,PERSON,,1,7
+person:had-the-crowd-in-stitches,had the crowd in stitches,PERSON,,1,7
+person:tv-actors,TV actors,PERSON,,1,7
+person:malkovich,Malkovich,PERSON,,1,7
+person:rockwell,Rockwell,PERSON,,1,7
+person:lee,Lee,PERSON,,1,7
+person:longtime-cia-partners-stationed-in-santiago,longtime CIA partners stationed in Santiago,PERSON,,1,7
+person:nov-9,Nov 9,PERSON,,1,7
+person:blake-hooker,Blake Hooker,PERSON,,1,7
+person:steve-way,Steve Way,PERSON,,1,7
+person:hunter-rowland-are-set-to,Hunter Rowland are set to,PERSON,,1,7
+person:detective-chinatown-helmer-chen-sachet,Detective Chinatown helmer Chen Sachet,PERSON,,1,7
+person:stars-zhang-yi,stars Zhang Yi,PERSON,,1,7
+person:li-ma,Li Ma,PERSON,,1,7
+person:li-xuejian,Li Xuejian,PERSON,,1,7
+person:karry-wang,Karry Wang,PERSON,,1,7
+person:fan-chengcheng,Fan Chengcheng,PERSON,,1,7
+person:chen-feiyu,Chen Feiyu,PERSON,,1,7
+person:adaptation-of-tom-king,adaptation of Tom King,PERSON,,1,7
+person:bilquis-evely-s-very-visceral,Bilquis Evely's very visceral,PERSON,,1,7
+person:i-e,i.e,PERSON,,1,7
+person:rather-tristar,rather TriStar,PERSON,,1,7
+person:pedro-pascal,Pedro Pascal,PERSON,,1,7
+person:sigourney-weaver,Sigourney Weaver,PERSON,,1,7
+person:jeremy-allen-white,Jeremy Allen White,PERSON,,1,7
+person:martin-scorsese,Martin Scorsese,PERSON,,1,7
+person:upcoming-series-witches-alongside-kinnear,Upcoming Series 'Witches' Alongside Kinnear,PERSON,,1,7
+person:considine,Considine,PERSON,,1,7
+person:lena-headey,Lena Headey,PERSON,,1,7
+person:cillian-murphy,Cillian Murphy,PERSON,,1,7
+person:emily-blunt,Emily Blunt,PERSON,,1,7
+person:robert-downey-jr,Robert Downey Jr,PERSON,,1,7
+person:saw-its-highest-grossing-territories-from-uk,saw its highest-grossing territories from UK,PERSON,,1,7
+person:amanda-seyfried,Amanda Seyfried,PERSON,,1,7
+person:bette-midler,Bette Midler,PERSON,,1,7
+person:ali-wong,Ali Wong,PERSON,,1,7
+person:stephanie-hsu,Stephanie Hsu,PERSON,,1,7
+person:little-brother,Little Brother,PERSON,,1,7
+person:starring-john-cena,starring John Cena,PERSON,,1,7
+person:directed-by-matt-spicer,directed by Matt Spicer,PERSON,,1,7
+person:julia-fox,Julia Fox,PERSON,,1,7
+person:eddy-maday,Eddy Maday,PERSON,,1,7
+person:west-mulholland,West Mulholland,PERSON,,1,7
+film:his,His,FILM,,5,7
+person:in-the-series-are-arian-nik,in the series are Arian Nik,PERSON,,1,7
+person:fola-evans-akingbola,Fola Evans-Akingbola,PERSON,,1,7
+person:wood-s-series-co-creator,Wood's series co-creator,PERSON,,1,7
+person:ralph-davis,Ralph Davis,PERSON,,1,7
+person:david-g-derrick,David G. Derrick,PERSON,,1,7
+film:moana-2,Moana 2,FILM,,1,7
+person:jason-hand,Jason Hand,PERSON,,1,7
+person:dana-ledoux-miller,Dana Ledoux Miller,PERSON,,1,7
+person:is-playing-big-everywhere,is playing big everywhere,PERSON,,1,7
+person:but-noticeably-in-the-south-central,but noticeably in the South Central,PERSON,,1,7
+person:west,West,PERSON,,1,7
+film:schumacher,Schumacher,FILM,,1,7
+film:the-man-who-fell-to-earth,The Man Who Fell To Earth,FILM,,1,7
+person:producing-labs,Producing Labs,PERSON,,1,7
+person:directing-labs,Directing Labs,PERSON,,1,7
+person:berlinale-talents,Berlinale Talents,PERSON,,1,7
+person:co-production-market,Co-Production Market,PERSON,,1,7
+person:bosnia,Bosnia,PERSON,,1,7
+person:eli-goree,Eli Goree,PERSON,,1,7
+person:kingsley-ben-adir,Kingsley Ben-Adir,PERSON,,1,7
+person:aldis-hodge,Aldis Hodge,PERSON,,1,7
+person:christian-convery,Christian Convery,PERSON,,1,7
+person:nonso-anozie,Nonso Anozie,PERSON,,1,7
+person:will-forte-with-james-brolin,Will Forte with James Brolin,PERSON,,1,7
+person:mazar,Mazar,PERSON,,1,7
+person:little-man-tate,Little Man Tate,PERSON,,1,7
+person:singles,Singles,PERSON,,1,7
+person:is-currently,is currently,PERSON,,1,7
+person:kalki-koechlin,Kalki Koechlin,PERSON,,1,7
+person:huma-qureshi,Huma Qureshi,PERSON,,1,7
+person:shashank-arora,Shashank Arora,PERSON,,1,7
+person:neeraj-kabi,Neeraj Kabi,PERSON,,1,7
+person:malin-akerman,Malin Akerman,PERSON,,1,7
+person:connie-nielsen,Connie Nielsen,PERSON,,1,7
+person:philip-winchester,Philip Winchester,PERSON,,1,7
+person:jack-donnelly,Jack Donnelly,PERSON,,1,7
+person:included-ice-cube,included Ice Cube,PERSON,,1,7
+film:guest,Guest,FILM,,2,7
+person:drew-tarver,Drew Tarver,PERSON,,1,7
+person:gillian-jacobs,Gillian Jacobs,PERSON,,1,7
+person:credits-also-include-the-voyeurs,credits also include The Voyeurs,PERSON,,1,7
+person:detective-chinatown-2,Detective Chinatown 2,PERSON,,1,7
+person:guns-akimbo,Guns Akimbo,PERSON,,1,7
+person:hotel-mumbai,Hotel Mumbai,PERSON,,1,7
+person:skip-to-main-content-executive-editor,Skip to main content Executive Editor,PERSON,,1,7
+person:barbie-ferreira,Barbie Ferreira,PERSON,,1,7
+person:banks-pierce,Banks Pierce,PERSON,,1,7
+person:2020-5-15am-add-us,2020 5:15am Add us,PERSON,,1,7
+person:sthandile-nkosi,Sthandile Nkosi,PERSON,,1,7
+person:sthandiwe-kgoroge,Sthandiwe Kgoroge,PERSON,,1,7
+person:bonko-khoza,Bonko Khoza,PERSON,,1,7
+person:tony-kgoroge,Tony Kgoroge,PERSON,,1,7
+person:janssen,Janssen,PERSON,,1,7
+person:is-also-ep-alongside-moolenaar,is also EP alongside Moolenaar,PERSON,,1,7
+person:pupkin,Pupkin,PERSON,,1,7
+person:jonas-govaerts-directing,Jonas Govaerts directing,PERSON,,1,7
+person:in-the-great-big-mouth-tradition,In the great Big Mouth tradition,PERSON,,1,7
+person:everything-around-it,everything around it,PERSON,,1,7
+person:sexual-identity,sexual identity,PERSON,,1,7
+person:love-in-all-its-forms,love in all its forms,PERSON,,1,7
+film:where-the-crawdads-sing,Where the Crawdads Sing,FILM,,1,7
+person:which-also-stars-wang-po-chieh,which also stars Wang Po-Chieh,PERSON,,1,7
+person:buffy-chen,Buffy Chen,PERSON,,1,7
+person:johnny-yang,Johnny Yang,PERSON,,1,7
+person:sadie-sink,Sadie Sink,PERSON,,2,6
+person:theo,Theo,PERSON,,6,6
+film:campeon-gabacho,Campeón Gabacho,FILM,,1,6
+award:best-picture,best picture,AWARD,Best Picture,6,6
+film:elsinore,Elsinore,FILM,,1,6
+film:florian-zeller-s-bunker,Florian Zeller's Bunker,FILM,,1,6
+film:the-fixers,The Fixers,FILM,,1,6
+person:jonathan-tropper,Jonathan Tropper,PERSON,,1,6
+film:star-wars-starfighter,Star Wars: Starfighter,FILM,,1,6
+person:kathleen-kennedy,Kathleen Kennedy,PERSON,,1,6
+person:dan-levine,Dan Levine,PERSON,,1,6
+person:mary-mclaglen,Mary McLaglen,PERSON,,1,6
+person:josh-mclaglen-serving,Josh McLaglen serving,PERSON,,1,6
+film:deol,Deol,FILM,,1,6
+film:the-elixir,The Elixir,FILM,,1,6
+person:sam-raimi,Sam Raimi,PERSON,,1,6
+film:multiverse-of-madness,Multiverse of Madness,FILM,,1,6
+person:written-by-michael-waldron,written by Michael Waldron,PERSON,,1,6
+person:benedict-wong,Benedict Wong,PERSON,,1,6
+person:xochitl-gomez,Xochitl Gomez,PERSON,,1,6
+person:michael-stuhlbarg,Michael Stuhlbarg,PERSON,,1,6
+person:napoleon-dynamite,Napoleon Dynamite,PERSON,,1,6
+film:ninety-five-senses,Ninety-Five Senses,FILM,,1,6
+person:don-verdean,Don Verdean,PERSON,,1,6
+person:nacho-libre,Nacho Libre,PERSON,,1,6
+person:written-by-chris-bowman,written by Chris Bowman,PERSON,,1,6
+person:masterminds,Masterminds,PERSON,,1,6
+person:watchmen,Watchmen,PERSON,,1,6
+person:david-charhon,David Charhon,PERSON,,1,6
+film:the-last-mercenary,The Last Mercenary,FILM,,1,6
+person:ismael-sy-savane,Ismaël Sy Savané,PERSON,,1,6
+person:olivier-albou,Olivier Albou,PERSON,,1,6
+person:jakema-charhon,Jakéma Charhon,PERSON,,1,6
+person:olias-barco,Olias Barco,PERSON,,1,6
+person:leading-the-promo-charge-online,leading the promo charge online,PERSON,,1,6
+person:chris-pratt-at-56-9m,Chris Pratt at 56.9M,PERSON,,1,6
+person:dave-bautista-at-14-1m,Dave Bautista at 14.1M,PERSON,,1,6
+person:portman-at-8m,Portman at 8M,PERSON,,1,6
+film:billie-holiday,Billie Holiday,FILM,,1,6
+person:zhao-ji,Zhao Ji,PERSON,,1,6
+person:features-the-voices-of-yang-tianxiang,features the voices of Yang Tianxiang,PERSON,,1,6
+person:xuan-xiaoming,Xuan Xiaoming,PERSON,,1,6
+person:ling-zhenhe,Ling Zhenhe,PERSON,,1,6
+person:zhu-ke-er,Zhu Ke'er,PERSON,,1,6
+person:li-shimeng,Li Shimeng,PERSON,,1,6
+person:jake-schreier,Jake Schreier,PERSON,,1,6
+film:thunderbolts,Thunderbolts,FILM,,1,6
+person:stars-florence-pugh,stars Florence Pugh,PERSON,,1,6
+person:harrison-ford,Harrison Ford,PERSON,,1,6
+person:geraldine-viswanathan,Geraldine Viswanathan,PERSON,,1,6
+person:olga-kurylenko,Olga Kurylenko,PERSON,,1,6
+person:wyatt-russell,Wyatt Russell,PERSON,,1,6
+person:elizabeth-allen-rosenbaum,Elizabeth Allen Rosenbaum,PERSON,,1,5
+film:guarding-stars,Guarding Stars,FILM,,1,5
+person:erin-cardillo,Erin Cardillo,PERSON,,1,5
+person:richard-keith,Richard Keith,PERSON,,1,5
+person:gina-matthews,Gina Matthews,PERSON,,1,5
+person:grant-scharbo,Grant Scharbo,PERSON,,1,5
+person:skip-to-main-content-october-9,Skip to main content October 9,PERSON,,1,5
+person:2026-4-04pm-add-us,2026 4:04pm Add us,PERSON,,1,5
+person:ben-mendelsohn-are-set-to,Ben Mendelsohn are set to,PERSON,,1,5
+person:recently-wrapped-production-in-kingston,recently wrapped production in Kingston,PERSON,,1,5
+person:jamaica,Jamaica,PERSON,,1,5
+person:after-completing-a-22-day-shoot,after completing a 22-day shoot,PERSON,,1,5
+person:ray-nicholson,Ray Nicholson,PERSON,,1,5
+person:tom-francis,Tom Francis,PERSON,,1,5
+person:bill-skarsgard,Bill Skarsgård,PERSON,,1,5
+person:hutch-parker,Hutch Parker,PERSON,,1,5
+person:asad-qizilbash,Asad Qizilbash,PERSON,,1,5
+person:furious-movie-fast-10,Furious movie Fast 10,PERSON,,1,5
+film:nosferatu,Nosferatu,FILM,,1,5
+person:alas,Alas,PERSON,,1,5
+person:mpca-s-exclusive-option-period-expired,MPCA's exclusive option period expired,PERSON,,1,5
+person:relegating-the-what-if-of-chris-farley,relegating the what-if of Chris Farley,PERSON,,1,5
+person:skip-to-main-content-november-9,Skip to main content November 9,PERSON,,1,5
+person:2026-11-48am-add-us,2026 11:48am Add us,PERSON,,1,5
+person:bill-nighy-are-set-to,Bill Nighy are set to,PERSON,,1,5
+person:will-vie-for-the-golden,will vie for the Golden,PERSON,,1,5
+person:riar-rizaldi,Riar Rizaldi,PERSON,,1,5
+person:shan-zuolong-on-the-jury,Shan Zuolong on the jury,PERSON,,1,5
+person:archie-renaux,Archie Renaux,PERSON,,1,5
+person:marisa-tomei,Marisa Tomei,PERSON,,1,5
+person:is-certified-fresh-on-rotten-tomatoes,is Certified Fresh on Rotten Tomatoes,PERSON,,1,5
+person:stacy-keach,Stacy Keach,PERSON,,1,5
+person:dies-at-85-jobe-cerny,Dies at 85 JoBe Cerny,PERSON,,1,5
+person:dies-at-78-the-next-year,Dies at 78 The next year,PERSON,,1,5
+person:opposite-idris-elba,opposite Idris Elba,PERSON,,1,5
+person:regina-king,Regina King,PERSON,,1,5
+person:some-of-the-twilight-movies,some of the Twilight movies,PERSON,,1,5
+person:alongside-dakota-fanning,alongside Dakota Fanning,PERSON,,1,5
+person:spencer-breslin,Spencer Breslin,PERSON,,1,5
+person:kelly-preston,Kelly Preston,PERSON,,1,5
+person:has-a-small-screen,has a small-screen,PERSON,,1,5
+person:set-based-feel,set-based feel,PERSON,,1,5
+person:not-a-cinematic-sense-of-verisimilitude,not a cinematic sense of verisimilitude,PERSON,,1,5
+person:scarlett-johansson,Scarlett Johansson,PERSON,,2,5
+film:rowlands,Rowlands,FILM,,1,5
+person:isabelle-kabano,Isabelle Kabano,PERSON,,1,5
+person:clementine-u-nyirinkindi,Clémentine U. Nyirinkindi,PERSON,,1,5
+person:kesia-kelly-nishimwe,Kesia Kelly Nishimwe,PERSON,,1,5
+person:noah-centineo,Noah Centineo,PERSON,,2,5
+person:appears-in-balthazar,appears in Balthazar,PERSON,,1,5
+person:took-a-similar-approach,took a similar approach,PERSON,,1,5
+person:david-hyde-pierce,… David Hyde Pierce,PERSON,,1,5
+person:new-york,New York,PERSON,,1,5
+person:in-2005,in 2005,PERSON,,1,5
+person:jacob-scipio,Jacob Scipio,PERSON,,1,5
+person:lou-llobell,Lou Llobell,PERSON,,1,5
+person:melissa-leo,Melissa Leo,PERSON,,1,5
+film:besides,Besides,FILM,,1,5
+film:backrooms,Backrooms,FILM,,1,5
+person:are-buntu-petse,are Buntu Petse,PERSON,,1,5
+person:keke-mphuthi,Keke Mphuthi,PERSON,,1,5
+person:yonda-thomas,Yonda Thomas,PERSON,,1,5
+person:151-sites,151 sites,PERSON,,1,5
+person:on-the-big-screen,On the big screen,PERSON,,1,5
+person:his-recent-credits-include-wildwood,"his recent credits include ""Wildwood",PERSON,,1,5
+person:honey-don-t-williams-broke-out,"Honey Don't!"" Williams broke out",PERSON,,1,5
+person:antonia-buresi-alongside-newcomers-colas-quignard,Antonia Buresi alongside newcomers Colas Quignard,PERSON,,1,5
+person:suzanne-gerin,Suzanne Gerin,PERSON,,1,5
+person:mitia-capellier-audat,Mitia Capellier-Audat,PERSON,,1,5
+person:joel-edgerton,Joel Edgerton,PERSON,,1,5
+person:felicity-jones,Felicity Jones,PERSON,,1,5
+person:kerry-condon,Kerry Condon,PERSON,,1,5
+film:sony-pictures-classics-nuremberg,Sony Pictures Classics' Nuremberg,FILM,,1,5
+person:will-give-a-voice-to-survivors,will give a voice to survivors,PERSON,,1,5
+person:bereaved-families,bereaved families,PERSON,,1,5
+person:according-to-netflix,according to Netflix,PERSON,,1,5
+person:jordana-brewster,Jordana Brewster,PERSON,,1,5
+person:olivia-holt,Olivia Holt,PERSON,,1,5
+person:hispanic-audiences,Hispanic audiences,PERSON,,1,5
+film:season,Season,FILM,,2,5
+person:kojo,Kojo,PERSON,,1,5
+person:young-juliette,Young Juliette,PERSON,,1,5
+person:girl,Girl,PERSON,,1,5
+person:clay-epstein,Clay Epstein,PERSON,,1,5
+person:president-of-film-mode-entertainment,President of Film Mode Entertainment,PERSON,,1,5
+person:said-in-a-statement,said in a statement,PERSON,,1,5
+person:whose-2021-drama-fay-s-palette,whose 2021 drama Fay's Palette,PERSON,,1,5
+person:cynthia-erivo,Cynthia Erivo,PERSON,,1,5
+person:ariana-grande,Ariana Grande,PERSON,,1,5
+person:edging-with-five,edging with five,PERSON,,1,5
+person:kim-young-ho,Kim Young-ho,PERSON,,1,5
+person:park-mi-so,Park Mi-so,PERSON,,1,5
+person:shin-seok-ho,Shin Seok-ho,PERSON,,1,5
+person:busan,Busan,PERSON,,1,5
+person:palm-springs,Palm Springs,PERSON,,1,5
+person:apsa,APSA,PERSON,,1,5
+person:joel-smallbone,Joel Smallbone,PERSON,,1,5
+film:challengers,Challengers,FILM,,1,5
+person:richard-l-ramsey,Richard L. Ramsey,PERSON,,1,5
+person:which-expands-to-2,which expands to 2,PERSON,,1,5
+person:832-sites-today,832 sites today,PERSON,,1,5
+person:his-wife,his wife,PERSON,,1,5
+film:new-mutants,New Mutants,FILM,,1,5
+film:new,New,FILM,,2,5
+person:jarrid-geduld,Jarrid Geduld,PERSON,,1,5
+person:gail-mabalane,Gail Mabalane,PERSON,,1,5
+person:andre-jacob,Andre Jacob,PERSON,,1,5
+person:kerry-washington,Kerry Washington,PERSON,,1,5
+person:posted-a-carousel-from-wetheurban,posted a carousel from @wetheurban,PERSON,,1,5
+person:blackliturgies-encouraging-viewers-to-rest,@blackliturgies encouraging viewers to rest,PERSON,,1,5
+person:lisa-edelstein,Lisa Edelstein,PERSON,,1,5
+person:emily-osment,Emily Osment,PERSON,,1,5
+person:graham-rogers,Graham Rogers,PERSON,,1,5
+person:billy-eichner,Billy Eichner,PERSON,,1,5
+person:nick-stoller,Nick Stoller,PERSON,,1,5
+person:critical-reaction-scores,critical reaction scores,PERSON,,1,5
+person:claire-rushbrook,Claire Rushbrook,PERSON,,1,5
+person:lies,Lies,PERSON,,1,5
+person:according-to-treadwell-collins,according to Treadwell-Collins,PERSON,,1,5
+person:kevin-sorbo,Kevin Sorbo,PERSON,,1,5
+person:cuba-gooding-jr,Cuba Gooding Jr.,PERSON,,1,5
+person:james-barrington,James Barrington,PERSON,,1,5
+person:credits-include-avengers-endgame,credits include Avengers: Endgame,PERSON,,1,5
+person:lady,Lady,PERSON,,1,5
+person:repo-man,Repo Man,PERSON,,1,5
+person:scandal,Scandal,PERSON,,1,5
+person:scheming,Scheming,PERSON,,1,5
+person:2020-10-30am-add-us,2020 10:30am Add us,PERSON,,1,5
+person:is-produced-by-the-paris,is produced by the Paris,PERSON,,1,5
+person:los-angeles-based-feature-film,Los Angeles-based feature film,PERSON,,1,5
+person:commercial-content-group-iconoclast,commercial content group Iconoclast,PERSON,,1,5
+person:take-on-r-j-palacio-s-novel,take on R.J. Palacio's novel,PERSON,,1,5
+person:which-is-a-sequel,which is a sequel,PERSON,,1,5
+person:prequel-to-wonder,prequel to Wonder,PERSON,,1,5
+person:josh-charles,Josh Charles,PERSON,,1,5
+person:abigail-spencer,Abigail Spencer,PERSON,,1,5
+person:annie-potts,Annie Potts,PERSON,,1,5
+person:server-side-ad-insertion,server-side ad insertion,PERSON,,1,5
+person:improved-playback-performance,improved playback performance,PERSON,,1,5
+person:according-to-the-company,according to the company,PERSON,,1,5
+person:music-supervisor,music supervisor,PERSON,,1,5
+person:grammy-winning,Grammy winning,PERSON,,1,5
+person:emmy-nominated-steven-gizicki,Emmy nominated Steven Gizicki,PERSON,,1,5
+person:trek-problem,trek..problem,PERSON,,1,5
+person:staff-briefing,staff briefing,PERSON,,1,5
+person:eventual-solution,eventual solution,PERSON,,1,5
+person:will-lovelace,Will Lovelace,PERSON,,2,4
+person:dylan-southern,Dylan Southern,PERSON,,2,4
+film:paper-tiger,Paper Tiger,FILM,,1,4
+person:noel-gallagher-s-triumphant-reunion-tour,Noel Gallagher's triumphant reunion tour,PERSON,,1,4
+person:oasis-live-25,Oasis Live '25,PERSON,,1,4
+person:dakota-johnson,Dakota Johnson,PERSON,,2,4
+person:natalie-shirinian,Natalie Shirinian,PERSON,,1,4
+film:room-of-the-absolute,Room Of The Absolute,FILM,,1,4
+person:elizabeth-baudouin-fashions-an-intimate,"Elizabeth Baudouin fashions ""an intimate",PERSON,,1,4
+person:professionally-known,professionally known,PERSON,,1,4
+person:felix-austria,Felix Austria,PERSON,,1,4
+film:boots-riley-s,Boots Riley's,FILM,,1,4
+person:directorial-debut,directorial debut,PERSON,,2,4
+film:law-and-order-svu,Law & Order: SVU,FILM,,1,4
+film:eisenberg,Eisenberg,FILM,,1,4
+film:wild-horse-nine,Wild Horse Nine,FILM,,1,4
+film:brilliance-productions,Brilliance Productions,FILM,,1,4
+person:alex,Alex,PERSON,,1,4
+person:alex-de-la-iglesia,Alex de la Iglesia,PERSON,,1,4
+person:produced-by,produced by,PERSON,,1,4
+person:peter-lanzani,Peter Lanzani,PERSON,,1,4
+film:la-palma,La Palma,FILM,,1,4
+film:a,A,FILM,,1,4
+film:mandalorian-and-grogu,Mandalorian and Grogu,FILM,,1,4
+film:blackmere,Blackmere,FILM,,1,4
+film:oppenheimer,Oppenheimer,FILM,,1,4
+film:steps,Steps,FILM,,1,4
+film:their,Their,FILM,,1,4
+person:will-be-directed-by-anas-ba-tahaf,will be directed by Anas Ba-Tahaf,PERSON,,1,4
+film:lucy-liu,Lucy Liu,FILM,,1,4
+film:one-night-in-miami-amazon-robert-altman-award-given,ONE NIGHT IN MIAMI Amazon ROBERT ALTMAN AWARD Given,FILM,,1,4
+person:bafta-award-winner-david-yates,BAFTA award winner David Yates,PERSON,,1,4
+film:the-killer,The Killer,FILM,,1,4
+person:produced-by-lawrence-grey,produced by Lawrence Grey,PERSON,,1,4
+person:jay-duplass,Jay Duplass,PERSON,,1,4
+person:brian-d-arcy-james,Brian d'Arcy James,PERSON,,1,4
+film:netflix-s-the-pentaverate,Netflix's The Pentaverate,FILM,,1,4
+film:comedy,Comedy,FILM,,1,4
+person:lyle,LYLE,PERSON,,1,4
+person:crocodile,CROCODILE,PERSON,,1,4
+film:goldeneye,GoldenEye,FILM,,1,4
+person:tom-brass-for-jellyfish-pictures,Tom Brass for Jellyfish Pictures,PERSON,,1,4
+film:wolf-king,Wolf King,FILM,,1,4
+person:produced-by-angelo-abela,produced by Angelo Abela,PERSON,,1,4
+person:tim-compton,Tim Compton,PERSON,,1,4
+person:curtis-jobling,Curtis Jobling,PERSON,,1,4
+film:taiwanese,Taiwanese,FILM,,1,4
+person:cassandra-naud,Cassandra Naud,PERSON,,1,3
+person:michael-b-jordan,Michael B. Jordan,PERSON,,1,3
+person:zoe-kravitz,Zoë Kravitz,PERSON,,1,3
+person:telling-british-gq-oh,"telling British GQ : ""Oh",PERSON,,1,3
+person:christ-it-s-all-very-flattering,Christ… It's all very flattering,PERSON,,1,3
+film:molepeople,Molepeople,FILM,,1,3
+person:will-be-co-financed,will be co-financed,PERSON,,1,3
+person:co-produced-by-blumhouse-atomic-monster,co-produced by Blumhouse Atomic Monster,PERSON,,1,3
+award:audience-award,Audience Award,AWARD,audience award,10,3
+film:the-mosquito-bowl,The Mosquito Bowl,FILM,,1,3
+person:inde-navarrette,Inde Navarrette,PERSON,,1,3
+person:several-oscars,several Oscars,PERSON,,1,3
+film:war-machine,War Machine,FILM,,1,3
+film:elf-to-hollywood,Elf to Hollywood,FILM,,1,3
+film:zach-cregger-s,Zach Cregger's,FILM,,2,3
+platform:amazon-prime-video,Amazon Prime Video,PLATFORM,,3,3
+person:skip-to-main-content-september-29,Skip to main content September 29,PERSON,,1,3
+person:2026-2-30pm-add-us,2026 2:30pm Add us,PERSON,,1,3
+platform:hbo-max,HBO Max,PLATFORM,,4,3
+film:insomniac-city,Insomniac City,FILM,,1,3
+film:ten,Ten,FILM,,1,3
+person:has-seen-the-movie,has seen the movie,PERSON,,1,3
+person:given-his-seal-of-approval,given his seal of approval,PERSON,,1,3
+person:on-television,On television,PERSON,,1,3
+person:4-of-top-boy,4 of Top Boy,PERSON,,1,3
+person:rosa-bosch,Rosa Bosch,PERSON,,1,3
+person:ampas-member,AMPAS member,PERSON,,1,3
+film:avenger-of-the-seven-seas-and-gladiator,Avenger of the Seven Seas and Gladiator,FILM,,1,3
+person:will-appear-in-the-room-returns,will appear in The Room Returns,PERSON,,1,3
+person:johnny,Johnny,PERSON,,1,3
+person:body-dysmorphia,Body Dysmorphia,PERSON,,1,3
+person:his-rapid-hollywood-rise-firstman,His Rapid Hollywood Rise Firstman,PERSON,,1,3
+film:verity,Verity,FILM,,2,3
+film:gathegi-s,Gathegi's,FILM,,1,3
+award:best-documentary,Best Documentary,AWARD,,3,3
+film:the-austin-powers,The Austin Powers,FILM,,1,3
+person:directed-by-indie-vet-kris-rey,Directed by indie vet Kris Rey,PERSON,,1,3
+person:hearon-co-wrote-and,Hearon co-wrote and,PERSON,,1,3
+person:skip-to-main-content-september-15,Skip to main content September 15,PERSON,,1,3
+person:2026-8-37pm-add-us,2026 8:37pm Add us,PERSON,,1,3
+person:of-the-rocky-horror-picture-show,of 'The Rocky Horror Picture Show,PERSON,,1,3
+person:dies-at-the-age-of-80,dies at the age of 80,PERSON,,1,3
+person:skip-to-main-content-october-1,Skip to main content October 1,PERSON,,1,3
+person:2026-11-46am-add-us,2026 11:46am Add us,PERSON,,1,3
+person:selma-blair,Selma Blair,PERSON,,1,3
+person:wrote-i-love-you,"wrote: ""I love you",PERSON,,1,3
+film:the-toronto-set,The Toronto-set,FILM,,1,3
+award:golden-globe-awards,Golden Globe Awards,AWARD,,3,3
+person:hanuse,Hanuse,PERSON,,1,3
+film:ceremony,Ceremony,FILM,,1,3
+person:jessica-mayhew,Jessica Mayhew,PERSON,,1,3
+person:is-produced-by-smayaykila-films,is produced by Smayaykila Films,PERSON,,1,3
+person:obsession-is-a-true-breakout-hit,Obsession is a true breakout hit,PERSON,,1,3
+person:cementing-a-new,cementing a new,PERSON,,1,3
+film:john-malkovich,John Malkovich,FILM,,2,3
+person:after-ebenezer,After Ebenezer,PERSON,,1,3
+person:depp-is-set-to,Depp is set to,PERSON,,1,3
+person:ali-g-who-iz-i,Ali G: Who Iz I,PERSON,,1,3
+person:riz-ahmed,Riz Ahmed,PERSON,,1,3
+person:john-goodman,John Goodman,PERSON,,1,3
+person:edgar-jones,Edgar-Jones,PERSON,,1,3
+person:stopped-for-just-a-moment,stopped for just a moment,PERSON,,1,3
+person:to-talk-about-mark,to talk about Mark,PERSON,,1,3
+person:to-posterity,to posterity,PERSON,,1,3
+person:skip-to-main-content-october-16,Skip to main content October 16,PERSON,,1,3
+person:2026-1-47pm-add-us,2026 1:47pm Add us,PERSON,,1,3
+person:curtis-mayfield,Curtis Mayfield,PERSON,,1,3
+person:benny-goodman,Benny Goodman,PERSON,,1,3
+film:ben-imana,Ben'Imana,FILM,,1,3
+film:to-all-the-boys-i-ve-loved-before,To All the Boys I've Loved Before,FILM,To All The Boys I've Loved Before,2,3
+person:but-exhausting-alan-ritchson,"but exhausting."" Alan Ritchson",PERSON,,1,3
+person:owen-wilson,Owen Wilson,PERSON,,1,3
+person:alongside-tom-holland,alongside Tom Holland,PERSON,,1,3
+person:anne-hathaway,Anne Hathaway,PERSON,,1,3
+person:documentary-about-schlatter,documentary about Schlatter,PERSON,,1,3
+person:martin-s-laugh-in,Martin's Laugh-In,PERSON,,1,3
+person:barker,Barker,PERSON,,1,3
+film:even-better-than-obsession,Even Better” Than ‘Obsession,FILM,,1,3
+person:tomlinson,Tomlinson,PERSON,,1,3
+person:shot-before-obsession-was-released,shot before Obsession was released,PERSON,,1,3
+person:having-just-premiered-her-upcoming-documentary,having just premiered her upcoming documentary,PERSON,,1,3
+person:at-the-tribeca-festival,at the Tribeca Festival,PERSON,,1,3
+person:rare-archival-videos,rare archival videos,PERSON,,1,3
+person:anecdotes-from-the-sport-s-insiders,anecdotes from the sport's insiders,PERSON,,1,3
+person:i-love-him-so-much,I love him so much,PERSON,,1,3
+film:eisenberg-s,Eisenberg's,FILM,,2,3
+person:said-moore,said Moore,PERSON,,1,3
+person:lang,Lang,PERSON,,1,3
+person:has-signed-on-to,has signed on to,PERSON,,1,3
+person:skip-to-main-content-october-15,Skip to main content October 15,PERSON,,1,3
+person:2026-2-38am-add-us,2026 2:38am Add us,PERSON,,1,3
+person:skip-to-main-content-october-20,Skip to main content October 20,PERSON,,1,3
+person:2026-12-30pm-add-us,2026 12:30pm Add us,PERSON,,1,3
+person:cat-and-mouse-games-ensue,cat-and-mouse games ensue,PERSON,,1,3
+person:brian-helgeland-a-knight-s-tale,Brian Helgeland A Knight's Tale,PERSON,,1,3
+film:stage,Stage,FILM,,1,3
+person:directed-by-orlando-von-einsiedel,directed by Orlando von Einsiedel,PERSON,,1,3
+person:is-currently-in-cinemas-internationally,is currently in cinemas internationally,PERSON,,1,3
+person:gabby,Gabby,PERSON,,1,3
+person:turns-up-on-their-doorstep,turns up on their doorstep,PERSON,,1,3
+person:crisp-autumn-evening,crisp autumn evening,PERSON,,1,3
+person:best-known-internationally-for-pachinko,best known internationally for Pachinko,PERSON,,1,3
+person:cinematography-by-chaochen-li,cinematography by Chaochen Li,PERSON,,1,3
+person:editing-by-tyler-ten-haken,editing by Tyler Ten Haken,PERSON,,1,3
+person:skip-to-main-content-november-6,Skip to main content November 6,PERSON,,1,3
+person:2026-5-30am-add-us,2026 5:30am Add us,PERSON,,1,3
+person:debut-of-writer-director-sonja-orlewicz-zakrzewska,debut of writer-director Sonja Orlewicz-Zakrzewska,PERSON,,1,3
+person:is-full-of-humor,is full of humor,PERSON,,1,3
+person:selected-from-42,Selected from 42,PERSON,,1,3
+person:000-submissions-nationwide,000 submissions nationwide,PERSON,,1,3
+person:rahul-rai,Rahul Rai,PERSON,,1,3
+person:aka-the-three-kings,aka the three kings,PERSON,,1,3
+person:laura-dern,Laura Dern,PERSON,,1,3
+person:cooper,Cooper,PERSON,,1,3
+person:boaz,Boaz,PERSON,,1,3
+person:tyler-perry-s-duplicity,Tyler Perry's Duplicity,PERSON,,1,3
+person:reconstructing-charlie,Reconstructing Charlie,PERSON,,1,3
+person:adapted-from-her-acclaimed-short-film,adapted from her acclaimed short film,PERSON,,1,3
+person:hasan-minhaj,Hasan Minhaj,PERSON,,1,3
+person:john-cena,John Cena,PERSON,,1,3
+person:tina-fey,Tina Fey,PERSON,,1,3
+person:will-forte-closed-out-the-event,Will Forte closed out the event,PERSON,,1,3
+person:alongside-ludwika-paleta,alongside Ludwika Paleta,PERSON,,1,3
+person:jose-maria-yazpik,José María Yazpik,PERSON,,1,3
+person:lox-pratt-is-jack,Lox Pratt is Jack,PERSON,,1,3
+person:david-mckenna-plays-piggy,David McKenna plays Piggy,PERSON,,1,3
+person:severance-breakout-olafur-darri-olafsson,Severance breakout Ólafur Darri Ólafsson,PERSON,,1,3
+person:thea-sofie-loch-naess,Thea Sofie Loch Næss,PERSON,,1,3
+person:take-of-klara,take of Klara,PERSON,,1,3
+person:000-locations,000 locations,PERSON,,1,3
+person:script-the-diamond,script The Diamond,PERSON,,1,3
+person:landed-on-the-2019-black-list,landed on the 2019 Black List,PERSON,,1,3
+film:a24-s-the-drama,A24's The Drama,FILM,,1,3
+film:james-gray-s-new-york-set,James Gray's New York-set,FILM,,1,3
+person:alongside-sam-rockwell-in-the-comedy-drama,alongside Sam Rockwell in the comedy-drama,PERSON,,1,3
+person:which-has-been-kept-under-wraps,which has been kept under wraps,PERSON,,1,3
+person:cathcart-was-in-attendance,Cathcart was in attendance,PERSON,,1,3
+person:but-no-sign-of-condor,but no sign of Condor,PERSON,,1,3
+person:deadpool,Deadpool,PERSON,,1,3
+person:wolverine-s-shawn-levy,Wolverine's Shawn Levy,PERSON,,1,3
+person:stars-ryan-gosling,stars Ryan Gosling,PERSON,,1,3
+person:mutiny,Mutiny,PERSON,,1,3
+person:mutiny-did-700,Mutiny did $700,PERSON,,1,3
+person:matthew-goode,Matthew Goode,PERSON,,1,3
+person:charged-with-cases-previously-deemed-unsolvable,charged with cases previously deemed unsolvable,PERSON,,1,3
+film:hbo-s,HBO's,FILM,,1,3
+person:859-theaters,859 theaters,PERSON,,1,3
+person:elizabeth-shue,Elizabeth Shue,PERSON,,1,3
+person:robbie,Robbie,PERSON,,1,3
+person:alison-oliver-at-990k,Alison Oliver at 990K,PERSON,,1,3
+person:lee-jun-ho,Lee Jun-ho,PERSON,,1,3
+person:lim-yoon,Lim Yoon,PERSON,,1,3
+person:is-booked-at-3,is booked at 3,PERSON,,1,3
+person:725-theaters,725 theaters,PERSON,,1,3
+person:take-of-stephen-king-short-story,take of Stephen King short story,PERSON,,2,3
+person:8-from-wednesday,-8% from Wednesday,PERSON,,2,3
+person:opposite-julianne-moore,opposite Julianne Moore,PERSON,,1,3
+person:domhnall-gleeson,Domhnall Gleeson,PERSON,,1,3
+person:are-morfydd-clark,are Morfydd Clark,PERSON,,1,3
+person:joe-alwyn,Joe Alwyn,PERSON,,1,3
+film:the-r-rated-heart-eyes,The R-rated Heart Eyes,FILM,,1,3
+person:matter-of-time,Matter of Time,PERSON,,1,3
+person:veteran-marketing-exec-loren-schwartz,veteran marketing exec Loren Schwartz,PERSON,,1,3
+person:one-in-canada,one in Canada,PERSON,,1,3
+person:one-in-africa,one in Africa,PERSON,,1,3
+film:newcomers-joey-boivin-desmeules-and-daniel-atsu-hukporti,Newcomers Joey Boivin-Desmeules and Daniel Atsu Hukporti,FILM,,1,3
+film:felton,Felton,FILM,,1,3
+film:five,Five,FILM,,2,3
+person:anas-ba-tahaf,Anas Ba-Tahaf,PERSON,,1,3
+person:in-fact,In fact,PERSON,,1,3
+person:michelle-dockery,Michelle Dockery,PERSON,,1,3
+film:jon-m-chu-s,Jon M. Chu's,FILM,,1,3
+person:oscar-martinez,Oscar Martínez,PERSON,,1,3
+person:matias-mayer-will,Matías Mayer will,PERSON,,1,3
+person:sarah-smith,Sarah Smith,PERSON,,1,3
+person:jean-philippe-vine,Jean-Philippe Vine,PERSON,,1,3
+person:octavio-e-rodriguez,Octavio E. Rodriguez,PERSON,,1,3
+person:broken-blossoms,"""Broken Blossoms",PERSON,,1,3
+person:way-down-east,"""Way Down East",PERSON,,1,3
+person:directorial-debut-gets-a-c-cinemascore,directorial debut gets a C- CinemaScore,PERSON,,1,3
+person:57-rotten-tomatoes-audience-score,57% Rotten Tomatoes audience score,PERSON,,1,3
+person:george-rexstrew,George Rexstrew,PERSON,,1,3
+person:jayden-revri,Jayden Revri,PERSON,,1,3
+film:introduction,Introduction,FILM,,1,3
+person:aren-perdeci,Aren Perdeci,PERSON,,1,3
+film:turkey-angelenos,Turkey Angelenos,FILM,,1,3
+person:ela-alyamac-angelenos-joys,Ela Alyamac Angelenos' joys,PERSON,,1,3
+person:ela-alyamac-angelenos,Ela Alyamac Angelenos,PERSON,,1,3
+person:released-theatrically-in-2024,released theatrically in 2024,PERSON,,1,3
+person:stars-melissa-bergland-opposite-kinman,stars Melissa Bergland opposite Kinman,PERSON,,1,3
+person:like-fredric-march,like Fredric March,PERSON,,1,3
+person:frank-capra,Frank Capra,PERSON,,1,3
+person:in-addition,In addition,PERSON,,1,3
+person:graham-is-also-creating,Graham is also creating,PERSON,,1,3
+person:writing-with-jack-thorne,writing with Jack Thorne,PERSON,,1,3
+person:rich-sommer,Rich Sommer,PERSON,,1,3
+person:wyatt-hunt,Wyatt Hunt,PERSON,,1,3
+person:abby-villasmil,Abby Villasmil,PERSON,,1,3
+person:bollywood-leading-man-ishaan-khatter,Bollywood leading man Ishaan Khatter,PERSON,,1,3
+person:indian-screen-star-tabu,Indian screen star Tabu,PERSON,,1,3
+person:wars,Wars,PERSON,,1,3
+person:on-the-small-screen,on the small screen,PERSON,,1,3
+film:thriller,Thriller,FILM,,1,3
+film:unprisoned-and-scandal,UnPrisoned and Scandal,FILM,,1,3
+person:highlights-popular-movies,highlights popular movies,PERSON,,1,3
+person:tv-shows-from-the-streamer,TV shows from the streamer,PERSON,,1,3
+person:megan-montaner,Megan Montaner,PERSON,,1,3
+person:her-family-life,her family life,PERSON,,1,3
+film:the-woman-king-sony-while,The Woman King Sony While,FILM,,1,3
+film:ali-and-ava,Ali & Ava,FILM,,1,3
+person:includes-footage-from-northern-california,includes footage from Northern California,PERSON,,1,3
+person:will-see-its-six-year-old-protagonists-trad,will see its six-year-old protagonists —Trad,PERSON,,1,3
+person:saltooh,Saltooh,PERSON,,1,3
+person:sydney-sweeney,Sydney Sweeney,PERSON,,1,3
+person:uk,UK,PERSON,,1,3
+person:elsewhere-on-december-17,elsewhere on December 17,PERSON,,1,3
+person:in-casting-news,In casting news,PERSON,,1,3
+person:lenny-henry-will,Lenny Henry will,PERSON,,1,3
+person:launched-today-globally-on-tv-devices,launched today globally on TV devices,PERSON,,1,3
+person:will-test-on-android-devices-soon,will test on Android devices soon,PERSON,,1,3
+person:it-s-such-an-infusion-of-energy,it's such an infusion of energy,PERSON,,1,3
+person:fl-and,FL and,PERSON,,1,3
+person:constance-wu,Constance Wu,PERSON,,1,3
+person:on-posttrak-from-general-audiences,on PostTrak from general audiences,PERSON,,1,3
+person:4-1-2-stars-from-parents,4 1/2 stars from parents,PERSON,,1,3
+person:mech-cadets,Mech Cadets,PERSON,,1,3
+person:oni-thunder-god-s-tale,ONI: Thunder God's Tale,PERSON,,1,3
+person:jeremy-irons,Jeremy Irons,PERSON,,1,3
+person:talk-shop,talk shop,PERSON,,1,3
+person:rising-writer-petter-holmsen,rising writer Petter Holmsen,PERSON,,1,3
+person:production-has-just-begun-in-skarnes,production has just begun in Skarnes,PERSON,,1,3
+person:japanese-streaming,Japanese Streaming,PERSON,,1,3
+person:2024-8-54am-add-us,2024 8:54am Add us,PERSON,,1,3
+person:jim-parsons,Jim Parsons,PERSON,,1,3
+person:ben-aldridge,Ben Aldridge,PERSON,,1,3
+person:of-course,of course,PERSON,,1,3
+person:so-is-their-motivation,so is their motivation,PERSON,,1,3
+film:that,That,FILM,,1,3
+person:debut-masterfully-delivers-a-radical-approach,debut masterfully delivers a radical approach,PERSON,,1,3
+person:establishing-itself,establishing itself,PERSON,,1,3
+film:best-medicine,Best Medicine,FILM,,1,3
+person:eiji-akaso,Eiji Akaso,PERSON,,1,3
+person:mai-shiraishi,Mai Shiraishi,PERSON,,1,3
+person:cross-the-line,"""Cross the Line",PERSON,,1,3
+person:apocalipsis-z,"""Apocalipsis Z",PERSON,,1,3
+film:old,Old,FILM,,1,3
+film:mosquito,Mosquito,FILM,,1,2
+film:the-scottish-slow-horses,The Scottish Slow Horses,FILM,,1,2
+platform:paramount,Paramount+,PLATFORM,Paramount,3,2
+film:the-batman-part-ii,The Batman Part II,FILM,The Batman: Part II,3,2
+award:grand-jury-prize,Grand Jury Prize,AWARD,,2,2
+person:i-spoke,I spoke,PERSON,,1,2
+film:obsession,Obsession,FILM,,1,2
+person:matt-damon,Matt Damon,PERSON,,3,2
+film:artificial,Artificial,FILM,,2,2
+film:spider-man-brand-new-day,Spider-Man: Brand New Day,FILM,,1,2
+film:the-rambo,The Rambo,FILM,,1,2
+person:joseph-dorman,Joseph Dorman,PERSON,,1,2
+film:the-day-freedom-died,THE DAY FREEDOM DIED,FILM,,1,2
+person:kelly-williamsin,Kelly WilliamsIn,PERSON,,1,2
+film:steve-mcqueen-s,Steve McQueen's,FILM,,1,2
+film:the-better-call-saul,The Better Call Saul,FILM,,1,2
+film:rachel-sennott-s-i-love-la-on-hbo,Rachel Sennott's I Love LA on HBO,FILM,,1,2
+award:best-film,Best Film,AWARD,best film,2,2
+person:ong,Ông,PERSON,,2,2
+film:trash-mountain,Trash Mountain,FILM,,1,2
+film:constantin-film-and-columbia-pictures-resident-evil-courtesy,Constantin Film and Columbia Pictures Resident Evil Courtesy of Sony Pictures,FILM,,1,2
+film:tim-curry,Tim Curry,FILM,,1,2
+film:paramount-s,Paramount's,FILM,,1,2
+film:legally-blonde,Legally Blonde,FILM,,1,2
+film:nguyen-phan-quang-binh,Nguyễn Phan Quang Bình,FILM,,2,2
+person:pho,Phó,PERSON,,3,2
+award:cannes-film-festival,Cannes Film Festival,AWARD,,2,2
+film:navarrette,Navarrette,FILM,,1,2
+film:lionsgate-s,Lionsgate's,FILM,,1,2
+film:marking-cohen-s,Marking Cohen's,FILM,,1,2
+film:normal-people-and-twisters,Normal People and Twisters,FILM,,1,2
+film:the-east-of-eden,The East of Eden,FILM,East of Eden,2,2
+film:the-apprentice,The Apprentice,FILM,,1,2
+film:beast-from-haunted-cave,Beast From Haunted Cave,FILM,,1,2
+person:anthony-russo,Anthony Russo,PERSON,,1,2
+film:avengers-endgame,Avengers: Endgame,FILM,,1,2
+person:joe-russo,Joe Russo,PERSON,,1,2
+film:angel-studios,Angel Studios,FILM,,1,2
+film:is,is,FILM,Is,6,2
+film:matt-damon,Matt Damon,FILM,,1,2
+person:you-guys-pulled-it-off,you guys pulled it off,PERSON,,1,2
+award:palme-d-or,Palme d'Or,AWARD,,2,2
+film:pop,Pop,FILM,,1,2
+film:hollywood,Hollywood,FILM,,2,2
+studio:universal-pictures,Universal Pictures,STUDIO,,2,2
+award:jury-prize,Jury Prize,AWARD,,2,2
+film:the-mercy-rider,The Mercy Rider,FILM,,1,2
+film:incidents-of-intimacy,Incidents of Intimacy,FILM,,1,2
+film:the-gangster,The Gangster,FILM,,1,2
+film:appletv-s-jonah-hill-directed,AppleTV's Jonah Hill-directed,FILM,,1,2
+film:jack-whitehall-and-zoe-kravitz,Jack Whitehall and Zoë Kravitz,FILM,,1,2
+film:busan-s,Busan's,FILM,,1,2
+film:henry-s-ebb,Henry's Ebb,FILM,,1,2
+film:jordan-firstman-s,Jordan Firstman's,FILM,,1,2
+person:nu,Nữ,PERSON,,2,2
+person:catherine-morshead,Catherine Morshead,PERSON,,2,2
+film:the-american-heiress,The American Heiress,FILM,American Heiress,2,2
+person:sandra-goldbacher,Sandra Goldbacher,PERSON,,2,2
+film:death-to-my-twenties,Death to My Twenties,FILM,,1,2
+film:diggs,Diggs,FILM,,1,2
+person:please,Please,PERSON,,1,2
+film:cinema-for-peace-dove-for-the-most-valuable-film-of-the-year,Cinema for Peace Dove For The Most Valuable Film of the Year Bugonia,FILM,,1,2
+person:yorgos-lanthimos-eleanor-the-great,Yorgos Lanthimos Eleanor the Great,PERSON,,1,2
+film:international-insider,International Insider,FILM,,5,2
+film:where-there-s-smoke,Where There's Smoke,FILM,,1,2
+film:alix-earle,Alix Earle,FILM,,1,2
+film:the-four-seasons,The Four Seasons,FILM,,1,2
+film:casas,Casas,FILM,,1,2
+film:winston-sawyers,Winston Sawyers,FILM,,1,2
+person:lars-gudmestad,Lars Gudmestad,PERSON,,1,2
+person:directed-by-cecilie-mosli,directed by Cecilie Mosli,PERSON,,1,2
+film:taika-waititi-s,Taika Waititi's,FILM,,1,2
+film:behan-s,Behan's,FILM,,1,2
+platform:hulu,Hulu,PLATFORM,,2,2
+person:park,Park,PERSON,,2,2
+film:prime-video-s-the-devil-s-mouth,Prime Video's The Devil's Mouth,FILM,,1,2
+film:lionsgate-s-jason-statham-starring-r-rated,Lionsgate's Jason Statham-starring R-rated,FILM,,1,2
+film:q,Q,FILM,,1,2
+film:a24-s-primetime,A24's Primetime,FILM,,1,2
+film:whalefall,Whalefall,FILM,,1,2
+film:wuthering,Wuthering,FILM,,1,2
+film:featuring-k-pop,Featuring K-pop,FILM,,1,2
+person:yotam-guendelman,Yotam Guendelman,PERSON,,1,2
+person:ari-pines,Ari Pines,PERSON,,1,2
+film:the-john-davis-produced,The John Davis-produced,FILM,,1,2
+film:neon-s-oz-perkins,NEON's Oz Perkins,FILM,,2,2
+film:french,French,FILM,,2,2
+film:johnson-s,Johnson's,FILM,,2,2
+person:christian-collerton,Christian Collerton,PERSON,,1,2
+film:the-documentary,The documentary,FILM,,1,2
+person:produced-by-sophie-clayton-payne,produced by Sophie Clayton-Payne,PERSON,,1,2
+film:sweeney,Sweeney,FILM,,1,2
+film:filmmaker-jeremy-snead-s,Filmmaker Jeremy Snead's,FILM,,1,2
+person:baumbach,Baumbach,PERSON,,1,2
+film:jay-kelly,Jay Kelly,FILM,,1,2
+person:emily-mortimer,Emily Mortimer,PERSON,,1,2
+film:a-matter-of-life-and-death,A Matter Of Life And Death,FILM,,1,2
+film:flight-risk,Flight Risk,FILM,,1,2
+person:fil-eisler,Fil Eisler,PERSON,,1,2
+film:song,Song,FILM,,1,2
+person:sam-ryder,Sam Ryder,PERSON,,1,2
+film:el,El,FILM,,1,2
+film:major,Major,FILM,,2,2
+film:such,Such,FILM,,1,2
+studio:sony-pictures,Sony Pictures,STUDIO,,2,2
+award:best-animated-feature,Best Animated Feature,AWARD,,1,2
+studio:lucasfilm,Lucasfilm,STUDIO,,2,2
+film:the-ishana-shyamalan,The Ishana Shyamalan,FILM,,1,2
+person:jj-abrams-continued-shooting,JJ Abrams continued shooting,PERSON,,1,2
+film:star-trek,STAR TREK,FILM,,1,2
+person:jj-abrams,JJ Abrams,PERSON,,1,2
+person:sean-ellis,Sean Ellis,PERSON,,1,2
+film:the-cursed,The Cursed,FILM,,1,2
+person:ethan-hawke,Ethan Hawke,PERSON,,1,2
+person:may-calamawy,May Calamawy,PERSON,,1,2
+person:oscar-isaac,Oscar Isaac,PERSON,,1,2
+person:gomez,Gómez,PERSON,,1,2
+person:immersive-long-takes,immersive long takes,PERSON,,1,2
+film:classy,Classy,FILM,,1,2
+film:short-term,Short Term,FILM,,1,2
+film:the-irishman,The Irishman,FILM,,1,2
+studio:plan-b-entertainment,Plan B Entertainment,STUDIO,,2,2
+studio:20th-century-studios,20th Century Studios,STUDIO,,2,2
+film:reviews-for-madame-web,Reviews for Madame Web,FILM,,1,2
+film:gyllenhaal-s,Gyllenhaal's,FILM,,1,2
+film:harlan-coben-s,Harlan Coben's,FILM,,1,2
+film:cake,Cake,FILM,,1,2
+film:constance-wu,Constance Wu,FILM,,1,2
+film:heart-of-stone,Heart of Stone,FILM,Heart Of Stone,1,2
+film:beyond,Beyond,FILM,,1,2
+film:big,Big,FILM,,1,2
+person:david-marshall-grant,David Marshall Grant,PERSON,,1,2
+film:wakanda-forever,Wakanda Forever,FILM,,1,2
+person:dan-savage,Dan Savage,PERSON,,1,2
+film:chris-nash-s,Chris Nash's,FILM,,1,2
+award:best-supporting-actor,Best Supporting Actor,AWARD,,1,2
+film:international,International,FILM,,1,2
+person:nhung,Nhưng,PERSON,,1,1
+film:vinh-son,Vinh Sơn,FILM,,1,1
+person:allen-recently,Allen recently,PERSON,,1,1
+film:virginia-woolf-s-night-and-day,Virginia Woolf's Night And Day,FILM,,1,1
+person:28-years-later-the-bone-temple,28 Years Later: The Bone Temple,PERSON,,1,1
+person:of-sinners,of Sinners,PERSON,,1,1
+film:toni-duong-bao-anh,Toni Dương Bảo Anh,FILM,,1,1
+film:it-in-theaters-on-oct,it in theaters on Oct,FILM,,1,1
+film:for-his-lead-performance-in-barton-fink-he,"For his lead performance in Barton Fink , he",FILM,,1,1
+person:in-30-rock,in 30 Rock,PERSON,,1,1
+film:he-s,He's,FILM,,1,1
+person:jean-baptiste,Jean-Baptiste,PERSON,,1,1
+person:from-shane-brady,from Shane Brady,PERSON,,1,1
+person:amy-madigan,Amy Madigan,PERSON,,1,1
+film:this-year-s-ceremony-is-scheduled-to-simulcast-on-mtv-and,This year's ceremony is scheduled to simulcast on MTV and,FILM,,1,1
+person:ledger,Ledger,PERSON,,1,1
+person:corrupt-officials,corrupt officials,PERSON,,1,1
+film:citizen-vigilante,Citizen Vigilante,FILM,,1,1
+film:risa-and-the-wind-phone,Risa and the Wind Phone,FILM,,8,1
+film:possible-love-premiered-to-raves-in-venice-where-it,"Possible Love premiered to raves in Venice, where it",FILM,,1,1
+person:co-founder-of-openai-who-fires-altman,co-founder of OpenAI who fires Altman,PERSON,,1,1
+film:andrew-garfield,Andrew Garfield,FILM,,1,1
+film:zach-cregger-s-resident-evil-courtesy-of-sony-pictures-when-,Zach Cregger's Resident Evil Courtesy of Sony Pictures When Zach Cregger and I,FILM,,1,1
+film:austin-abrams,Austin Abrams,FILM,,1,1
+film:zach-cregger-s-resident-evil-courtesy-of-sony-pictures-i,Zach Cregger's Resident Evil Courtesy of Sony Pictures I,FILM,,1,1
+person:learning-her-lines-in-the-bath,learning her lines in the bath,PERSON,,1,1
+film:australian,Australian,FILM,,1,1
+person:pushing-it-back,pushing it back,PERSON,,1,1
+film:the-your-mother-your-mother-your-mother,The Your Mother Your Mother Your Mother,FILM,,1,1
+person:call-benny-shields-lanzillotta,Call Benny Shields Lanzillotta,PERSON,,1,1
+film:purgatory,Purgatory,FILM,,1,1
+person:2026-10-00am-add-us,2026 10:00am Add us,PERSON,,1,1
+person:skip-to-main-content-september-18,Skip to main content September 18,PERSON,,1,1
+person:washington-last,Washington last,PERSON,,1,1
+film:highest,Highest,FILM,,1,1
+person:up-next,Up next,PERSON,,1,1
+film:netflix-s-the-take,Netflix's The Take,FILM,,1,1
+film:ish-which,"Ish , which",FILM,,1,1
+person:graham-moffat-directed-and,Graham Moffat directed and,PERSON,,1,1
+film:till-the-bells-ring,Till the Bells Ring,FILM,,1,1
+person:clive,Clive,PERSON,,1,1
+film:whale-s,Whale's,FILM,,1,1
+film:bedknobs-and-broomsticks,Bedknobs and Broomsticks,FILM,,1,1
+person:he-d-later-go-on-to,He'd later go on to,PERSON,,1,1
+film:evil-angels,Evil Angels,FILM,,1,1
+person:sacha-baron-cohen-to,Sacha Baron Cohen to,PERSON,,1,1
+film:quentin-tarantino-s-west-end,Quentin Tarantino's West End,FILM,,1,1
+film:considering-that-the-film-is-produced-and,Considering that the film is produced and,FILM,,1,1
+person:was-that-his-real-limp,was that his real limp,PERSON,,1,1
+film:nicholas-hoult,Nicholas Hoult,FILM,,1,1
+film:bedford-park-in-the-u-s,Bedford Park in the U.S,FILM,,1,1
+studio:sony-pictures-classics,Sony Pictures Classics,STUDIO,,1,1
+person:michelle-yeoh,Michelle Yeoh,PERSON,,1,1
+film:jeon-do-yeon-later,Jeon Do-yeon later,FILM,,1,1
+person:andrew-garfield,Andrew Garfield,PERSON,,1,1
+person:braff,Braff,PERSON,,1,1
+film:morgan-freeman,Morgan Freeman,FILM,,1,1
+film:premiered-at-the-venice-film-festival-where-on-saturday-it,"premiered at the Venice Film Festival where, on Saturday, it",FILM,,1,1
+film:stand-by-me,Stand By Me,FILM,,1,1
+film:the-straight-story,The Straight Story,FILM,,1,1
+person:depp-most-recently,Depp most recently,PERSON,,1,1
+film:robert-eggers,Robert Eggers,FILM,,1,1
+person:romance-following-their-father-s-death,romance following their father's death,PERSON,,1,1
+film:daisy-edgar-jones-and-esme-creed-miles,Daisy Edgar-Jones and Esmé Creed-Miles,FILM,,1,1
+person:photograph-itv-shutterstock-the-same-year,Photograph: ITV/Shutterstock The same year,PERSON,,1,1
+film:bad-timing,Bad Timing,FILM,,1,1
+person:bradley-whitford-first,Bradley Whitford first,PERSON,,1,1
+film:a-few-good-men-on-broadway,A Few Good Men on Broadway,FILM,,1,1
+person:pattinson,Pattinson,PERSON,,1,1
+person:borat-subsequent-moviefilm,Borat Subsequent Moviefilm,PERSON,,2,1
+film:sequel,Sequel,FILM,,2,1
+person:christina-dipasqualebarrio-television,Christina DiPasqualeBarrio Television,PERSON,,1,1
+film:barrio-television,BARRIO TELEVISION,FILM,,1,1
+person:juan-c-davila-santiagozenon,Juan C. Dávila SantiagoZenón,PERSON,,1,1
+film:zenon-and-the-rebel-boats,ZENÓN AND THE REBEL BOATS,FILM,,1,1
+person:kathryn-bigelow,Kathryn Bigelow,PERSON,,1,1
+film:pleasantville-is-available-to,Pleasantville is available to,FILM,,1,1
+film:he,He,FILM,,1,1
+award:best-adapted-screenplay,best adapted screenplay,AWARD,,1,1
+film:the-comedy-in-theaters-oct,the comedy in theaters Oct,FILM,,1,1
+studio:amazon-mgm-studios,Amazon MGM Studios,STUDIO,,1,1
+person:oscar-winning-musician,Oscar-winning musician,PERSON,,1,1
+film:the-commitments,The Commitments,FILM,,1,1
+film:the-quiet-earth-is-available-to,The Quiet Earth is available to,FILM,,1,1
+film:bui-tien-huy,Bùi Tiến Huy,FILM,,1,1
+film:a-nightmare-on-elm-street,A Nightmare On Elm Street,FILM,,1,1
+person:tony-genkel,Tony Genkel,PERSON,,1,1
+person:in-which-mendes-also-co-stars,in which Mendes also co-stars,PERSON,,1,1
+person:jared-leto,Jared Leto,PERSON,,1,1
+person:scott-waugh,Scott Waugh,PERSON,,1,1
+film:take-runner,Take Runner,FILM,,1,1
+person:statham,Statham,PERSON,,1,1
+person:you,You,PERSON,,1,1
+film:incidents-around-the-house,Incidents Around the House,FILM,,1,1
+film:morgan-jerkins-the-hunchback-of-notre-dame,Morgan Jerkins The Hunchback of Notre Dame,FILM,,1,1
+film:juan-a-ramirez-how-to-have-sex,Juan A Ramirez How to Have Sex,FILM,,1,1
+film:andrew-pulver-requiem-for-a-dream,Andrew Pulver Requiem for a Dream,FILM,,1,1
+platform:peacock,Peacock,PLATFORM,,1,1
+person:hero-fiennes-tiffin,Hero Fiennes Tiffin,PERSON,,1,1
+film:young-sherlock-for-amazon-prime-video,Young Sherlock for Amazon Prime Video,FILM,,1,1
+person:because-i-believe,Because I believe,PERSON,,1,1
+film:aaron-sorkin-s,Aaron Sorkin's,FILM,,1,1
+person:depending-on-monday-actuals,depending on Monday actuals,PERSON,,1,1
+film:robert-pattinson,Robert Pattinson,FILM,,1,1
+film:bui-quoc-viet,Bùi Quốc Việt,FILM,,1,1
+film:arrived-in-cinemas-last-month-and-will-be-available-to,arrived in cinemas last month and will be available to,FILM,,1,1
+film:variations-on-violence,Variations on Violence,FILM,,1,1
+film:dr-jekyll-and-mr-hyde-1931-fredric-march,Dr Jekyll and Mr Hyde (1931) Fredric March,FILM,,1,1
+person:panettiere-broke-out,Panettiere broke out,PERSON,,1,1
+film:disney-s-remember-the-titans,Disney's Remember the Titans,FILM,,1,1
+film:waking-life-is-available-to,Waking Life is available to,FILM,,1,1
+person:charlie-bean,Charlie Bean,PERSON,,1,1
+film:donkey,Donkey,FILM,,1,1
+person:naud,Naud,PERSON,,1,1
+film:shudder-s-influencer,Shudder's Influencer,FILM,,1,1
+person:bruckner,Bruckner,PERSON,,1,1
+film:hulu-s-hellraiser,Hulu's Hellraiser,FILM,,1,1
+platform:apple-tv,Apple TV+,PLATFORM,Apple Original Films,2,1
+person:anh,Anh,PERSON,,1,1
+person:hitting-3,hitting 3,PERSON,,1,1
+film:brad-pitt,Brad Pitt,FILM,,1,1
+person:grossed-2-million-in-thursday-previews,grossed $2 million in Thursday previews,PERSON,,1,1
+film:david-ayer-s,David Ayer's,FILM,,1,1
+person:pitt,Pitt,PERSON,,1,1
+person:capcom,Capcom,PERSON,,1,1
+film:director-kitao-sakurai-s,Director Kitao Sakurai's,FILM,,1,1
+film:chi-cong,Chí Công,FILM,,1,1
+person:photograph-universal-pictures-allstar-now-he,Photograph: Universal Pictures/Allstar Now he,PERSON,,1,1
+film:bad-day-at-the-office,Bad Day at the Office,FILM,,1,1
+person:nho,Nhờ,PERSON,,1,1
+person:aka-vegas-matt,aka Vegas Matt,PERSON,,1,1
+film:liar-liar,Liar Liar,FILM,,1,1
+film:ta-huy-cuong,Tạ Huy Cường,FILM,,1,1
+person:tong,Tổng,PERSON,,1,1
+film:can,Cận,FILM,,1,1
+film:as-he-showed-in-his-2018-solo-directing-debut-which,"As he showed in his 2018 solo directing debut, , which",FILM,,1,1
+person:yeslyamova,Yeslyamova,PERSON,,1,1
+person:he-s-already,he's already,PERSON,,1,1
+film:the-drama-and-the-odyssey,The Drama and The Odyssey,FILM,,1,1
+person:sweet-girls-money-to-bamford,sweet Girls money to Bamford,PERSON,,1,1
+film:paralyzed-by-hope,Paralyzed By Hope,FILM,,1,1
+person:saturday-night-live-alum-simon-rich,Saturday Night Live alum Simon Rich,PERSON,,1,1
+person:john-malkovich,John Malkovich,PERSON,,1,1
+person:ti-west,Ti West,PERSON,,1,1
+film:ebenezer,Ebenezer,FILM,,1,1
+person:co-wrote-and,co-wrote and,PERSON,,1,1
+film:animals,Animals,FILM,,1,1
+person:pugh-said,Pugh said,PERSON,,1,1
+film:narnia-the-magician-s-nephew-in-theaters-and-imax-on-feb,Narnia: The Magician's Nephew in theaters and Imax on Feb,FILM,,1,1
+person:daniele-rugo,Daniele Rugo,PERSON,,1,1
+film:life-support,Life Support,FILM,,1,1
+person:taylor,Taylor,PERSON,,1,1
+film:taylor,Taylor,FILM,,1,1
+person:ranging-from-brian-eno-to-kool,ranging from Brian Eno to Kool,PERSON,,1,1
+film:tony,Tony,FILM,,1,1
+person:hien,Hiện,PERSON,,1,1
+film:cameron,Cameron,FILM,,1,1
+person:appeared-over-the-weekend,appeared Over the weekend,PERSON,,1,1
+film:the-euphoria,The Euphoria,FILM,,1,1
+person:power-something-you-focus-on,power something you focus on,PERSON,,1,1
+person:sau,Sau,PERSON,,1,1
+film:of-course-everybody-remembers-the-moment-when-parasite,"Of course, everybody remembers the moment when Parasite",FILM,,1,1
+film:matilda,Matilda,FILM,,1,1
+person:hu-ling,Hu Ling,PERSON,,1,1
+film:hu-ling,Hu Ling,FILM,,1,1
+person:zero-showiness,zero showiness,PERSON,,1,1
+film:steven-soderbergh-s-presence-courtesy-of-sundance-institute-,Steven Soderbergh's Presence Courtesy of Sundance Institute I,FILM,,1,1
+film:callina-liang,Callina Liang,FILM,,1,1
+person:robert-de-niro,Robert De Niro,PERSON,,1,1
+film:will-then,will then,FILM,,1,1
+person:normal-people,Normal People,PERSON,,1,1
+film:ancestors,Ancestors,FILM,,1,1
+person:ryan-gosling,Ryan Gosling,PERSON,,1,1
+franchise:marvel-cinematic-universe,Marvel Cinematic Universe,FRANCHISE,MCU,2,1
+person:gosling-most-recently,Gosling most recently,PERSON,,1,1
+film:project-hail-mary,Project Hail Mary,FILM,,1,1
+person:last-year-he,Last year he,PERSON,,1,1
+film:the-captive,The Captive,FILM,,1,1
+person:catherine-laga-aia,Catherine Lagaʻaia,PERSON,,1,1
+person:dune,Dune,PERSON,,1,1
+film:the-suicide-squad,The Suicide Squad,FILM,,1,1
+person:2026-11-13am-add-us,2026 11:13am Add us,PERSON,,1,1
+person:taiwan-s-lee-yun-chan,Taiwan's Lee Yun Chan,PERSON,,1,1
+person:peter-berg-on-board-to-captain,Peter Berg on board to captain,PERSON,,1,1
+film:a-call-of-duty,A Call of Duty,FILM,,1,1
+person:had-been-visiting-for-mardi-gras,had been visiting for Mardi Gras,PERSON,,1,1
+film:the-transformers,The Transformers,FILM,,1,1
+film:the-1976-original-earned-10-oscar-nominations-and,The 1976 original earned 10 Oscar nominations and,FILM,,1,1
+film:just-three-years-later-she,"Just three years later, she",FILM,,1,1
+film:this-weekend-s-release-for-dreamworks-animation-s-original-f,this weekend's release for DreamWorks Animation's original feature Forgotten Island,FILM,,1,1
+film:the-dreamed-adventure-premiered-in-competition-in-cannes-whe,"The Dreamed Adventure premiered in competition in Cannes, where it",FILM,,1,1
+film:la-bola-negra-in-theaters-on-oct,La Bola Negra in theaters on Oct,FILM,,1,1
+person:david-potts,David Potts,PERSON,,1,1
+film:reality-tv,Reality TV,FILM,,1,1
+film:at-the-same-ceremony-inarritu-also,"At the same ceremony, Iñárritu also",FILM,,1,1
+person:chastain,Chastain,PERSON,,1,1
+film:sorkin-s,Sorkin's,FILM,,1,1
+person:star-in-his-career-transforming,star in his career-transforming,PERSON,,1,1
+film:the-british,The British,FILM,,1,1
+person:moore,Moore,PERSON,,1,1
+person:george-clooney,George Clooney,PERSON,,1,1
+award:venice-film-festival,Venice Film Festival,AWARD,,1,1
+film:the-odyssey,The Odyssey,FILM,,1,1
+person:josh-o-connor-is-at-13-percent,Josh O'Connor is at 13 percent,PERSON,,1,1
+film:disclosure-day,Disclosure Day,FILM,,1,1
+person:beating-2015-s-for-the-top-spot,beating 2015's for the top spot,PERSON,,1,1
+person:marianna-hill,Marianna Hill,PERSON,,1,1
+film:the-baby,The Baby,FILM,,1,1
+film:the-road-between-us-premiered-to-protests-but-went-on-to,"The Road Between Us premiered to protests, but went on to",FILM,,1,1
+award:people-s-choice-award,People's Choice Award,AWARD,,1,1
+person:became-a,became a,PERSON,,1,1
+film:stanley-kubrick-s,Stanley Kubrick's,FILM,,1,1
+person:came-together-rather-quickly,came together rather quickly,PERSON,,1,1
+person:posted-wednesday,posted Wednesday,PERSON,,1,1
+film:marvel-s,Marvel's,FILM,,1,1
+person:khi,Khi,PERSON,,1,1
+film:vu-khac-tuan,Vũ Khắc Tuận,FILM,,1,1
+person:kingston-rumi-southwick-plays-henry,Kingston Rumi Southwick plays Henry,PERSON,,1,1
+film:widow-s-bay,Widow's Bay,FILM,,1,1
+film:hwang-jung-min,Hwang Jung-min,FILM,,1,1
+person:express-his-appreciation-to-the-cast,express his appreciation to the cast,PERSON,,1,1
+person:directing-debut,directing debut,PERSON,,1,1
+film:manuel-s,Manuel's,FILM,,1,1
+person:i-was-a-sad-little-kid,I was a sad little kid,PERSON,,1,1
+person:de-niro-next,De Niro next,PERSON,,1,1
+film:focker-in-law,Focker-in-Law,FILM,,1,1
+person:when-no-other-land,When No Other Land,PERSON,,1,1
+film:viet,Việt,FILM,,1,1
+person:cora,Cora,PERSON,,1,1
+film:margulies,Margulies,FILM,,1,1
+person:max-goldbart,Max Goldbart,PERSON,,4,1
+person:alongside-browne-who,Alongside Browne — who,PERSON,,1,1
+film:roache-turner-s,Roache-Turner's,FILM,,1,1
+film:nguyen-minh-cao,Nguyễn Minh Cao,FILM,,1,1
+film:nham-minh-hien,Nhâm Minh Hiền,FILM,,2,1
+person:pugh,Pugh,PERSON,,1,1
+person:experiences-into-the-film,experiences into the film,PERSON,,1,1
+person:imbue-their-own-stories,imbue their own stories,PERSON,,1,1
+film:goat,GOAT,FILM,,1,1
+film:a-rival-bid-for-all-of-warner-bros,a rival bid for all of Warner Bros,FILM,,1,1
+person:animated-drawings,animated drawings,PERSON,,1,1
+film:the-pegsa-produced,The Pegsa-produced,FILM,,1,1
+film:his-credits-also-include-oasis-which,"His credits also include Oasis , which",FILM,,1,1
+person:2025-1-00pm-add-us,2025 1:00pm Add us,PERSON,,1,1
+film:fx-s-the-bear,FX's The Bear,FILM,,1,1
+person:chihiro-masui,Chihiro Masui,PERSON,,1,1
+film:alongside-lupin,Alongside Lupin,FILM,,1,1
+film:a-selection-of-these-videos-will,A selection of these videos will,FILM,,1,1
+film:discovery-wbd-approved-a-transaction-under-which-warner-bros,Discovery (WBD) approved a transaction under which Warner Bros. will be,FILM,,1,1
+person:fresh-emma-mackey,fresh Emma Mackey,PERSON,,1,1
+person:rales,Rales,PERSON,,1,1
+person:enrico-casarosa,Enrico Casarosa,PERSON,,2,1
+person:ambrossi,Ambrossi,PERSON,,1,1
+person:calvo,Calvo,PERSON,,1,1
+film:the-show-will-debut-sometime-in-december-and-will-also-be-av,The show will debut sometime in December and will also be available to,FILM,,1,1
+film:overcompensating,Overcompensating,FILM,,1,1
+studio:a24,A24,STUDIO,,2,1
+film:et-and-will-be-available-to,ET and will be available to,FILM,,1,1
+film:all-six-episodes-are-available-to,All six episodes are available to,FILM,,1,1
+film:of-that-list-11-of-them-went-on-to,"Of that list, 11 of them went on to",FILM,,1,1
+person:which-began-at-4pm,which began at 4PM,PERSON,,1,1
+film:the-kane-parsons,The Kane Parsons,FILM,,1,1
+person:zhu-yilong,Zhu Yilong,PERSON,,1,1
+person:braylock-cocreated-and,Braylock cocreated and,PERSON,,1,1
+person:rethabile-ramaphakela,Rethabile Ramaphakela,PERSON,,1,1
+film:another-disaster-holiday,Another Disaster Holiday,FILM,,1,1
+film:the-movie-which,"The movie, which",FILM,,1,1
+person:los-javis,Los Javis,PERSON,,1,1
+film:la-bola-negra,La Bola Negra,FILM,,1,1
+film:sam-taylor-johnson,Sam Taylor-Johnson,FILM,,1,1
+film:the-king-s-warden,The King's Warden,FILM,,1,1
+person:thornton,Thornton,PERSON,,1,1
+film:fabrice-luchini-who,"Fabrice Luchini, who",FILM,,1,1
+film:he-reunites-here-with-jeon-do-yeon-who,"He reunites here with Jeon Do-yeon, who",FILM,,1,1
+film:the-project-so-a-fall-festival-is-more-likely-than-cannes,the project so a fall festival is more likely than Cannes,FILM,,1,1
+person:leah-lewis,Leah Lewis,PERSON,,1,1
+film:alice-wu-s-the-half-of-it,Alice Wu's The Half Of It,FILM,,1,1
+person:a24-s-josh-safdie,A24's Josh Safdie,PERSON,,1,1
+film:marty-supreme,Marty Supreme,FILM,,1,1
+person:knight,Knight,PERSON,,1,1
+film:knight,Knight,FILM,,1,1
+person:julianne-moore,Julianne Moore,PERSON,,1,1
+award:bafta-awards,BAFTA Awards,AWARD,,1,1
+film:documentary-feature-about-lucy-letby,Documentary Feature About Lucy Letby,FILM,,1,1
+person:park-ji-hoon,Park Ji-hoon,PERSON,,1,1
+film:the-man-who-lives-with-the-king,The Man Who Lives With the King,FILM,,1,1
+person:rooted-in-authenticity,rooted in authenticity,PERSON,,1,1
+film:yfr,YFR,FILM,,1,1
+film:documentary-series-about-tragedy-of-vanishing-cyclist-tony-p,Documentary Series About Tragedy Of Vanishing Cyclist Tony Parsons,FILM,,1,1
+person:will-land-on-october-9,will land on October 9,PERSON,,1,1
+film:it-is-his-second-prize-in-the-space-of-a-week-after-he,It is his second prize in the space of a week after he,FILM,,1,1
+person:won-best-actress,won Best Actress,PERSON,,1,1
+film:the-riverdale,The Riverdale,FILM,,1,1
+film:the-riverdale-star,The Riverdale star,FILM,,1,1
+person:michael-hirst,Michael Hirst,PERSON,,1,1
+person:jesse-whittock,Jesse Whittock,PERSON,,1,1
+person:clint-bentley,Clint Bentley,PERSON,,1,1
+person:cleaver-date-not-only-does-fanning,Cleaver date: not only does Fanning,PERSON,,1,1
+film:badlands,Badlands,FILM,,1,1
+person:laetitia-casta,Laetitia Casta,PERSON,,1,1
+film:all-live-matches,all live matches,FILM,,1,1
+film:cars,Cars,FILM,,1,1
+film:marvel-s-avengers-mightiest-friends,Marvel's Avengers: Mightiest Friends,FILM,,1,1
+person:which-helped-make-him-the-highest-paid,which helped make him the highest-paid,PERSON,,1,1
+person:gordon-levitt,Gordon-Levitt,PERSON,,1,1
+film:feature-documentary-about-caroline-flack,Feature Documentary About Caroline Flack,FILM,,1,1
+person:is-after-women-17-34,is after women 17-34,PERSON,,1,1
+film:the-pg-13,The PG-13,FILM,,1,1
+film:wednesday,Wednesday,FILM,,1,1
+person:played-by-danish-star-pilou-asbaek,played by Danish star Pilou Asbæk,PERSON,,1,1
+film:vigdis-hrefna-palsdottir,Vigdís Hrefna Pálsdóttir,FILM,,1,1
+person:her-present,her present,PERSON,,1,1
+film:dao-beatrice-mendy,Dao Béatrice Mendy,FILM,,1,1
+film:nouvelle-vague-sixty-five-years-after-jean-luc-godard,Nouvelle Vague Sixty-five years after Jean-Luc Godard,FILM,,1,1
+person:vie-privee-jodie-foster,Vie Privée Jodie Foster,PERSON,,1,1
+person:lee-byung-hun-stars,Lee Byung-hun stars,PERSON,,1,1
+film:korean,Korean,FILM,,1,1
+person:poet-opposite-jessie-buckley,poet opposite Jessie Buckley,PERSON,,1,1
+film:paul-mescal,Paul Mescal,FILM,,1,1
+person:shih-yuan-ma,Shih-Yuan Ma,PERSON,,2,1
+film:janel-tsai,Janel Tsai,FILM,,2,1
+film:via,Via,FILM,,1,1
+person:beetlejuice,Beetlejuice,PERSON,,1,1
+film:grenfell-tower-documentary-that-will,Grenfell Tower Documentary That Will,FILM,,1,1
+person:israel-s-flagship-film-awards,Israel's flagship film awards,PERSON,,1,1
+film:adding-hundreds-of-hours-of-atresmedia-shows-to,Adding hundreds of hours of Atresmedia shows to,FILM,,1,1
+person:nadia-hallgren,Nadia Hallgren,PERSON,,1,1
+film:victoria-beckham,Victoria Beckham,FILM,,1,1
+person:uncle-fester,Uncle Fester,PERSON,,1,1
+person:nicole-kidman,Nicole Kidman,PERSON,,1,1
+film:babygirl,Babygirl,FILM,,1,1
+film:regretting-you-which-cost-constantin-30m-and-was,"Regretting You , which cost Constantin $30M and was",FILM,,1,1
+person:straughan,Straughan,PERSON,,1,1
+person:materialists-is-69-positive,Materialists is 69% positive,PERSON,,1,1
+film:posttrak,PostTrak,FILM,,1,1
+person:designer-clothes-can-open-doors,designer clothes can open doors,PERSON,,1,1
+film:salas,Salas,FILM,,1,1
+film:star-trek-section-31,Star Trek: Section 31,FILM,,1,1
+film:while-at-gdc-netflix-games-showcased-spirit-crossing-by-spry,"While at GDC, Netflix Games showcased Spirit Crossing by Spry Fox (which was",FILM,,1,1
+film:version-of-hit-youtube-format,Version Of Hit YouTube Format,FILM,,1,1
+film:boss-fight-which-was,"Boss Fight, which was",FILM,,1,1
+film:jimmy-carr-comedy-podcast,Jimmy Carr Comedy Podcast,FILM,,1,1
+person:ernesto-contreras,Ernesto Contreras,PERSON,,1,1
+person:from-kids-under-12,from kids under 12,PERSON,,1,1
+person:is-billed,is billed,PERSON,,1,1
+person:so-you-can-just-be-authentic,so you can just be authentic,PERSON,,1,1
+film:newton,Newton,FILM,,1,1
+person:having-retired-from-acting-after,having retired from acting after,PERSON,,1,1
+film:welcome-to-mooseport,Welcome to Mooseport,FILM,,1,1
+person:prejudice-in-2005,Prejudice in 2005,PERSON,,1,1
+film:ten-actresses-have,TEN actresses have,FILM,,1,1
+person:timothee-chalamet,Timothee Chalamet,PERSON,,1,1
+film:james-mangold-s-a-complete-unknown,James Mangold's A Complete Unknown,FILM,,1,1
+film:alongside-a-smith-and-co,alongside A. Smith & Co,FILM,,1,1
+film:is-in-production-starring-koji-yakusho-who,"is in production, starring Koji Yakusho, who",FILM,,1,1
+person:norichika-ohba,Norichika Ohba,PERSON,,1,1
+film:steel-ball-run,Steel Ball Run,FILM,,1,1
+person:choi-min-sik,Choi Min-sik,PERSON,,1,1
+film:exhuma-and-big-bet,Exhuma and Big Bet,FILM,,1,1
+film:is-available-to,is available to,FILM,,1,1
+person:which-is-shooting-in-europe,which is shooting in Europe,PERSON,,1,1
+person:loving-mother,loving mother,PERSON,,1,1
+film:howard,Howard,FILM,,1,1
+person:most-recently,Most recently,PERSON,,1,1
+film:sony-s-kraven-the-hunter,Sony's Kraven the Hunter,FILM,,1,1
+person:hbo-max-series-station-eleven,HBO Max series Station Eleven,PERSON,,1,1
+film:mozart-in-the-jungle-and-the-motorcycle-diaries,Mozart in the Jungle and The Motorcycle Diaries,FILM,,1,1
+person:require-weekly-payment-of-compensation,require weekly payment of compensation,PERSON,,2,1
+film:professional-standards-and-protection-in-the-employment-of-w,Professional Standards and Protection in the Employment of Writers: For,FILM,Professional Standards and Protection in the Employment of Writers For,2,1
+person:3dot-productions,3dot Productions,PERSON,,1,1
+person:mortimer-can-currently-be-seen,Mortimer can currently be seen,PERSON,,1,1
+film:dougal-wilson-s-paddington-in-peru,Dougal Wilson's Paddington in Peru,FILM,,1,1
+film:in-the-us-on-jan,in the US on Jan,FILM,,1,1
+person:mortimer,Mortimer,PERSON,,1,1
+film:noah-baumbach-netflix-s,Noah Baumbach Netflix's,FILM,,1,1
+person:dave-filoni,Dave Filoni,PERSON,,1,1
+film:star-wars-ahsoka,Star Wars: Ahsoka,FILM,,1,1
+person:spirited-away,Spirited Away,PERSON,,1,1
+film:spirited-away,Spirited Away,FILM,,1,1
+film:look-if-you-were-to-bet-what-movie-will,"Look, if you were to bet what movie will",FILM,,1,1
+film:and-his-fanboys-will-really-go-crazy-when-gerwig,And his fanboys will really go crazy when Gerwig,FILM,,1,1
+film:willow,Willow,FILM,,1,1
+person:on-the-small-screen-has,on the small screen has,PERSON,,1,1
+film:gangs-of-london-and-stan-lee-s-lucky-man,Gangs of London and Stan Lee's Lucky Man,FILM,,1,1
+film:her-film-rest-stop,Her film Rest Stop,FILM,,1,1
+person:ferguson-rises,Ferguson Rises,PERSON,,1,1
+person:diane,Diané,PERSON,,1,1
+film:peacock-s-one-of-us-is-lying,Peacock's One Of Us Is Lying,FILM,,1,1
+film:previously-she-was-cfo-of-bamtech-media-which-was,"Previously, she was CFO of BAMTECH Media, which was",FILM,,1,1
+person:today-wary-of-movie-polemics,today wary of movie polemics,PERSON,,1,1
+film:are,Are,FILM,,1,1
+person:episodes-10,episodes 10,PERSON,,1,1
+film:swordsmith-village,Swordsmith Village,FILM,,1,1
+person:alongside-haase,alongside Haase,PERSON,,1,1
+film:dimitrij-schaad,Dimitrij Schaad,FILM,,1,1
+film:yen-says-she-started-writing-around-the-same-time-that-she,Yen says she started writing around the same time that she,FILM,,1,1
+film:hsieh-who-has,"Hsieh, who has",FILM,,1,1
+person:yang,Yang,PERSON,,1,1
+film:netflix-taiwanese,Netflix Taiwanese,FILM,,1,1
+person:sabine-boss,Sabine Boss,PERSON,,1,1
+person:jennifer-lawrence-lobbied-for-kinberg,Jennifer Lawrence lobbied for Kinberg,PERSON,,1,1
+film:x-men,X-Men,FILM,,1,1
+person:moretti,Moretti,PERSON,,1,1
+film:a-second-project-is-in-the-works-with-the-red-sox-that-s-exp,A second project is in the works with the Red Sox that's expected to,FILM,,1,1
+person:colin-barnicle,Colin Barnicle,PERSON,,1,1
+film:a-stand-alone-espn,a stand-alone ESPN,FILM,,1,1
+person:lost-birds,Lost Birds,PERSON,,1,1
+film:american-cinematographer-magazine-s-september,American Cinematographer Magazine's September,FILM,,1,1
+person:mehdi-hmili-a,Mehdi Hmili A,PERSON,,1,1
+film:tunisia-dear-john,Tunisia Dear John,FILM,,1,1
+person:shyam-bora-an,Shyam Bora An,PERSON,,1,1
+film:india-in-the-rearview,India In The Rearview,FILM,,1,1
+person:wadih-safieddinesearching,Wadih SafieddineSearching,PERSON,,1,1
+film:lebanon-prince-k-los-angeles,Lebanon Prince K: Los Angeles,FILM,,1,1
+person:ram-krishna-pokharelfollow-jorge,Ram Krishna PokharelFollow Jorge,PERSON,,1,1
+film:nepal-sanar,Nepal Sanar,FILM,,1,1
+person:labeouf,LaBeouf,PERSON,,1,1
+film:crystal-skull,Crystal Skull,FILM,,1,1
+person:naomi-watts,Naomi Watts,PERSON,,1,1
+person:musical-expands-to-4,musical expands to 4,PERSON,,1,1
+film:the-timothee-chalamet,The Timothée Chalamet,FILM,,1,1
+person:yeun,Yeun,PERSON,,1,1
+film:a24-s-lee-isaac-chung-directed-minari,A24's Lee Isaac Chung-directed Minari,FILM,,1,1
+person:joey-king,Joey King,PERSON,,1,1
+person:day,Day,PERSON,,1,1
+film:with-warp-films,with Warp Films,FILM,,1,1
+film:solar-opposites,Solar Opposites,FILM,,1,1
+film:park,Park,FILM,,1,1
+person:filmmaker-mika-gustafson,Filmmaker Mika Gustafson,PERSON,,1,1
+film:filmmaker-mika-gustafson,Filmmaker Mika Gustafson,FILM,,1,1
+person:social-injustice,social injustice,PERSON,,1,1
+film:actor-kendrick-sampson-justin-vaseur-the-insecure,Actor Kendrick Sampson Justin Vaseur The Insecure,FILM,,1,1
+person:hancock,Hancock,PERSON,,1,1
+film:the-little-things,The Little Things,FILM,,1,1
+person:caviezel,Caviezel,PERSON,,1,1
+film:sound-of-freedom,Sound of Freedom,FILM,,1,1
+person:vicky-jenson,Vicky Jenson,PERSON,,1,1
+film:spellbound,Spellbound,FILM,,1,1
+person:varma,Varma,PERSON,,1,1
+film:further-cast-members-include-palestinian-actor-kamel-el-bash,Further cast members include Palestinian actor Kamel El Basha who,FILM,,1,1
+person:wreaked-havoc-on-her-love-life,wreaked havoc on her love life,PERSON,,1,1
+person:of-little-fires-everywhere,of Little Fires Everywhere,PERSON,,1,1
+film:lexi-underwood,Lexi Underwood,FILM,,1,1
+person:russo,Russo,PERSON,,1,1
+film:robotech-for-sony,Robotech for Sony,FILM,,1,1
+person:jasna-djuricic,Jasna Djuricic,PERSON,,1,1
+person:whose-trailer-hit-screens-last-week,whose trailer hit screens last week,PERSON,,1,1
+film:joaquin-phoenix,Joaquin Phoenix,FILM,,1,1
+film:feature-doc-about-four-children-who-survived,Feature Doc About Four Children Who Survived,FILM,,1,1
+film:money-hand-over-fist,money hand over fist,FILM,,1,1
+person:giving-a-shoutout-to-fans,giving a shoutout to fans,PERSON,,1,1
+film:plane,Plane,FILM,,1,1
+film:hay-with-games-based-on-its-ip,Hay With Games Based On Its IP,FILM,,1,1
+film:star-trek-starfleet-academy,Star Trek: Starfleet Academy,FILM,,1,1
+person:2024-11-02am-add-us,2024 11:02am Add us,PERSON,,1,1
+person:kristine-froseth,Kristine Froseth,PERSON,,1,1
+person:megan-boone,Megan Boone,PERSON,,1,1
+film:former-the-blacklist,Former The Blacklist,FILM,,1,1
+film:globally-in,globally in,FILM,,1,1
+film:on-july,on July,FILM,,1,1
+film:globally,globally,FILM,,1,1
+person:lucy-halliday,Lucy Halliday,PERSON,,1,1
+person:cate-blanchett,Cate Blanchett,PERSON,,1,1
+film:from-director-chase-joynt-it,"From director Chase Joynt, it",FILM,,1,1
+person:hanks,Hanks,PERSON,,1,1
+person:borg,Borg,PERSON,,1,1
+film:james-gunn-s-the-suicide-squad,James Gunn's The Suicide Squad,FILM,,1,1
+person:amsing,Amsing,PERSON,,1,1
+film:netflix-s-love,Netflix's Love,FILM,,1,1
+person:whettnall,Whettnall,PERSON,,1,1
+film:netflix-s-wages-of-fear-and-the-starz,Netflix's Wages of Fear and the Starz,FILM,,1,1
+film:in-the-summer,in the summer,FILM,,1,1
+studio:searchlight-pictures,Searchlight Pictures,STUDIO,,2,1
+film:korean-hit-parasite-in-2020-became-the-first-foreign-languag,Korean hit Parasite in 2020 became the first foreign-language movie to,FILM,,1,1
+person:chernin,Chernin,PERSON,,1,1
+person:by-henry-is-completely-new,by Henry is completely new,PERSON,,1,1
+film:this,This,FILM,,1,1
+person:jingle-jangle-a-christmas-journey,Jingle Jangle: A Christmas Journey,PERSON,,1,1
+film:upcoming-netflix-uk,Upcoming Netflix UK,FILM,,1,1
+film:backed-by-amblin-entertainment,backed by Amblin Entertainment,FILM,,1,1
+person:gael-garcia-bernal,Gael Garcia Bernal,PERSON,,1,1
+film:mexican,Mexican,FILM,,1,1
+person:elizabeth-banks,Elizabeth Banks,PERSON,,1,1
+person:abbasi-s-border,Abbasi's Border,PERSON,,1,1
+film:them-globally,them globally,FILM,,1,1
+person:mentoring-over-the-next-year,mentoring over the next year,PERSON,,1,1
+film:two,Two,FILM,,1,1
+film:earnings-after-market-close-today-with-the-call-at,earnings after market close today with the call at,FILM,,1,1
+person:mckay,McKay,PERSON,,1,1
+person:barantini,Barantini,PERSON,,1,1
+film:graham,Graham,FILM,,1,1
+person:sarandos-told-investors,Sarandos told investors,PERSON,,1,1
+film:animated,Animated,FILM,,1,1
+film:rivals-will,Rivals will,FILM,,1,1
+person:turner-is-tv-presenter-declan-o-hara,Turner is TV presenter Declan O'Hara,PERSON,,1,1
+film:poldark,Poldark,FILM,,1,1
+film:next-year,next year,FILM,,1,1
+film:the-special,The special,FILM,,1,1
+film:lyle,LYLE,FILM,,1,1
+person:taylor-swift,Taylor Swift,PERSON,,1,1
+film:amsterdam,Amsterdam,FILM,,1,1
+person:production-with-a-200mil-gross-budget,production with a $200mil gross budget,PERSON,,1,1
+film:on-a-netflix,On a Netflix,FILM,,1,1
+person:makayla-s-voice,Makayla's Voice,PERSON,,1,1
+person:universal-s-elizabeth-banks,Universal's Elizabeth Banks,PERSON,,1,1
+film:cocaine-bear,Cocaine Bear,FILM,,1,1
+person:women-of-comedy,Women of Comedy,PERSON,,1,1
+person:pitching-their-wares,pitching their wares,PERSON,,1,1
+film:movie,Movie,FILM,,1,1
+film:the-final-season-on-thursday,the final season on Thursday,FILM,,1,1
+person:clearly-the-josh-cooley,Clearly the Josh Cooley,PERSON,,1,1
+film:paramount-hasbro-entertainment,Paramount Hasbro Entertainment,FILM,,1,1
+person:its-late-frontman-lou-reed,its late frontman Lou Reed,PERSON,,1,1
+film:untitled-todd-haynes-documentary-todd-haynes,Untitled Todd Haynes Documentary Todd Haynes,FILM,,1,1
+person:when-david-ellison,when David Ellison,PERSON,,1,1
+studio:skydance-media,Skydance Media,STUDIO,,1,1
+person:addison-rae,Addison Rae,PERSON,,1,1
+film:tristar-pictures-and-spyglass-media-group-s-thanksgiving-son,TriStar Pictures and Spyglass Media Group's Thanksgiving Sony TriStar,FILM,,1,1
+film:releasing-s-ray-liotta-crime-thriller,Releasing's Ray Liotta crime thriller,FILM,,1,1
+studio:lionsgate,Lionsgate,STUDIO,,1,1
+film:all-the-right-moves-to-become,all the right moves to become,FILM,,1,1
+person:david-harbour,David Harbour,PERSON,,1,1
+film:columbia-pictures-gran-turismo,Columbia Pictures GRAN TURISMO,FILM,,1,1
+person:biographer-andrew-morton,biographer Andrew Morton,PERSON,,1,1
+film:in-fall,in fall,FILM,,1,1
+person:oscar-winning,Oscar-winning,PERSON,,1,1
+film:a-jeff-pope-penned-drama-about-jean-charles-de-menezes,a Jeff Pope-penned drama about Jean Charles de Menezes,FILM,,1,1
+person:french-actress-suliane-brahim,French actress Suliane Brahim,PERSON,,1,1
+film:the-swarm,The Swarm,FILM,,1,1
+person:wars-projects-are-rehashed,wars projects are rehashed,PERSON,,1,1
+film:recent,Recent,FILM,,1,1
+person:christian-slater,Christian Slater,PERSON,,1,1
+film:the-r-rated-sci-fi-drama-is-based-on-the-m-t-anderson-novel-,The R-rated sci-fi drama is based on the M.T. Anderson novel and,FILM,,1,1
+person:drew-on-the-filmmaker-s-experience,drew on the filmmaker's experience,PERSON,,1,1
+person:musician-ray-blk,musician Ray BLK,PERSON,,1,1
+film:top-boy,Top Boy,FILM,,1,1
+person:kamila-andini,Kamila Andini,PERSON,,1,1
+person:putri-marino,Putri Marino,PERSON,,1,1
+film:edwin-s,Edwin's,FILM,,1,1
+person:glow-brightly-in-streamer-heaven,glow brightly in streamer heaven,PERSON,,1,1
+film:song-became-the-first-south-korean-male-actor-to,Song became the first South Korean male actor to,FILM,,1,1
+person:globe-for,Globe for,PERSON,,1,1
+film:amadeus,Amadeus,FILM,,1,1
+film:dates,Dates,FILM,,1,1
+person:dano,Dano,PERSON,,1,1
+person:think-like-a-dog,Think Like a Dog,PERSON,,1,1
+film:hsueh-shih-ling,Hsueh Shih-Ling,FILM,,1,1
+person:not-only,not only,PERSON,,1,1
+film:air,Air,FILM,,1,1
+film:at-sitges-trinca,"At Sitges, Trinca",FILM,,1,1
+person:stanfield-most-recently,Stanfield most recently,PERSON,,1,1
+film:sony-s-the-book-of-clarence,Sony's The Book of Clarence,FILM,,1,1
+person:messina-most-recently,Messina most recently,PERSON,,1,1
+film:bleecker-street-s-i-s-s,Bleecker Street's I.S.S,FILM,,1,1
+person:levine-most-recently,Levine most recently,PERSON,,1,1
+film:hulu-s-tiny-beautiful-things-and-big-sky,Hulu's Tiny Beautiful Things and Big Sky,FILM,,1,1
+person:next-he-is-set-to,Next he is set to,PERSON,,1,1
+film:francesco-lucente-s-starbright,Francesco Lucente's Starbright,FILM,,1,1
+person:yusuke-hirota,Yusuke Hirota,PERSON,,1,1
+film:netflix-yesterday-acquired-pieces-of-a-woman-which,"Netflix yesterday acquired Pieces Of A Woman, which",FILM,,1,1
+person:films-shot-in-new-york,films shot in New York,PERSON,,1,1
+film:on,On,FILM,,1,1
+person:but-it-s-rare-outside-the-zones,but it's rare outside the zones,PERSON,,1,1
+person:named-the-duchess-of-loughborough,named the Duchess of Loughborough,PERSON,,1,1
+film:gone-girl,Gone Girl,FILM,,1,1
+person:nithiwat-tharatorn,Nithiwat Tharatorn,PERSON,,1,1
+film:analog-squad,Analog Squad,FILM,,1,1
+film:online-in-july,online in July,FILM,,1,1
+person:nacho-faerna,Nacho Faerna,PERSON,,1,1
+film:directed-by-gonzalo-lopez-gallego,Directed By Gonzalo López-Gallego,FILM,,1,1
+person:2021-12-11pm-add-us,2021 12:11pm Add us,PERSON,,1,1
+film:myles-clohessy-s,Myles Clohessy's,FILM,,1,1
+person:interviewed-pic-s-star-kathryn-newton,interviewed pic's star Kathryn Newton,PERSON,,1,1
+film:disney-channel-s-secrets-of-sulphur-springs,Disney Channel's Secrets of Sulphur Springs,FILM,,1,1
+film:star-wars-young-jedi-adventures,Star Wars: Young Jedi Adventures,FILM,,1,1

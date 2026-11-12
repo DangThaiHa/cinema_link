@@ -1,0 +1,14 @@
+# Cấu hình Neo4j cũ, không dùng trong pipeline ArangoDB hiện tại.
+services:
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: film_kg_neo4j
+    ports:
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt
+    environment:
+      NEO4J_AUTH: neo4j/filmkg12345
+      NEO4J_PLUGINS: '["apoc", "graph-data-science"]'
+      NEO4J_dbms_security_procedures_unrestricted: "gds.*,apoc.*"
+    volumes:
+      - ./neo4j_data:/data
