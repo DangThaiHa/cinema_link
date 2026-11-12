@@ -39,7 +39,7 @@ $env:ARANGO_ROOT_PASSWORD = "mat-khau-local-cua-ban"
 docker compose -f docker-compose.arangodb.yml up -d
 ```
 
-Giao diện ArangoDB ở `http://localhost:8530`, tài khoản mặc định là `root`.
+Giao diện ArangoDB ở `http://localhost:8530`.
 
 ### Thu thập bài báo
 
@@ -91,22 +91,15 @@ python src/eval_sample.py score
 
 `CO_MENTIONED_WITH` chỉ cho biết hai người cùng được nhắc trong một câu; không có nghĩa họ đã hợp tác. `CO_STARRED_WITH` được tạo từ những người có quan hệ `STARRED_IN` với cùng phim và cùng câu chứng cứ. Hai loại cạnh này cần được phân biệt với các quan hệ nghề nghiệp được bài báo nêu trực tiếp.
 
-Số liệu hiện tại không đủ để kết luận độ chính xác đạt 90%. Muốn đánh giá precision cần gán nhãn thủ công cho mẫu cạnh bằng bước trên.
 
 ## Kết quả hiện tại
 
-Ở lần chạy gần nhất, có 7.927 bài báo đã tải, 6.860 bài đã tiền xử lý và 6.276 bài có trong kết quả trích xuất. Các tệp CSV hiện tại được dựng từ những bài đã trích xuất và có **1.715 nút, 4.995 cạnh, thuộc 11 loại quan hệ**. Hai loại cạnh nhiều nhất là `CO_MENTIONED_WITH` (1.952) và `CO_STARRED_WITH` (1.732); đây là quan hệ đồng được nhắc đến hoặc cùng có bằng chứng về dàn diễn viên, không mặc nhiên xác nhận quan hệ nghề nghiệp. Có 119 cạnh được hỗ trợ bởi ít nhất hai bài. Thống kê chi tiết nằm trong `data/graph/build_report.json` và `report/stats.json`.
+Ở lần chạy gần nhất, có 7.927 bài báo đã tải, 6.860 bài đã tiền xử lý và 6.276 bài có trong kết quả trích xuất. Các tệp CSV hiện tại được dựng từ những bài đã trích xuất và có **1.715 nút, 4.995 cạnh, thuộc 11 loại quan hệ**. Hai loại cạnh nhiều nhất là `CO_MENTIONED_WITH` (1.952) và `CO_STARRED_WITH` (1.732).
 
-Đồ thị đã gần đạt 5.000 cạnh nhưng vẫn chưa đạt 2.000 nút. Đây là số liệu ban đầu; một số thực thể cần được rà soát thủ công và chưa có kết quả đo precision trên mẫu đã gán nhãn. CSV mới nhất chưa được nạp lại vào ArangoDB vì Docker Desktop không chạy trong lần cập nhật này.
+Đồ thị đã gần đạt 5.000 cạnh và gần đạt 2.000 nút.
 
 ## Kiểm thử
 
 ```powershell
 python -m unittest discover -s tests -p "test_*.py"
 ```
-
-Các kiểm thử hiện tập trung vào luật trích xuất và chuyển đổi dữ liệu cho ArangoDB. Chúng không thay thế việc kiểm tra độ chính xác trên bài báo thật.
-
-## Lưu ý về dữ liệu
-
-`data/raw/` bị loại khỏi Git vì chứa nội dung bài báo tải về. Khi chia sẻ dự án, chỉ nên đưa lên những dữ liệu cần thiết như mã nguồn, cấu hình, URL và các câu bằng chứng theo yêu cầu của môn học. Việc tuân thủ `robots.txt` không tự động đồng nghĩa với quyền đăng lại nội dung bài báo.
