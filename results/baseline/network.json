@@ -1,0 +1,12 @@
+{
+  "actors": 6813,
+  "pairs": 36939,
+  "components": 159,
+  "largest": 6167,
+  "diameter": 11,
+  "mean": 4.953574004459402,
+  "clustering": 0.7766709724937914,
+  "null_mean": 3.5115214888096014,
+  "null_clustering": 0.009393757320780197,
+  "sigma": 58.610363179588205
+}

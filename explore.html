@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CinemaLink · Tra cứu diễn viên</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#212038;--muted:#686980;--purple:#6244d9;--line:#e4e4ef;--soft:#f0edff}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#f2efff 0,transparent 42%),#f7f7fc;font:15px/1.5 "Segoe UI",Arial,sans-serif;color:var(--ink)}
+button,input,select{font:inherit;color:inherit}
+a,button{cursor:pointer;color:var(--purple);text-decoration:none}
+button{background:none;border:none;padding:0;text-align:left}
+button:hover,a:hover{text-decoration:underline}
+nav,main{max-width:1260px;margin:auto;padding:0 30px}
+main{padding-bottom:30px}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+nav,.row,.tabs,.controls,.title,.person,.legend,.search{display:flex;align-items:center;gap:12px}
+nav{height:70px;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:750;letter-spacing:-1px;color:var(--ink);margin-right:24px}
+.brand svg{background:linear-gradient(135deg,#9177ff,#5436c6);border-radius:12px;padding:7px}
+nav>a:not(.brand){display:flex;align-items:center;height:100%;font-size:14px;font-weight:600;color:var(--muted)}
+nav a.current{color:var(--purple);border-bottom:3px solid var(--purple)}
+.search{position:relative;background:#f7f7fc;border-radius:12px;border:1px solid var(--line);padding:10px 14px;margin-left:auto;width:min(43%,460px)}
+.search:focus-within{border-color:#9c89ea}
+input{outline:0;min-width:0;width:100%;background:transparent;border:none;font-size:15px}
+#results{position:absolute;top:calc(100% + 8px);left:0;right:0;max-height:58vh;overflow:auto;z-index:4;background:white;box-shadow:0 10px 36px #3020641f;border:1px solid var(--line);padding:6px;border-radius:12px}
+#results button{width:100%;padding:10px;border-radius:8px;display:block;color:var(--ink)}
+#results button:hover,#results button:focus{background:var(--soft);text-decoration:none}
+#results small,small{display:block;font-size:13px;color:var(--muted)}
+#leaders{margin:0 0 16px;padding:17px}
+.leaders-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px}
+.leaders-head p{margin-top:3px;color:var(--muted);font-size:12px}
+.leader-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;padding:0;margin:13px 0 0}
+.leader-list li{min-width:0}
+.leader-list button{display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;gap:10px;width:100%;padding:10px;border:1px solid var(--line);border-radius:12px;background:white;color:var(--ink);transition:transform .16s,border-color .16s,box-shadow .16s}
+.leader-list button:hover{transform:translateY(-1px);border-color:#cfc4fa;box-shadow:0 5px 15px #3020640b;text-decoration:none}
+.leader-rank{display:grid;place-items:center;width:44px;height:30px;border-radius:10px;background:var(--soft);color:var(--purple);font-size:13px;font-weight:700}
+.leader-name{min-width:0}
+.leader-name b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+.leader-name small{margin-top:2px;font-size:11px}
+.leader-score{color:#5845a4;font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.title{justify-content:space-between;gap:18px;margin:6px 0 20px;padding:18px 22px;border:1px solid #e6e1fa;border-radius:20px;background:linear-gradient(115deg,#fff,#f8f6ff);box-shadow:0 8px 26px #3020640b}
+h1,h2,h3,p{margin:0}
+h1{font-size:30px;letter-spacing:-.9px;line-height:1.3}
+h2{font-size:18px;letter-spacing:-.35px}
+h3{font-size:15px}
+.person{gap:17px;min-width:0}
+.portrait{position:relative;display:grid;place-items:center;width:92px;height:112px;flex:none;overflow:hidden;border:3px solid white;border-radius:16px;background:linear-gradient(145deg,#e7e0ff,#d6f1ed);box-shadow:0 5px 16px #392d6c1a}
+#avatar{display:grid;place-items:center;width:100%;height:100%;color:#5436c6;font-size:30px;font-weight:700}
+#portrait-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#portrait-info{margin:-8px 0 16px;padding:8px 12px;border:1px solid var(--line);border-radius:11px;background:#fff}
+#portrait-info summary{font-size:12px;color:var(--muted)}
+#portrait-credit{max-width:560px;margin-top:8px;font-size:11px;line-height:1.4}
+#portrait-credit a{color:#6654aa;text-decoration:underline;text-underline-offset:2px}
+.person-copy{min-width:0}
+.person-copy h1{overflow-wrap:anywhere}
+#subtitle{font-size:14px;color:var(--muted);margin-top:5px}
+#chat{background:linear-gradient(135deg,#7458e8,#5738ca);color:white;border-radius:11px;font-size:14px;padding:12px 17px;font-weight:650;box-shadow:0 5px 15px #6244d92e;transition:transform .16s,box-shadow .16s}
+#chat:hover{color:white;text-decoration:none;transform:translateY(-1px);box-shadow:0 8px 20px #6244d93d}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(355px,1fr);gap:18px}
+section{border:1px solid var(--line);border-radius:18px;background:#ffffffed;min-width:0;padding:20px;box-shadow:0 5px 18px #20124407}
+.row{justify-content:space-between;flex-wrap:wrap}
+select{font-size:13px;border:1px solid #deddec;border-radius:9px;background:white;max-width:52%;padding:7px 9px}
+.legend{gap:18px;font-size:12px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+.legend span:before{content:"";display:inline-block;background:var(--c);width:9px;height:9px;border-radius:50%;margin-right:6px}
+#net{background:radial-gradient(#eae8f5 .8px,transparent .9px) 0 0/16px 16px;margin:10px -10px 0;overflow:auto}
+#net svg{width:100%;display:block;min-width:510px}
+g[role]{cursor:pointer}
+g[role]:hover circle,g[role]:focus circle{stroke:#222046;stroke-width:3}
+g[role]:hover text{font-weight:700}
+#pages{display:flex;align-items:center;gap:12px}
+#pages button{background:var(--soft);padding:4px 10px;border-radius:8px}
+#pages button:disabled{opacity:.4}
+#detail{margin-top:10px;background:#f7f6ff;padding:14px;border:1px solid #eeebfb;border-radius:12px;font-size:14px}
+.tabs{border-radius:10px;padding:4px;gap:4px;background:#f3f3fa;margin:14px 0}
+.tabs button{flex:1;text-align:center;padding:8px 3px;font-size:13px;font-weight:600;color:var(--muted)}
+.tabs button.active{background:white;border-radius:8px;color:var(--purple);box-shadow:0 1px 5px #21204716}
+#scores{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}
+.score{padding:12px;background:#f7f7fc;border-radius:11px}
+.score:first-child{background:#f0edff;color:#5739c4}
+.score b{font-size:21px;font-variant-numeric:tabular-nums;letter-spacing:-.5px}
+.stat{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #f0eff7;padding:7px 0;font-size:13px;color:#54556a}
+.stat b{color:var(--ink);text-align:right;max-width:56%}
+details{font-size:14px;border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:6px;line-height:1.65}
+#help{border:0;color:var(--muted);padding-bottom:0;font-size:13px}
+#relations{margin:18px 0 36px}
+#relations>h2{margin-bottom:5px}
+#intro{margin:4px 0 14px}
+.ref{margin:10px 0;padding:12px 14px;border-left:3px solid #c8bdfd;background:#faf9ff;overflow-wrap:anywhere}
+.ref p{margin:4px 0}
+.partners{display:flex;flex-wrap:wrap;gap:8px}
+.partners button{background:var(--soft);border-radius:9px;padding:7px 10px;font-size:13px}
+#status{color:var(--muted)}
+[hidden]{display:none!important}
+@media(max-width:940px){.grid{grid-template-columns:1fr}nav,main{padding:0 16px}.brand{margin-right:0}nav{gap:16px}#net svg{max-height:510px}#scores{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:680px){nav{height:auto;flex-wrap:wrap;gap:12px;padding:12px 14px}.brand{font-size:20px;margin-right:auto}.brand svg{width:30px;height:30px}nav>a:not(.brand){font-size:13px}.search{width:100%;order:4}main{padding:0 14px 22px}#leaders{padding:13px}.leader-list{grid-template-columns:1fr}.leaders-head{align-items:flex-start;flex-direction:column;gap:2px}.title{align-items:flex-start;padding:14px;margin:4px 0 14px}.person{gap:12px;align-items:center}.portrait{width:68px;height:84px;border-radius:13px}#avatar{font-size:22px}.person-copy h1{font-size:22px;letter-spacing:-.5px}.person-copy #subtitle{font-size:12px;line-height:1.45}.title{flex-wrap:wrap}#chat{padding:9px 12px;margin-left:80px}#portrait-credit{font-size:10px}section{padding:14px}#scores{grid-template-columns:repeat(2,1fr)}.legend{gap:9px}#net svg{min-width:0}#net{margin:6px -12px}select{max-width:100%}#subtitle{font-size:13px}}
+</style>
+</head>
+<body>
+<header><nav>
+<a class="brand" href="/"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linejoin="round"><path d="M4 4h16v13H10l-5 4v-4H4z M10 8l5 3-5 3z"/></svg>CinemaLink</a>
+<a href="/">Trò chuyện</a><a class="current" href="/explore">Tra cứu</a>
+<form class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#706d86" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
+<input type="search" placeholder="Tên, biệt danh, viết tắt, mã…" maxlength="120" aria-label="Tìm theo tên" autocomplete="off"><div id="results" hidden></div></form></nav></header>
+<main>
+<div id="status" role="status"></div>
+<section id="leaders" aria-labelledby="leaders-title">
+<div class="leaders-head"><div><h2 id="leaders-title">Top 10 theo PageRank trên đồ thị gốc</h2><p>Hạng tính trên toàn bộ đồ thị có hướng. Các nút bằng điểm được sắp theo mã nút.</p></div><select id="rank-mode" aria-label="Phạm vi bảng xếp hạng"><option value="all">Toàn bộ đồ thị</option><option value="actors">Chỉ diễn viên</option></select><small id="leaders-status" role="status"></small></div>
+<ol id="leaders-list" class="leader-list"></ol>
+</section>
+<div id="profile" hidden>
+<div class="title"><div class="person"><div class="portrait"><div id="avatar"></div><img id="portrait-image" alt="" hidden></div><div class="person-copy"><h1></h1><p id="subtitle"></p></div></div><a id="chat" href="/">Hỏi CinemaLink ↗</a></div>
+<details id="portrait-info" hidden><summary>Thông tin ảnh</summary><small id="portrait-credit"></small></details>
+<div class="grid">
+<section>
+<div class="row"><h2>Mạng quan hệ</h2><select id="filter" aria-label="Lọc theo tác phẩm"></select></div>
+<div class="legend"><span style="--c:#6949de">Đang xem</span><span style="--c:#0a9d8a">Phim</span><span style="--c:#597fe1">Bạn diễn</span><span style="--c:#e69b39">Quan hệ khác</span></div>
+<div id="net"></div>
+<div class="row"><small id="count"></small><div id="pages"></div></div>
+<div id="detail" aria-live="polite">Chọn một nút để xem quan hệ và nguồn báo.</div>
+</section>
+<section>
+<h2>Chỉ số mạng</h2>
+<div class="tabs"><button id="base">Đồ thị gốc</button><button id="cast">Mạng bạn diễn</button></div>
+<small id="scope"></small><div id="scores"></div><div id="metrics"></div>
+<details id="help"><summary>Cách đọc các chỉ số</summary>
+<p>Đồ thị gốc dùng PageRank có hướng và cộng đồng Leiden từ các bài báo đã thu thập. Bậc đếm hàng xóm riêng biệt. Hạt nhân cộng đồng có bậc nội bộ cao nhất. Nếu bằng bậc, ưu tiên hạng PageRank gốc tốt hơn.</p>
+<p>Mạng bạn diễn nối hai người nếu cùng có quan hệ diễn xuất với một phim. Mỗi cặp tính một lần. PageRank và thứ hạng luôn lấy từ đồ thị gốc. Chuyển thẻ chỉ đổi các chỉ số cấu trúc như bậc, k-core và khoảng cách.</p>
+<p>Chỉ số k-core là k lớn nhất sao cho nút còn nằm trong một mạng con mà mỗi nút có ít nhất k hàng xóm trong đó. Các khoảng cách chỉ tính đến những nút khác có thể đi tới trên mạng vô hướng. Hệ số phân cụm đo tỷ lệ cặp hàng xóm có liên kết với nhau.</p></details>
+</section>
+</div>
+<section id="relations"><h2>Quan hệ và nguồn báo</h2><small id="intro">Mỗi quan hệ có đường dẫn tới bài báo. Hai vai trò với cùng một phim chỉ đóng góp một đơn vị vào bậc.</small><div id="list"></div></section>
+</div></main><script src="/explore.js"></script></body></html>

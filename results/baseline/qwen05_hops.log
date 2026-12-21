@@ -1,0 +1,51 @@
+[{'nodes': 11718, 'groups': 249, 'baseline': 227}]
+[{'links': 17091, 'types': 17, 'evidence': 19817}]
+Ngô Thanh Vân và Gemma Chan đóng chung phim gì? Neo4j + Qwen 1.03 Trong phim The Creator, Ngô Thanh Vân là diễn viên [1] và Gemma Chan là diễn viên [2].
+verified 2 2
+Nối Ngô Thanh Vân với Dhanush Neo4j · BFS 0.43 Đường ngắn nhất gồm 3 diễn viên trung gian và 4 phim.
+1. Ngô Thanh Vân [1] và Allison Janney [2] cùng có tên trong dàn diễn viên của The Creator.
+2. Allison Janney [3] và Kate McKinnon [4] cùng có tên trong dàn diễn viên của The Roses.
+3. Kate McKinnon [5] và Ryan Gosling [6] cùng có tên trong dàn diễn viên của Barbie.
+4. Ryan Gosling [7] và Dhanush [8] cùng có tên trong dàn diễn viên của The Gray Man.
+verified 8 6
+Neo4j shortest 8
+hop 1 1 The Creator True
+hop 2 1 The Roses True
+hop 3 1 Barbie True
+hop 4 1 The Gray Man True
+actor Allison Janney 'Allison Janney' True
+actor Kate McKinnon 'Kate McKinnon' True
+actor Ryan Gosling 'Ryan Gosling' True
+Nối Idris Elba với Vijay Neo4j · BFS 0.3 Đường ngắn nhất gồm 5 diễn viên trung gian và 6 phim.
+1. Idris Elba [1] và Rebecca Ferguson [2] cùng có tên trong dàn diễn viên của A House of Dynamite.
+2. Rebecca Ferguson [3] và Dave Bautista [4] cùng có tên trong dàn diễn viên của Dune Part Two.
+3. Dave Bautista [5] và Jessica Henwick [6] cùng có tên trong dàn diễn viên của Glass Onion: A Knives Out Mystery.
+4. Jessica Henwick [7] và Dhanush [8] cùng có tên trong dàn diễn viên của The Gray Man.
+5. Dhanush [9] và Rashmika Mandanna [10] cùng có tên trong dàn diễn viên của Kuberaa.
+6. Rashmika Mandanna [11] và Vijay [12] cùng có tên trong dàn diễn viên của Varisu.
+verified 12 6
+Neo4j shortest 12
+hop 1 1 A House of Dynamite True
+hop 2 1 Dune Part Two True
+hop 3 1 Glass Onion: A Knives Out Mystery True
+hop 4 1 The Gray Man True
+hop 5 1 Kuberaa True
+hop 6 1 Varisu True
+actor Rebecca Ferguson 'Idris Elba' False
+actor Dave Bautista 'Dave Bautista' True
+actor Jessica Henwick 'Jessica Henwick' True
+actor Dhanush 'Dhanush' True
+actor Rashmika Mandanna 'Rashmika Mandanna' True
+Nối Ngô Thanh Vân với Dhanush qua Gemma Chan Neo4j · BFS 0.27 Đường nối qua Gemma Chan gồm 4 bước.
+1. Ngô Thanh Vân [1] và Gemma Chan [2] cùng có tên trong dàn diễn viên của The Creator.
+2. Gemma Chan [3] và Chris Pine [4] cùng có tên trong dàn diễn viên của Don't Worry Darling.
+3. Chris Pine [5] và Regé-Jean Page [6] cùng có tên trong dàn diễn viên của Dungeons & Dragons Honor Among Thieves.
+4. Regé-Jean Page [7] và Dhanush [8] cùng có tên trong dàn diễn viên của The Gray Man.
+verified 8 5
+hop 1 1 The Creator True
+hop 2 1 Don't Worry Darling True
+hop 3 1 Dungeons & Dragons Honor Among Thieves True
+hop 4 1 The Gray Man True
+actor Gemma Chan 'Gemma Chan' True
+actor Chris Pine 'Chris Pine' True
+actor Regé-Jean Page 'Regé-Jean Page' True

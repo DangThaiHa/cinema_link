@@ -1,0 +1,22 @@
+OK 5006 articles 11718 nodes 17091 edges 19817 evidence records
+Identity OK 11718
+Leiden and Louvain OK 11718
+Passed 46 of 46 []
+Context and profile OK
+Extended 9/9
+Profiles OK 11718 6614
+PageRank OK 11718 nodes, 6614 actors, 249 hubs
+100/100 OK 76 connected, 24 disconnected
+Counter({'yes': 132, 'unknown': 7, 'no': 2}) 0.9833007119144935
+24 Katherine Parkinson That Christmas VOICED_IN ?
+44 Christopher Nolan Oscar 2024 – Best Director NOMINATED_FOR WON_AWARD
+52 Detective Conan vs. Kid the Phantom Thief Rikiya Koyama VOICED_IN ?
+54 Lu Yanting Ne Zha 2 VOICED_IN ?
+62 Jake Johnson Spider-Man Across the Spider-Verse VOICED_IN ?
+66 Abhimanyu Singh Luv You Shankar VOICED_IN ?
+117 Harrd Disk Udoyrraj Baruah WROTE_SCREENPLAY WROTE_SCREENPLAY DIRECTED
+137 Demon Slayer: Kimetsu No Yaiba - To The Hashira Training Natsuki Hanae VOICED_IN ?
+141 M.V. Satyanarayana Ramayana: The Legend Of Prince Rama VOICED_IN ?
+Đã chạy xong. Xem riêng các mẫu khác nhãn và chưa đủ bằng chứng ở trên.
+Counter({'same_credit': 226, 'name_context': 47})
+compact 10

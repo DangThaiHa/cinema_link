@@ -1,0 +1,12 @@
+{
+  "nodes": 11718,
+  "relations": 17091,
+  "evidence": 19817,
+  "groups": 249,
+  "actors": 6614,
+  "alias_count": 341,
+  "split": 7,
+  "modularity": 0.8031541420632817,
+  "algorithm": "Leiden",
+  "seed": 2
+}

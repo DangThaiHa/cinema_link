@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CinemaLink · Trò chuyện về điện ảnh</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#201f32;--muted:#66677d;--violet:#6244d9;--line:#e6e5ef;--pale:#f1eeff}
+body{margin:0;background:radial-gradient(ellipse at 70% 0,#f6f3ff 0,transparent 38%),#fff;color:var(--ink);font:15px/1.58 "Segoe UI",Arial,sans-serif;display:flex;height:100vh;height:100dvh}
+button,textarea{font:inherit;color:inherit;border:0;background:none;padding:0}
+button,summary{cursor:pointer}
+button{display:inline-flex;align-items:center;gap:9px;text-align:left;line-height:1.42;border-radius:11px}
+button:hover,summary:hover{color:var(--violet);background:var(--pale)}
+button:disabled{cursor:default;opacity:.5}
+:focus-visible{outline:3px solid #b3a1ff;outline-offset:2px}
+svg{flex:none;display:block}
+[hidden]{display:none!important}
+aside{width:268px;flex:none;display:flex;flex-direction:column;gap:16px;padding:23px 16px 15px;background:linear-gradient(180deg,#f8f7ff,#f7f7fc 48%);border-right:1px solid var(--line)}
+.brand{font-size:23px;font-weight:750;letter-spacing:-1px;display:flex;align-items:center;gap:10px;margin:0 7px 8px}
+.logo{background:linear-gradient(140deg,#8d74fe,#5436c6);color:white;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;flex:none}
+#new,#send{background:var(--violet);color:white;justify-content:center;box-shadow:0 3px 7px #4d31ad18}
+#new{font-size:14px;font-weight:600;padding:12px}
+#new:hover,#send:hover{background:#5031c5}
+nav{overflow:auto;flex:1}
+.caption{color:var(--muted);font-size:12px;font-weight:600;margin:12px 10px}
+.entry{display:flex;align-items:center;border-radius:10px;margin:3px 0}
+.entry button:first-child{flex:1;min-width:0;padding:11px;font-size:14px}
+.entry span,header strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.entry.active{background:#eae6ff;color:#5131c4}
+.delete{padding:7px;margin-right:3px;color:#79788d}
+main{display:flex;flex-direction:column;flex:1;min-width:0}
+header{height:68px;flex:none;display:flex;align-items:center;gap:12px;border-bottom:1px solid #e6e5efb8;padding:0 28px;background:#ffffffd9;backdrop-filter:blur(14px)}
+header strong{flex:1;font-size:15px;font-weight:600}
+header button,#close{padding:8px;color:var(--muted);font-size:13px;white-space:nowrap}
+#menu,#close,#veil{display:none}
+#scroll{overflow-y:auto;flex:1;overscroll-behavior:contain}
+.wrap{max-width:818px;padding:0 26px;margin:auto}
+#home{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100%;padding-top:24px;padding-bottom:32px;text-align:center}
+h1{font-size:clamp(28px,3.4vw,42px);letter-spacing:-1.5px;line-height:1.15;margin:15px 0 10px}
+h1 span{color:var(--violet)}
+#home p{color:var(--muted);margin:0 0 30px;max-width:470px;font-size:16px}
+#ideas{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:666px}
+#ideas button{border:1px solid var(--line);background:#ffffffd9;padding:17px 15px;gap:13px;font-size:14px;font-weight:500;border-radius:16px;box-shadow:0 4px 16px #27204608;transition:transform .18s,border-color .18s,box-shadow .18s}
+#ideas button:hover{border-color:#c4b6fd;box-shadow:0 10px 24px #4d31ad12;transform:translateY(-2px)}
+#ideas i{padding:10px;border-radius:12px;flex:none}
+#ideas span{flex:1}
+#ideas button>svg{color:#918ea4}
+#log{padding-top:26px;padding-bottom:20px}
+.user{background:linear-gradient(135deg,#7358e7,#5a3bcf);color:white;border-radius:19px 19px 5px 19px;max-width:84%;width:fit-content;padding:12px 17px;margin:8px 0 22px auto;white-space:pre-wrap;overflow-wrap:anywhere;box-shadow:0 5px 16px #6244d926}
+.bot{display:flex;align-items:flex-start;gap:13px;margin-bottom:30px}
+.bot .logo{width:33px;height:33px;box-shadow:0 3px 9px #6244d926}
+.reply{flex:1;min-width:0;overflow-wrap:anywhere}
+.who{display:flex;gap:10px;align-items:center;font-size:14px;min-height:31px}
+small,.quiet{font-size:12px;color:var(--muted)}
+.text{white-space:pre-line;line-height:1.75}
+.cite{font-size:12px;color:#5534bf;background:var(--pale);padding:1px 5px;vertical-align:1px;font-weight:600}
+details{margin-top:10px;font-size:14px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 3px 12px #24204408}
+summary{padding:9px 13px;font-weight:500;border-radius:11px}
+.inside{padding:0 13px 12px}
+.inside p{margin:5px 0;color:#48475c}
+a{color:var(--violet)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chips button{border:1px solid #ddd6fa;color:#5739bc;padding:7px 11px;font-size:13px;border-radius:18px}
+footer{width:100%;background:#ffffffdc;padding-top:12px!important;padding-bottom:13px!important;backdrop-filter:blur(14px)}
+form{border:1px solid #d9d7e7;background:white;border-radius:21px;padding:12px 13px 12px 19px;box-shadow:0 8px 30px #32256512;display:flex;gap:14px;align-items:flex-end;transition:border-color .18s,box-shadow .18s}
+form:focus-within{border-color:#927bf2;box-shadow:0 0 0 3px #f1eeff}
+textarea{resize:none;flex:1;min-width:0;outline:none!important;line-height:24px;padding:9px 0;max-height:144px;font-size:16px}
+#send{width:42px;height:42px;border-radius:14px}
+#topic{margin-bottom:8px;color:#6346bc;background:var(--pale);padding:5px 11px;font-size:13px}
+#note{text-align:center;margin-top:9px}
+#thinking{color:var(--muted);padding:7px 0;animation:pulse 1s infinite alternate}
+@keyframes pulse{to{opacity:.5}}
+@media(max-width:760px){
+ aside{position:fixed;inset:0 auto 0 0;z-index:3;display:none;width:min(85%,300px)}
+ body.open aside,#menu,#close{display:flex}
+ #close{margin-left:auto}
+ body.open #veil{display:block;position:fixed;inset:0;background:#21193c55;z-index:2}
+ header{height:55px;padding:0 9px;gap:4px}
+ .wrap{padding-left:15px;padding-right:15px}
+ header button{font-size:12px}
+ #ideas{grid-template-columns:1fr;gap:8px}
+ #ideas button{padding:12px}
+ #ideas i{padding:7px}
+ #home>svg{width:145px;height:90px}
+ #home p{font-size:14px;margin-bottom:20px}
+ .bot{gap:9px}.bot .logo{width:28px;height:28px;border-radius:9px}
+ .who{flex-wrap:wrap;gap:5px}#note{font-size:11px}
+ footer{padding-top:8px!important}
+}
+dialog{max-width:min(460px,92vw);border:1px solid var(--line);border-radius:20px;padding:22px;color:var(--ink)}
+dialog::backdrop{background:#21193c55}
+dialog button:first-child{float:right;padding:2px 8px}
+dialog .chips button{float:none;padding:9px 12px}
+.lookup{display:flex;gap:7px;align-items:center;color:var(--violet);white-space:nowrap;text-decoration:none;font-size:14px;font-weight:600;padding:8px 11px;border-radius:9px;background:var(--pale)}
+.lookup:hover{text-decoration:underline}
+@media(max-width:760px){.lookup{font-size:12px;padding:6px}.lookup span{display:none}}
+</style>
+<link rel="stylesheet" href="/network.css">
+</head>
+<body>
+<div id="veil"></div>
+<aside>
+ <div class="brand"><div class="logo"></div>CinemaLink<button id="close" aria-label="Đóng danh sách"></button></div>
+ <button id="new">Cuộc trò chuyện mới</button>
+ <nav aria-label="Các cuộc trò chuyện"><div class="caption">Gần đây</div><div id="history"></div></nav>
+</aside>
+<main>
+ <header><button id="menu" aria-label="Mở danh sách"></button><strong>Cuộc trò chuyện mới</strong><a class="lookup" href="/explore">Tra cứu<span>diễn viên</span> ↗</a><button id="examples">Gợi ý câu hỏi</button></header>
+ <div id="scroll">
+  <section class="wrap" id="home">
+   <svg width="204" height="126" viewBox="0 0 204 126" aria-hidden="true">
+    <ellipse cx="103" cy="114" rx="80" ry="7" fill="#edeafb"/>
+    <g transform="rotate(16 146 72)"><rect x="122" y="39" width="53" height="68" rx="8" fill="#ffbb64"/>
+     <path stroke="#fff0ce" stroke-width="3" stroke-dasharray="4 4" d="M127 86h43"/>
+     <path fill="#fff4d7" d="m149 48 5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2Z"/></g>
+    <g transform="rotate(-7 93 76)">
+     <rect x="40" y="46" width="104" height="64" rx="12" fill="#6444d5"/>
+     <path d="M42 49h100v16H42z" fill="#35276d"/>
+     <path stroke="#e4dcff" stroke-width="10" d="m57 49-10 16m35-16L72 65m35-16L97 65m35-16-10 16"/>
+     <g transform="rotate(-13 41 49)"><rect x="40" y="33" width="104" height="16" rx="4" fill="#392b70"/>
+      <path stroke="#bfaaff" stroke-width="10" d="m47 33 10 16m15-16 10 16m15-16 10 16m15-16 10 16"/></g>
+     <path fill="white" d="M59 84a8 8 0 0 1 8-8h50a8 8 0 0 1 8 8v4a8 8 0 0 1-8 8H79l-11 7v-7h-1a8 8 0 0 1-8-8Z"/>
+     <g fill="#7350de"><circle cx="79" cy="86" r="3"/><circle cx="92" cy="86" r="3"/><circle cx="105" cy="86" r="3"/></g>
+    </g>
+    <path fill="#a88aff" d="M24 22q1 12 12 13-11 1-12 13-1-12-12-13 11-1 12-13M179 10q1 9 9 10-8 1-9 10-1-9-9-10 8-1 9-10"/>
+    <circle cx="20" cy="77" r="4" fill="#ffac64"/>
+   </svg>
+   <h1>Chào bạn, mình là <span>CinemaLink</span></h1>
+   <p>Bạn muốn trò chuyện về bộ phim hay diễn viên nào?</p>
+   <div id="ideas"></div>
+  </section>
+  <div class="wrap" id="log" role="log" aria-label="Tin nhắn" aria-live="polite" hidden></div>
+ </div>
+ <footer class="wrap">
+  <button hidden id="topic" title="Bỏ chủ đề đang chọn"></button>
+  <form><textarea rows="1" maxlength="300" aria-label="Tin nhắn" placeholder="Nhắn tin cho CinemaLink…"></textarea><button id="send" aria-label="Gửi tin nhắn" disabled></button></form>
+  <div class="quiet" id="note">CinemaLink dựa trên dữ liệu báo chí. Bạn có thể mở nguồn trong từng câu trả lời.</div>
+ </footer>
+</main>
+<section id="network" aria-label="Đồ thị quan hệ" hidden>
+  <div class="net-head"><b>Mạng quan hệ</b><button id="net-close" aria-label="Đóng đồ thị">✕</button></div>
+  <div id="net-views"></div>
+  <div id="net-caption"></div>
+  <div id="orbit-tools" hidden>
+    <button id="view3d" aria-pressed="true">3D</button><button id="view2d" aria-pressed="false">2D</button>
+    <div id="camera">
+      <button id="zoom-out" aria-label="Thu nhỏ">−</button><output id="zoom-level">100%</output>
+      <button id="zoom-in" aria-label="Phóng to">+</button>
+      <button id="reset-camera" title="Đặt lại góc nhìn" aria-label="Đặt lại góc nhìn">↺</button>
+      <button id="expand-map" title="Mở rộng" aria-label="Mở rộng">⛶</button>
+    </div>
+  </div>
+  <div id="net-map"></div>
+  <small id="orbit-help" hidden>Kéo để xoay · Cuộn hoặc chụm hai ngón để thu phóng</small>
+  <div id="net-legend"></div>
+  <div id="net-info" aria-live="polite"></div>
+</section>
+<dialog aria-label="Gợi ý câu hỏi"><button onclick="this.parentElement.close()" aria-label="Đóng">✕</button><b>Gợi ý câu hỏi</b><div class="chips"></div></dialog>
+<script src="/orbit.js"></script>
+<script src="/network.js"></script>
+<script src="/chat.js"></script>
+</body>
+</html>

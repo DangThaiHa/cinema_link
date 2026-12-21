@@ -1,0 +1,9 @@
+Excluded | relations | pairs | largest component | reachable
+None | 17091 | 35026 | 5975 | 81.62%
+Thanh Niên | 17078 | 35002 | 5973 | 81.56%
+The Guardian | 16784 | 35000 | 5968 | 81.42%
+The Indian Express | 12202 | 20314 | 4257 | 41.43%
+The Times of India | 7843 | 17361 | 3190 | 23.26%
+Tuổi Trẻ | 17085 | 35025 | 5974 | 81.59%
+Thanh Niên, Tuổi Trẻ | 17072 | 35001 | 5972 | 81.53%
+Reviewed | 17036 | 34994 | 5970 | 81.48%

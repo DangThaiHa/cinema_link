@@ -1,0 +1,6 @@
+beautifulsoup4==4.15.0
+lxml==6.1.1
+networkx==3.7
+numpy==2.3.5
+scipy==1.17.0
+igraph==1.0.0

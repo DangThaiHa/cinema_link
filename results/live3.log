@@ -1,0 +1,31 @@
+[{'nodes': 11718, 'groups': 249, 'baseline': 227}]
+[{'links': 17091, 'types': 17, 'evidence': 19817}]
+Passed 46 of 46 []
+Context and profile OK
+Ngô Thanh Vân và Gemma Chan đóng chung phim gì? Neo4j + Qwen3-4B 2.47 Trong phim The Creator, Ngô Thanh Vân là diễn viên [1] và Gemma Chan là diễn viên [2].
+verified 2 2
+Nối Ngô Thanh Vân với Dhanush Neo4j · BFS · Qwen3-4B 4.21 Đường ngắn nhất gồm 3 diễn viên trung gian và 4 phim.
+1. Ngô Thanh Vân [1] và Allison Janney [2] cùng có tên trong dàn diễn viên của The Creator.
+2. Allison Janney [3] và Kate McKinnon [4] cùng có tên trong dàn diễn viên của The Roses.
+3. Kate McKinnon [5] và Ryan Gosling [6] cùng có tên trong dàn diễn viên của Barbie.
+4. Ryan Gosling [7] và Dhanush [8] cùng có tên trong dàn diễn viên của The Gray Man.
+verified 8 6
+Neo4j shortest 8
+Qwen bridge 'Ngô Thanh Vân' expected Allison Janney False
+Nối Idris Elba với Vijay Neo4j · BFS · Qwen3-4B 6.76 Đường ngắn nhất gồm 5 diễn viên trung gian và 6 phim.
+1. Idris Elba [1] và Rebecca Ferguson [2] cùng có tên trong dàn diễn viên của A House of Dynamite.
+2. Rebecca Ferguson [3] và Dave Bautista [4] cùng có tên trong dàn diễn viên của Dune Part Two.
+3. Dave Bautista [5] và Jessica Henwick [6] cùng có tên trong dàn diễn viên của Glass Onion: A Knives Out Mystery.
+4. Jessica Henwick [7] và Dhanush [8] cùng có tên trong dàn diễn viên của The Gray Man.
+5. Dhanush [9] và Rashmika Mandanna [10] cùng có tên trong dàn diễn viên của Kuberaa.
+6. Rashmika Mandanna [11] và Vijay [12] cùng có tên trong dàn diễn viên của Varisu.
+verified 12 6
+Neo4j shortest 12
+Qwen bridge 'Idris Elba' expected Rebecca Ferguson False
+Nối Ngô Thanh Vân với Dhanush qua Gemma Chan Neo4j · BFS · Qwen3-4B 3.64 Đường nối qua Gemma Chan gồm 4 bước.
+1. Ngô Thanh Vân [1] và Gemma Chan [2] cùng có tên trong dàn diễn viên của The Creator.
+2. Gemma Chan [3] và Chris Pine [4] cùng có tên trong dàn diễn viên của Don't Worry Darling.
+3. Chris Pine [5] và Regé-Jean Page [6] cùng có tên trong dàn diễn viên của Dungeons & Dragons Honor Among Thieves.
+4. Regé-Jean Page [7] và Dhanush [8] cùng có tên trong dàn diễn viên của The Gray Man.
+verified 8 5
+Qwen bridge 'Ngô Thanh Vân' expected Gemma Chan False

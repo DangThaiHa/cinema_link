@@ -1,0 +1,28 @@
+from qwen3 import complete
+from app import connect,ROOT
+from engine import Cinema
+from test_press import check
+import time,json
+c=connect(ROOT/'models/Qwen3-4B-Q4_K_M.gguf')
+print(c.query("MATCH (n:FilmEntity) RETURN count(n) AS nodes,count(DISTINCT n.community) AS groups,count(DISTINCT n.louvain) AS baseline"))
+print(c.query("MATCH ()-[r]->() RETURN count(r) AS links, count(DISTINCT type(r)) AS types,sum(size(r.urls)) AS evidence"))
+check(c)
+for q in ['Ngô Thanh Vân và Gemma Chan đóng chung phim gì?','Nối Ngô Thanh Vân với Dhanush','Nối Idris Elba với Vijay','Nối Ngô Thanh Vân với Dhanush qua Gemma Chan']:
+ t=time.monotonic()
+ r=c.ask(q)
+ print(q,r.get('method'),round(time.monotonic()-t,2),r['answer'])
+ assert r['edges'] and len(r['edges'])==len(r['sources'])
+ for e,s in zip(r['edges'],r['sources']):
+  assert c.query("MATCH (a:FilmEntity {id:$a})-[r]->(b:FilmEntity {id:$b}) WHERE type(r)=$role AND any(i IN range(0, size(r.urls)-1) WHERE r.urls[i]=$url AND r.evidence[i]=$ev) RETURN count(r) AS n",a=e['source'],b=e['target'],role=e['role'],url=s['url'],ev=s['evidence'])[0]['n']==1
+ print('verified',len(r['edges']),len(set(x['url'] for x in r['sources'])))
+ if not r.get('chain'):continue
+ chain=r['nodes']
+ if not r.get('via'):
+  length=c.query("MATCH (a:FilmEntity {id:$a}), (b:FilmEntity {id:$b}), p=shortestPath((a)-[:ACTED_IN*..40]-(b)) RETURN length(p) AS hops",a=chain[0]['id'],b=chain[-1]['id'])[0]['hops']
+  assert length==2*r['steps']
+  print('Neo4j shortest',length)
+ facts='\n'.join(f"{c.name(e['source'])} | ACTED_IN | {c.name(e['target'])} | {s['evidence'][:110]}" for e,s in zip(r['edges'],r['sources']))
+ prompt=f"Use these ordered film credits only. Which actor connects the first film ({chain[1]['name']}) to the second film ({chain[3]['name']}) by appearing in both? Reply only with that actor's name.\n"+facts
+ out=complete(c.model,prompt)
+ print('Qwen bridge',repr(out),'expected',chain[2]['name'],out==chain[2]['name'])
+c.driver.close()

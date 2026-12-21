@@ -1,0 +1,228 @@
+﻿community,size,hub,internal_degree,id
+1,1541,Bhushan Kumar,33,PERSON-0ad3992083877859673cb367
+2,1432,Yogi Babu,42,PERSON-68fcfc6e5f9a7d1d3b03a03f
+3,818,Wonka,14,FILM-6aef7afffdb9d9fe5b95fe43
+4,454,Heartstopper Forever,12,FILM-b52957a8f0815cabb7264215
+5,381,Ponniyin Selvan: Part 1,14,FILM-ff9c85eb71b0f79edfbdf0f4
+6,375,Manoj Joshi,13,PERSON-1b22633d844c25bfd6751dc2
+7,323,Prime Video,25,ORG-a8e35849da5ad4b60a20879c
+8,309,Nandhi Varman,9,FILM-1951cb6a4ef021b007521915
+9,306,Netflix,66,ORG-13ed070478ef62c3a7baa36c
+10,297,Nandhan,10,FILM-47ed441be5f6752fd566b4e6
+11,275,Aakhir Palaayan Kab Tak..?,9,FILM-88738a439095b9a4093969e7
+12,258,The Three Musketeers D'Artagnan,12,FILM-50ee69512566c82e4f6d1bf6
+13,255,Sitaare Zameen Par,14,FILM-90875e0ece9aa68ed593e594
+14,241,Jesus Revolution,12,FILM-0bc1ddd1545b7acdddbfd696
+15,238,My Melbourne,13,FILM-6803346e6e2773dacb749033
+16,229,Netru Indha Neram,12,FILM-d63a1b5779c6ec8f65cc5668
+17,215,Anyone But You,11,FILM-f267c3ae72e396bf66c7c585
+18,211,Freakier Friday,10,FILM-2b75c33b95d5c8a895164bab
+19,211,Minus 31: The Nagpur Files,11,FILM-8c63628bbe0857b8ef080156
+20,190,John Wick Chapter 4,10,FILM-c4bc1e585c73abecba5a97de
+21,190,Ohh My Dog,11,FILM-672f6f7655374ba84cf4e64b
+22,189,Gabru Gang,9,FILM-5721914ae3f2f7d4d4b0421d
+23,157,Ward 126,8,FILM-21dfe795c19f4a2836a53304
+24,150,Main Atal Hoon,10,FILM-c5814124c5bf6b5d6d7270a9
+25,143,Rocketry The Nambi Effect,9,FILM-72f6004273c194c69ee34e98
+26,142,Love Again,9,FILM-2da3864c79f8a586948cdfa0
+27,136,Final Destination Bloodlines,11,FILM-6fc3ddb38aa02005ae42c6c6
+28,133,Dridam,8,FILM-5a27b9b227da96b343b64b81
+29,111,Rao Bahadur,9,FILM-fe1379b25a2541b2f792f2d5
+30,110,Daadi Ki Shaadi,9,FILM-eb98e074cbf584e5099f8b5d
+31,108,Fast X,11,FILM-c88e658420ec8ece8d4f3718
+32,106,Manihar,10,FILM-caa76ad1ecefd4cb2f39ea39
+33,102,Devil,12,FILM-68da4167b0cd79b79da4434a
+34,79,Berlin – Pedro Alonso,12,FILM-9a9cc71fecac8efea922d9bb
+35,52,Happy Patel Khatarnak Jasoos,6,FILM-8ece26d02fbcea3731150819
+36,49,Psycho-Pass: Providence,9,FILM-7cced65f015ce6692fce8157
+37,43,Godzilla Minus Zero,10,FILM-83ec753b3521c0ae604ef98d
+38,28,Smugglers,8,FILM-012e49daf23a2230ed19da26
+39,23,What A Kismat,6,FILM-4dbf4be9a510067b7dbe1a05
+40,21,Mubi,20,ORG-05232b7d6e3e130e70e37b2c
+41,19,Vikrant Rona,7,FILM-3d73cbe3bd87ecf6f7c7199e
+42,15,Dangerous Game: The Legacy Murders,10,FILM-aaddc9924437f0accd3a979e
+43,15,Scarlet,9,FILM-f763ca7aa9ae2ff29c8f0869
+44,14,Bekhudi,8,FILM-52cf5f2454169416c8b0f4c6
+45,13,The Black Demon,12,FILM-8939bd297f329124fb62526d
+46,12,The First Slam Dunk,6,FILM-f88967a2fdb289626eec27ab
+47,10,Zora,5,FILM-1fc148378903a6bb31270127
+48,10,Ottanjaavalmaram,5,FILM-63e076139c1734019db7fe60
+49,10,Finding You,9,FILM-7437d00c60c93ef0b75c3275
+50,10,The Diary Of West Bengal,5,FILM-856462d3b520de0113c54cb2
+51,10,Colony,6,FILM-f7786e1f40e8a5784dede1af
+52,9,The Martha Mitchell Effect,8,FILM-102168af8bd623e9017880a3
+53,9,Insidious Out of the Further,8,FILM-8a5c3371e3c4558b010a2297
+54,9,Hebbuli Cut,8,FILM-bf17c4e3b74baa8c97020c17
+55,8,The Girl with the Needle,7,FILM-0c9f6d875b597fc59031526b
+56,8,Builder Boys,7,FILM-0d524a689037c11f513637fa
+57,8,Elephants In The Fog,7,FILM-17010174875e8862ab63bb35
+58,8,Old Dads,7,FILM-1c95fda3b659ece6b8021280
+59,8,Christmas As Usual,7,FILM-369df6580b7205e9dd54e94f
+60,8,Ladki: Dragon Girl,7,FILM-3ced9ab39d7271bae541b142
+61,8,Bujji At Anupatti,7,FILM-576d64ebc0cb9da70d65f669
+62,8,The Legend of Maula Jatt,7,FILM-73be077622e4314e74328647
+63,8,City Hunter The Movie: Angel Dust,7,FILM-790ed8f571cda15860b1180f
+64,8,Naangal,7,FILM-8c674094713cac90e8ebc1c0
+65,8,Creation of the Gods 1: Kingdom of Storms,7,FILM-8d5a9b8ff201b811fa027bad
+66,8,The Childe,7,FILM-ac3bddd2cb3633fd09898933
+67,8,Bharateeyans,7,FILM-ba1c27a51133a643ca73ea89
+68,8,Panch Kriti Five Elements,7,FILM-ca98d5c8d4e8d1d1bc18f77b
+69,8,Pyaari : Tarawali The True Story,7,FILM-d4e46c6f62e1a2fafc37897f
+70,8,Appu,7,FILM-e04e32439f695aedb0f397de
+71,8,Yaariyan 2,7,FILM-f40fd340d2c39a2c31694707
+72,7,Digimon Adventure 02: The Beginning,6,FILM-04214a1fd4ab02017d35a7c5
+73,7,Matto Ki Saikil,6,FILM-08eb410e429ef124b1dcfd6c
+74,7,Shaun the Sheep: The Beast of Mossy Bottom,6,FILM-1bee4610847f1aad03cd800c
+75,7,Pyre,6,FILM-2a7faaf70333cde4f2d00ab1
+76,7,The Y,6,FILM-32ff65583f138155ce05eeaa
+77,7,Pattth,6,FILM-54c95e4be2f0999fd071962e
+78,7,The Furious,6,FILM-5d24b49be9e91efc5340b27a
+79,7,Murmur,6,FILM-6200f53485b683973d0c8cb0
+80,7,Almost Pyaar With DJ Mohabbat,6,FILM-73e588cd7d67898b62484d80
+81,7,Haryana,6,FILM-92db9c574d420b2437b29d89
+82,7,Code Name Abdul,6,FILM-9438fa7e71b242438770cb81
+83,7,Dancing Village: The Curse Begins,6,FILM-9942350f88bab7eb1236aceb
+84,7,Arco,6,FILM-9a160ff98d5eaf1046b9925e
+85,7,Kastoori,6,FILM-b5d6d0ab2c7b9ec9c4461467
+86,7,Parari,6,FILM-b691b595f9c0693a53f28c1f
+87,7,Prey For The Devil,6,FILM-ba4a2b4ff06402479647cd32
+88,7,Lomad (The Fox),6,FILM-bf848a97842137a0127e7de4
+89,7,The Voice of Hind Rajab,6,FILM-cbd3b5bdace3de5999b4fcb2
+90,7,Shape of Momo,6,FILM-d92ebd2f858d1045d1a4ef5c
+91,7,Sumo Didi,6,FILM-d99631962a105ec8c60616c2
+92,7,Find Me Falling,6,FILM-eeaee1b3cd22dbbcca22e409
+93,7,Don't Move,6,FILM-ef8ef207f92f0964ebdcd352
+94,6,The Pigeon Tunnel,5,FILM-01e3b5202dc04c8ed78e16e7
+95,6,The Secret Agent,5,FILM-0268d66d8a52d0d88cf1f318
+96,6,Solo Leveling: ReAwakening,5,FILM-034f16e50debcd4a76ac9550
+97,6,Ultraman: Rising,5,FILM-08940f8eb538778a7e4fb171
+98,6,Kulche Chole,5,FILM-0d94e108040690e44a37dc38
+99,6,ChiefsAholic: A Wolf In Chiefs Clothing,5,FILM-1489ff4821c0a697af0a9e2b
+100,6,Bajrang Aur Ali,5,FILM-1ec72dcd129d9a6da6f607b5
+101,6,Maayabimbum,5,FILM-25a155d24bb9f5488fad1eb8
+102,6,Chao,5,FILM-266dd25dac03fce9c8fa8f7d
+103,6,Pyar Ke Do Naam,5,FILM-268e359a515d117567385a25
+104,6,The Seed of the Sacred Fig,5,FILM-269427f36cbbcad6b20c3c3c
+105,6,Meet Me Next Christmas,5,FILM-2a408d6160a09d42e66a85d8
+106,6,Malhar,5,FILM-366fbbf7b794d0bb9a5b1478
+107,6,Parastree,5,FILM-395eb108e52f639d6c8d431b
+108,6,Kadukka,5,FILM-3aabc476568049d09637de60
+109,6,Antha Naal,5,FILM-3c4eb93b7d87d1a42b0c0097
+110,6,The Only Girl in the Orchestra,5,FILM-4812f82a9d62da3a98a247a1
+111,6,My Dear Dolly,5,FILM-4f460a12e251562757a92d5e
+112,6,Iron Maiden: Burning Ambition,5,FILM-50e55aa74ae1493cf1960c7e
+113,6,Andaaz 2,5,FILM-5e0b7819178523859937ba51
+114,6,Dark Nuns,5,FILM-6b029d897f0f5602ec4eab33
+115,6,V For Vengeance,5,FILM-6f25195135a1101f9207b9c5
+116,6,Boonie Bears: Guardian Code,5,FILM-6f49ac6b4dc7ab91367750e6
+117,6,Diary of a Woman,5,FILM-70dc2aa0636019ac314dad3f
+118,6,Who Am I,5,FILM-73d7b7288d31175792d8a1f5
+119,6,Exhuma,5,FILM-75796cde8a5dad392c4bb176
+120,6,Vaazha 2,5,FILM-77da931755b678e5a7425d99
+121,6,Flag,5,FILM-807d0fbcae7c4b20518d4d85
+122,6,Paris Christmas Waltz,5,FILM-86b8468de2165019db5610f1
+123,6,Jahankilla,5,FILM-89d2ccbed1c00c25664abee3
+124,6,Colorful Stage! The Movie: A Miku Who Can't Sing,5,FILM-93a230f48511f8d62a1b3ae6
+125,6,A Holy Conspiracy,5,FILM-960f61a61d5d811db2a36ee8
+126,6,Red Label,5,FILM-a0c4e850e3ad0a8dbf57f5f7
+127,6,I Killed Bapu,5,FILM-a28f2f88b986039eb9db54f2
+128,6,Bullet Train Explosion,5,FILM-a362b7dc60d3bf65e76be71e
+129,6,Dating Santa,5,FILM-abd9e0a5564caa87384cce5c
+130,6,Return To Silent Hill,5,FILM-abe0ea75b4d3b689074a112f
+131,6,How To Make Millions Before Grandma Dies,5,FILM-b7121f6f7a2de02581220211
+132,6,Saw X,5,FILM-b98033aa7772aa6fe2526212
+133,6,Family Boy,5,FILM-b9f97bb927578748d0cc9a06
+134,6,WOMB: Women Of My Billion,5,FILM-ba12b65be33065d9878403cb
+135,6,It's What's Inside,5,FILM-c0204d89be4991035c1774f3
+136,6,Disaster Holiday,5,FILM-caf1e870bc3e9ff0fa257155
+137,6,Stamped From The Beginning,5,FILM-cbaa5d96e33e09872dfa5264
+138,6,Moonwalk,5,FILM-cdd3a71ec63cdb5642fa029b
+139,6,Obsession,5,FILM-d3b57762d492f7cb36f5ec7a
+140,6,All the Empty Rooms,5,FILM-d47d034e1c9d6ab7c75e6ded
+141,6,Anuja,5,FILM-d50927d09f40eed60a474055
+142,6,Culpa Nuestra (Our Fault),5,FILM-d6ad93c4639cd821e695f789
+143,6,Siruvan Samuel,5,FILM-dba6ec4a9800703f119a5194
+144,6,My Hero Academia: You're Next,5,FILM-e3c89a8a9ffd5dc6d380efe5
+145,6,The Singers,5,FILM-f52c7ab97aa98bfe495f6126
+146,6,Dug Dug,5,FILM-f90362092093830e60e992cb
+147,6,Chhello Show,5,FILM-fbc970111cbc375501b7a48f
+148,6,Rail,5,FILM-fdf0d7533af5b16df5f12f5b
+149,5,Sivi 2,4,FILM-03573cd8cadff7045f4e04c8
+150,5,The Colors Within,4,FILM-0490aff4cb9b9b2a19580c2e
+151,5,Shin Chan: The Spicy Kasukabe Dancers In India,4,FILM-08b13b1f1229e4c9c8a57ae1
+152,5,Uparwala & Sons,4,FILM-0b6bb93be51edaad2f75feb9
+153,5,Aagakadavana,4,FILM-0ba82d6941530fb5eb4fba5f
+154,5,Blindsided,4,FILM-266de86db036b14127aab8cb
+155,5,Bioscope,4,FILM-26e96a63f5d41202f92b0d83
+156,5,Project Silence,4,FILM-3191f100787421be10899ac4
+157,5,UT69,2,FILM-3bf144a7db9593ebff0fc846
+158,5,Ottrai Panai Maram,4,FILM-4826005f740b811238f55b35
+159,5,Lilly Rani,4,FILM-4a66db4cb748251ed78f14ec
+160,5,Hocus Focus,4,FILM-507fa36cc38abeeeff8d8f97
+161,5,Manidhargal,4,FILM-50dd7ffe916a039bf3f83e5b
+162,5,Chainsaw Man - The Movie: Reze Arc,4,FILM-515884a0acdd901d9412459d
+163,5,Sachin The Ultimate Winner,4,FILM-51871a0ab608cbe2c27b484b
+164,5,Federer: Twelve Final Days,4,FILM-5e2f24c74d9406c5a9638794
+165,5,Chabak: Night Of Murder And Romance,4,FILM-702f4866d5b6fe78fa0b2fef
+166,5,Auhaam,4,FILM-8669b2d4cfa784000ce2bf44
+167,5,Children Who Chase Lost Voices,4,FILM-9704fb1d81bcdd4a66587008
+168,5,Love Karu Yaaa Shaadi,4,FILM-99c4acefd05dff1cb5ace7f2
+169,5,Delhi Bus,4,FILM-9e12c2f43d16edccfaa33f3c
+170,5,The Deep Dark,4,FILM-a912ad7db891ddc78b7c09cf
+171,5,Poo Sandi Varan,4,FILM-aaee78843a5243954617917a
+172,5,Kambi Katna Kathai,4,FILM-b3465e67a68e0851c16a5cf1
+173,5,The Influencer Project,4,FILM-b3acc8b003813a023e59c0bc
+174,5,Daman,4,FILM-b51ccb65551f8d2fae1ad1ff
+175,5,The Claus Family 3,4,FILM-b7bf9580544e661abc3d2906
+176,5,All That Breathes,4,FILM-be2011873439ed2a27703748
+177,5,Mein Mehmood,4,FILM-defe14ffe7bd300b58b480c1
+178,5,Iron Lung,4,FILM-dfb1122c16b2924fd0158ca3
+179,5,Fire of Love,4,FILM-e65fa08ee0713e362ff86019
+180,5,Rat In The Kitchen,4,FILM-fb6d7137736af816dab35131
+181,4,Disney+,3,ORG-f5626fbfde8edf003ceaa6fb
+182,4,American Symphony,3,FILM-125cbdf79f41ea6b30410aff
+183,4,Look Back,3,FILM-2c9a72a6df3a4ead11b99c9d
+184,4,Wham!,3,FILM-3f3851894113ee66ff0c28a4
+185,4,Dhavak,3,FILM-465ea8c7970706034ae69323
+186,4,Couple Friendly,3,FILM-5cedaac786a8f2c781982a23
+187,4,Kurangu Pedal,3,FILM-6fd9e4497c1763fd8982154c
+188,4,Robot Dreams,3,FILM-91d19a9662e18423b568fa66
+189,4,Miriam Maa,3,FILM-94262b0302c73389afedbbf3
+190,4,Amar Colony,3,FILM-a73e7ba5a5759b4b84138204
+191,4,Paramount+,3,ORG-6f78c142f569464344f6ac70
+192,4,Dostojee,3,FILM-b62a8a333c9b761c53e5dd32
+193,4,Ne Zha 2,3,FILM-bcdb163c84de3c53c5ee8fd8
+194,4,Maalai Nera Mallipoo,3,FILM-c0922c98fb7a51803aa5dc7c
+195,4,Oslo: A Tail of Promise,3,FILM-c250536e5967a9364be918f3
+196,4,The Rabbit House,3,FILM-c6af4d47322fe9d07014fb2b
+197,4,Elton John: Never Too Late,3,FILM-ca02710f9b39f2c397e8e758
+198,4,Akka Kuruvi,3,FILM-d1d9911d94fe3a178a161d30
+199,4,Hey Kameeni,3,FILM-e7e56af7b88ed92d0cda6f8c
+200,3,The Elephant Whisperers,2,FILM-0a3fd8c4904d6388af3284c5
+201,3,America Aavi,2,FILM-54f380e83503205282c774f2
+202,3,Renaissance: A Film By Beyoncé,2,FILM-5b14f84bb116b57cde2c5950
+203,3,Aansplaining,2,FILM-92dcb1ee83f773c0afb86461
+204,3,All Of Those Voices,2,FILM-a78a6c1e1678b6ac0fa003b3
+205,3,Sugarcane,2,FILM-b2e55e456cf481005d30ad1d
+206,3,Racer,2,FILM-bba53a5b33d33921e5d0e341
+207,3,Parde Mein Rehne Do,2,FILM-ca904ed91b3d5c336ebb6079
+208,3,Amazon MGM Studios,2,ORG-213f00d97fcc5c76620a7df5
+209,3,Disney,2,ORG-34a533dfd7273a9bb03656b3
+210,2,Mahavatar Narsimha,1,FILM-33db6754d3863beb369c83c2
+211,2,Flow,1,FILM-3b21278178ed3463f3bde3a3
+212,2,418,1,FILM-4c8d5b6c695d265fb63dd73f
+213,2,Yo Yo Honey Singh: Famous,1,FILM-5068884da04138a3d664f174
+214,2,Karma,1,FILM-6d4b9ee62028b80981988484
+215,2,Return Of The Jungle,1,FILM-70a4b047a1f5b4ee9119e8bc
+216,2,ENE Repeat,1,FILM-72cfadd30ee8accb24795183
+217,2,Romanchakam,1,FILM-96c610fc711bd327be169e18
+218,2,Epic First Semester,1,FILM-9de019d272a3de7344d64ed9
+219,2,First Act,1,FILM-a7175d9fc2a54f8ff1a481a4
+220,2,Annapoorni,1,FILM-ad70abe700840467a3744df9
+221,2,Sabar Bonda,1,FILM-b00ffd03cf61192fe26fe78f
+222,2,Parama A Journey With Aparna Sen,1,FILM-c9e6a70ba9bc7ddfca1e12ff
+223,2,Pamela: A Love Story,1,FILM-d485e2820fcc6d622f656b53
+224,2,Valatty,1,FILM-e9259a1c8d8454ba3fd90f0d
+225,2,Don't Trouble the Trouble,1,FILM-fbbd092db46dc7407e0c821d
+226,2,Orion Pictures,1,ORG-7976d943356031d497293749
+227,2,MGM,1,ORG-c41f35ab718b70b379c77ebb

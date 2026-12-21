@@ -1,0 +1,5 @@
+Nodes 11991 {'edges': 17371, 'kinds': 17}
+llama_context: n_ctx_per_seq (8192) < n_ctx_train (32768) -- the full capacity of the model will not be utilized
+Neo4j + Qwen
+Passed 46 of 46 []
+Context and profile OK

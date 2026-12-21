@@ -1,0 +1,51 @@
+﻿id,A1,A2,B1,B2,expected,reply,exact,seconds
+PERSON-125f55e7d974854fbecf3289,Singampuli,Munishkanth,Singampuli,Anumol,Singampuli,Singampuli,1,1.2007409689999804
+PERSON-de1f47eed8777705366dc394,Iniya,Thrigun A,Sendrayan,Iniya,Iniya,Iniya,1,0.9227940239999839
+PERSON-b17306036e6fea6814c973cb,Manju Pillai,Raniya Raanaa,Anagha,Manju Pillai,Manju Pillai,Manju Pillai,1,1.133384895000006
+PERSON-23d8d2093cc1061a5840404d,S. J. Suryah,Priyanka Arul Mohan,Dhanush,Priyanka Arul Mohan,Priyanka Arul Mohan,Priyanka Arul Mohan,1,1.5715086329999508
+PERSON-36b380944346b131a7f8df42,Julio Peña,Michelle Jenner,Michelle Jenner,Leonardo Sbaraglia,Michelle Jenner,Michelle Jenner,1,1.0272191550000116
+PERSON-3da356ba344915822e38d84a,Benedetta Porcaroli,Sydney Sweeney,Mike Epps,Sydney Sweeney,Sydney Sweeney,Sydney Sweeney,1,1.1943791559999681
+PERSON-deb8a4d73531bfb79b9a967d,Zakir Hussain,Randeep Hooda,Randeep Hooda,Xavi Nixon,Randeep Hooda,Randeep Hooda,1,1.1595423239999718
+PERSON-59191c7e0f8d6c47e253e2a0,Emily Blunt,Wyatt Russell,Wyatt Russell,Florence Pugh,Wyatt Russell,Wyatt Russell,1,0.9067435759999967
+PERSON-702d618a1dbcaa22139bf80b,Ratna Pathak,Ranveer Singh,Kiran Kumar,Ratna Pathak,Ratna Pathak,Ratna Pathak,1,1.1328847689999861
+PERSON-a7159c6b4ceef94d5d5d0b5e,Piyush Mishra,Kunal Kemmu,Mark Bennington,Kunal Kemmu,Kunal Kemmu,Kunal Kemmu,1,1.0404690170000208
+PERSON-15a1f5bd21fabf682efdefc3,Mark Ruffalo,Dylan O'Brien,Naomi Ackie,Mark Ruffalo,Mark Ruffalo,Mark Ruffalo,1,1.02989321900003
+PERSON-fac47a1de60026328528a15c,Priyanka Bose,Vibha Chibber,Priyanka Bose,Manoj Bajpayee,Priyanka Bose,Priyanka Bose,1,1.0639821199999915
+PERSON-d1b43684031892768bf6d2ad,Kalyani Priyadarshan,Vinay Forrt,Vijayaraghavan,Kalyani Priyadarshan,Kalyani Priyadarshan,Kalyani Priyadarshan,1,1.466987902000028
+PERSON-4d3ab80770598d66d69db600,Balaji Sakthivel,Bagavathi Perumal,Balaji Sakthivel,Radha Ravi,Balaji Sakthivel,Balaji Sakthivel,1,1.3016681070000118
+PERSON-b3fa351350cd47bd1207f3e3,Varalaxmi Sarathkumar,Paavana Gowda,Siddu Moolinani,Paavana Gowda,Paavana Gowda,Paavana Gowda,1,1.1565153429999668
+PERSON-6f9b329f65376e491879a6ce,Andrea Riseborough,Toni Collette,Andrea Riseborough,Owen Teague,Andrea Riseborough,Andrea Riseborough,1,1.0729040339999756
+PERSON-a5a08b54aa23d26fe51c7bcb,Kajol,Jitendra Joshi,Kajol,Kherin Sharma,Kajol,Kajol,1,1.1362377219999757
+PERSON-f52fb89749cd5f318f47e8e6,Hiphop Tamizha,Kaali Venkat,Hiphop Tamizha,Harshath Khan,Hiphop Tamizha,Hiphop Tamizha,1,1.303973831999997
+PERSON-16f7ed39ad51746ef24b93fa,Kareena Kapoor,Naga Chaitanya Akkineni,Kareena Kapoor,Kapil Sharma,Kareena Kapoor,Kareena Kapoor,1,1.1084132469999872
+PERSON-622cc178878dc579d547a09a,Ruth Wilson,Thomasin Mckenzie,Thomasin Mckenzie,Katherine Waterston,Thomasin Mckenzie,Thomasin Mckenzie,1,1.1640193619999764
+PERSON-a8cc522bb46101e78833c3c8,Varun Sharma,Jacqueline Fernandez,Varun Sharma,Manjot Singh,Varun Sharma,Varun Sharma,1,1.0336878090000141
+PERSON-91ab6161f6d5b18ebb293d87,Aditya Srivastava,Sanjay Mishra,Rajpal Yadav,Sanjay Mishra,Sanjay Mishra,Sanjay Mishra,1,1.1976032000000032
+PERSON-41e723a37a50654fcb4018ee,Vinoth Sagar,Elango Kumaravel,GV Prakash Kumar,Elango Kumaravel,Elango Kumaravel,Elango Kumaravel,1,1.2284146510000369
+PERSON-219c4097dddaf09e207995f5,Alison Brie,Idris Elba,Idris Elba,Tilda Swinton,Idris Elba,Idris Elba,1,1.0587846239999976
+PERSON-5b964552c57ede73f0503f5d,Madhoo Shah,Smruthi Venkat,Shreyas Talpade,Madhoo Shah,Madhoo Shah,Madhoo Shah,1,1.3712841709999566
+PERSON-11b96bd8dd41d93fcc01a5ff,Manobala,Nayan Karishma,Ashok Kumar Balakrishnan,Manobala,Manobala,Manobala,1,1.2191867619999925
+PERSON-dfc24fdd13e98b57f0465866,Daniel Zovatto,Russell Crowe,Tony Hale,Daniel Zovatto,Daniel Zovatto,Daniel Zovatto,1,1.233751801999972
+PERSON-c69ec9ecb70fb119dfa42f2e,Brendan Gleeson,Colin Farrell,Lady Gaga,Brendan Gleeson,Brendan Gleeson,Brendan Gleeson,1,1.2186753180000096
+PERSON-111190391635b714d07038d2,Baiju Santhosh,Vineeth Sreenivasan,Vineeth Sreenivasan,Kayadu Lohar,Vineeth Sreenivasan,Vineeth Sreenivasan,1,1.616172301000006
+PERSON-6fab40290142d2bdac1071a8,Adi Chugh,Sargun Mehta,Gippy Grewal,Sargun Mehta,Sargun Mehta,Sargun Mehta,1,1.3274153989999604
+PERSON-1c1b5622545e8fe267c277e4,Kalaiyarasan Harikrishnan,Nikhila Vimal,Anaswara Rajan,Nikhila Vimal,Nikhila Vimal,Nikhila Vimal,1,1.4835178509999878
+PERSON-9514df957cec4017c461305f,Gayathrie,Guru Somasundaram,Dheena,Gayathrie,Gayathrie,Gayathrie,1,1.1708170699999982
+PERSON-a917f0454551fe88eac502eb,Simu Liu,Awkwafina,Daveed Diggs,Awkwafina,Awkwafina,Awkwafina,1,1.260443998000028
+PERSON-ef4a10ecc6fa069cebc4754c,Melanie Laurent,Annie Mumolo,Annie Mumolo,Ella Rubin,Annie Mumolo,Annie Mumolo,1,1.049561568999934
+PERSON-489dbee01d68ff77138d7382,Payal Rajput,Divya Pillai,Biju Menon,Divya Pillai,Divya Pillai,Divya Pillai,1,0.9692790529999229
+PERSON-ad04a8ee10b70edaa4bf0eec,Susan Lucci,Cameron Diaz,Kyle Chandler,Cameron Diaz,Cameron Diaz,Cameron Diaz,1,0.9474096879999934
+PERSON-8a9f3b5e2115d89338292751,Joanna Scanlan,James Norton,James Norton,Hector Lewis,James Norton,James Norton,1,0.9221401739999919
+PERSON-632db39b6cf35e67fcd1eabb,Siju Sunny,Kottayam Nazeer,Kottayam Nazeer,Siju Wilson,Kottayam Nazeer,Kottayam Nazeer,1,1.4146705489999931
+PERSON-7486e81a6e637e27bdbf778e,Purnendu Bhattacharya,Sherlin Seth,Hrishikesh,Sherlin Seth,Sherlin Seth,Sherlin Seth,1,1.1396650179999597
+PERSON-6f8c7670cd57ccb0f11386df,Parvez Musharaf,Ananth Nag,Ananth Nag,Nivas Adithan,Ananth Nag,Ananth Nag,1,1.050399443999936
+PERSON-d94c6b5a9a1074d1a068e6d5,Manish Chaudhri,Banita Sandhu,Varun Badola,Manish Chaudhri,Manish Chaudhri,Manish Chaudhri,1,1.6152480050000122
+PERSON-862199967751a954ad456cfe,Grusha Kapoor,Alaya F,Manushi Chhillar,Alaya F,Alaya F,Alaya F,1,1.266065248000018
+PERSON-f9d42f79f6ee66477de629a7,Riya Shibu,Zarin Shihab,Mohanlal,Zarin Shihab,Zarin Shihab,Zarin Shihab,1,1.3236203999999816
+PERSON-738f296a4972aea595baa373,Enrique Arce,Jodie Turner-Smith,Evan Peters,Jodie Turner-Smith,Jodie Turner-Smith,Jodie Turner-Smith,1,1.0957296120000137
+PERSON-1443ef5d354cab899766b07f,Charlie Sheen,Chris Tucker,Jason Bateman,Chris Tucker,Chris Tucker,Chris Tucker,1,0.8785757260000082
+PERSON-3a4fae929f7211015b418ca1,Dennis Quaid,Jaboukie Young-White,Jaboukie Young-White,Rachel Marsh,Jaboukie Young-White,Jaboukie Young-White,1,1.5914671980000321
+PERSON-a58f0bb40419bc66b5176224,Vrajesh Hirjee,Kunal Vijaykar,Vrajesh Hirjee,Soham Majumdar,Vrajesh Hirjee,Vrajesh Hirjee,1,1.5873668760000328
+PERSON-12e2cefbcfcc02c8846d7b2d,Julia Louis-Dreyfus,David Harbour,Nicholas Braun,Julia Louis-Dreyfus,Julia Louis-Dreyfus,Julia Louis-Dreyfus,1,1.3410364479999544
+PERSON-bab5b4adab7e6c395cbfd0a8,Tara Sharma,Khushi Kapoor,Archana Puran Singh,Khushi Kapoor,Khushi Kapoor,Khushi Kapoor,1,1.1241480370000545
+PERSON-ebd1098f1e774cb71f1d40d6,Julia Butters,Ryan Gosling,Julia Butters,Manny Jacinto,Julia Butters,Julia Butters,1,1.038253313000041
