@@ -4,15 +4,17 @@ import json
 import os
 import webbrowser
 from urllib.parse import urlsplit, parse_qs
-from profiles import Profiles
+from backend.profiles import Profiles
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Lock
 
 query_lock = Lock()
-from engine import Cinema, ROOT
+from backend.engine import Cinema, ROOT
+
+FRONTEND = ROOT / "frontend"
 
 def connect(model_path):
-    from qwen3 import verify
+    from backend.qwen3 import verify
     verify(model_path)
     from neo4j import GraphDatabase
     from llama_cpp import Llama
@@ -42,9 +44,9 @@ class Handler(BaseHTTPRequestHandler):
         url = urlsplit(self.path)
         params = parse_qs(url.query)
         if url.path == "/explore":
-            self.send((ROOT/"explore.html").read_bytes())
+            self.send((FRONTEND/"explore.html").read_bytes())
         elif url.path == "/explore.js":
-            self.send((ROOT/"explore.js").read_bytes(), mime="text/javascript")
+            self.send((FRONTEND/"explore.js").read_bytes(), mime="text/javascript")
         elif url.path == "/people":
             self.send(profiles.search(params.get("q", [""])[0][:120]))
         elif url.path == "/top-nodes":
@@ -56,14 +58,14 @@ class Handler(BaseHTTPRequestHandler):
             self.send(network or {"error":"Không tìm thấy mạng quan hệ."}, 200 if network else 404)
         elif url.path in ("/network.js", "/network.css", "/orbit.js"):
             mime = "text/css" if url.path.endswith(".css") else "text/javascript"
-            self.send((ROOT/url.path[1:]).read_bytes(), mime=mime)
+            self.send((FRONTEND/url.path[1:]).read_bytes(), mime=mime)
         elif url.path == "/profile":
             person = profiles.profile(params.get("id", [""])[0])
             self.send(person or {"error":"Không tìm thấy thực thể này."}, 200 if person else 404)
         elif url.path == "/":
-            self.send((ROOT/"index.html").read_bytes())
+            self.send((FRONTEND/"index.html").read_bytes())
         elif self.path == "/chat.js":
-            self.send((ROOT/"chat.js").read_bytes(), mime="text/javascript")
+            self.send((FRONTEND/"chat.js").read_bytes(), mime="text/javascript")
         elif self.path == "/mode":
             self.send({"name":"Neo4j + Qwen3-4B" if engine.driver else "Dữ liệu CSV cục bộ"})
         else:

@@ -10,18 +10,18 @@ Người dùng có thể đặt câu hỏi bằng tiếng Việt, chẳng hạn 
 
 | Thư mục hoặc tệp | Vai trò |
 | --- | --- |
+| [frontend/](frontend/) | Giao diện trò chuyện, trang tra cứu hồ sơ và đồ thị tương tác 2D, 3D. |
+| [backend/](backend/) | Xử lý câu hỏi, tìm đường bằng BFS, tổng hợp hồ sơ và kết nối với Neo4j, Qwen3-4B. |
 | [pipeline/](pipeline/) | Thu thập bài báo, tách nội dung và trích xuất quan hệ. |
-| [resolve.py](resolve.py), [names.csv](names.csv), [merges.csv](merges.csv) | Đối chiếu tên và hợp nhất các hồ sơ của cùng một thực thể. |
-| [data/](data/) | Lưu thông tin bài báo, tên thay thế, các cạnh, đoạn trích, điểm PageRank và cộng đồng. |
-| [import_neo4j.py](import_neo4j.py) | Nhập dữ liệu đồ thị vào Neo4j. |
-| [sna/](sna/), [smallworld.py](smallworld.py) | Phân tích cấu trúc mạng, phát hiện cộng đồng và khảo sát tính chất thế giới nhỏ. |
-| [app.py](app.py) | Chạy máy chủ web và cung cấp API cho giao diện. |
-| [engine.py](engine.py), [qwen3.py](qwen3.py) | Xử lý câu hỏi, truy vấn đồ thị, tìm đường và kết nối với Qwen3-4B. |
-| [profiles.py](profiles.py) | Tìm kiếm thực thể, tổng hợp hồ sơ và lấy các quan hệ trực tiếp. |
-| [index.html](index.html), [chat.js](chat.js) | Hiển thị giao diện trò chuyện. |
-| [explore.html](explore.html), [explore.js](explore.js) | Hiển thị trang tra cứu hồ sơ và bảng xếp hạng. |
-| [network.js](network.js), [orbit.js](orbit.js), [network.css](network.css) | Vẽ đồ thị tương tác ở chế độ 2D và 3D. |
-| [run_tests.py](run_tests.py) | Chạy các bài kiểm tra dữ liệu, truy vấn và chức năng tìm đường. |
+| [identity/](identity/) | Chuẩn hóa tên, phân biệt các phim trùng tên và gộp hồ sơ trùng lặp. |
+| [analysis/](analysis/) | Tính các chỉ số mạng, phát hiện cộng đồng và phân tích tính chất thế giới nhỏ. |
+| [data/](data/), [raw_identity/](raw_identity/) | Dữ liệu đồ thị dùng cho ứng dụng và dữ liệu trước khi hợp nhất thực thể. |
+| [comparison/](comparison/), [results/](results/) | Các bảng đối chiếu và nhật ký thực nghiệm. |
+| [tests/](tests/) | Kiểm tra dữ liệu, câu trả lời, hồ sơ và đường đi giữa các diễn viên. |
+| [docs/](docs/), [preview/](preview/) | Tài liệu kỹ thuật và ảnh giao diện. |
+| [app.py](app.py) | Khởi động máy chủ web và cung cấp API cho giao diện. |
+| [Start_GraphRAG.ps1](Start_GraphRAG.ps1), [compose.yaml](compose.yaml) | Khởi động ứng dụng với Neo4j và Qwen3-4B trên Windows. |
+| [run_tests.py](run_tests.py) | Chạy bộ kiểm thử của dự án. |
 
 ## Chức năng chính
 

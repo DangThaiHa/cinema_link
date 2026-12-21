@@ -102,7 +102,7 @@ def dump(labels,ev,docs):
  pr=nx.pagerank(direct,tol=1e-12,max_iter=300)
  import sys
  sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
- from partition import leiden_groups
+ from analysis.partition import leiden_groups
  groups=leiden_groups(graph,pr)
  write(D/'pagerank.csv','rank id name type pagerank degree',[(i,k,*labels[k],pr[k],graph.degree[k]) for i,k in enumerate(sorted(pr,key=lambda k:(-pr[k],k)),1)])
  write(D/'communities.csv','community id type name',[(i,k,labels[k][1],labels[k][0]) for i,g in enumerate(groups,1) for k in sorted(g)])

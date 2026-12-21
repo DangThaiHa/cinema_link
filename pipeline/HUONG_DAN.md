@@ -2,10 +2,10 @@
 
 Dùng Python 3.12, chạy tại thư mục CinemaLink. Bốn lệnh sau không tải lại bài và không thay đổi cơ sở dữ liệu.
 
-    python test_press.py
-    python check_profiles.py
-    python compare_paths.py
-    python verify_sources.py
+    python -m tests.test_press
+    python -m tests.check_profiles
+    python -m tests.compare_paths
+    python -m tests.verify_sources
 
 Trong thư mục pipeline, cài các gói và chạy lại nếu cần lấy bài từ URL. Dùng curl trên Linux hoặc curl.exe trên Windows. Chỉ tải bài có quyền truy cập và tuân thủ điều kiện của tòa soạn.
 

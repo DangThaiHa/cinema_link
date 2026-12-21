@@ -106,7 +106,7 @@ if (-not $ready) {
     throw 'Neo4j did not finish starting. Check its container logs with: docker logs cinemalink-neo4j'
 }
 
-Invoke-Checked $python @('-X', 'utf8', 'import_neo4j.py')
+Invoke-Checked $python @('-X', 'utf8', '-m', 'backend.import_neo4j')
 & $python '-X' 'utf8' 'app.py' '--live' '--open'
 if ($LASTEXITCODE -ne 0) {
     throw 'CinemaLink stopped with an error.'
