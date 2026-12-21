@@ -1,35 +1,33 @@
-# CinemaLink · Qwen3-4B
+# CinemaLink
 
-CinemaLink trả lời câu hỏi điện ảnh bằng tiếng Việt và hiển thị đường đi, nguồn báo, hồ sơ, PageRank trên đồ thị gốc và cộng đồng Leiden. Louvain được giữ để đối chiếu.
+## Giới thiệu dự án
 
-## Chạy Neo4j và Qwen3 trên Windows
+CinemaLink là ứng dụng web giúp người dùng tra cứu mối liên hệ giữa diễn viên, đạo diễn, tác phẩm và hãng phim. Dự án sử dụng dữ liệu từ các bài báo để xây dựng đồ thị tri thức điện ảnh. Trên đồ thị, mỗi nút đại diện cho một thực thể và mỗi cạnh mô tả một quan hệ cụ thể, chẳng hạn như diễn xuất, đạo diễn hoặc phát hành phim.
 
-Cài Python 3.12 x64, Docker Desktop và bật Docker. Giải nén ZIP, mở PowerShell trong thư mục chứa app.py và chạy
+Người dùng có thể đặt câu hỏi bằng tiếng Việt, chẳng hạn *“Ngô Thanh Vân và Gareth Edwards có liên hệ gì qua The Creator?”* Chatbot hiển thị vai trò của từng người trong phim cùng sơ đồ minh họa bên cạnh câu trả lời.
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Start_GraphRAG.ps1"
-```
+## Cấu trúc dự án
 
-Lần đầu cần Internet để tải Neo4j, các thư viện và Qwen3-4B-Q4_K_M.gguf (2,50 GB). Bộ khởi chạy kiểm tra SHA-256. Tệp qwen.gguf cũ không được chọn. Dữ liệu Neo4j nằm trong volume `cinemalink-neo4j-data`. Giữ tệp `.env.local` để truy cập lại cơ sở dữ liệu. Nếu một phiên bản khác đang chạy trên cùng cổng, hãy dừng phiên bản đó trước khi khởi động. Không đưa mật khẩu lên GitHub.
+| Thư mục hoặc tệp | Vai trò |
+| --- | --- |
+| [pipeline/](pipeline/) | Thu thập bài báo, tách nội dung và trích xuất quan hệ. |
+| [resolve.py](resolve.py), [names.csv](names.csv), [merges.csv](merges.csv) | Đối chiếu tên và hợp nhất các hồ sơ của cùng một thực thể. |
+| [data/](data/) | Lưu thông tin bài báo, tên thay thế, các cạnh, đoạn trích, điểm PageRank và cộng đồng. |
+| [import_neo4j.py](import_neo4j.py) | Nhập dữ liệu đồ thị vào Neo4j. |
+| [sna/](sna/), [smallworld.py](smallworld.py) | Phân tích cấu trúc mạng, phát hiện cộng đồng và khảo sát tính chất thế giới nhỏ. |
+| [app.py](app.py) | Chạy máy chủ web và cung cấp API cho giao diện. |
+| [engine.py](engine.py), [qwen3.py](qwen3.py) | Xử lý câu hỏi, truy vấn đồ thị, tìm đường và kết nối với Qwen3-4B. |
+| [profiles.py](profiles.py) | Tìm kiếm thực thể, tổng hợp hồ sơ và lấy các quan hệ trực tiếp. |
+| [index.html](index.html), [chat.js](chat.js) | Hiển thị giao diện trò chuyện. |
+| [explore.html](explore.html), [explore.js](explore.js) | Hiển thị trang tra cứu hồ sơ và bảng xếp hạng. |
+| [network.js](network.js), [orbit.js](orbit.js), [network.css](network.css) | Vẽ đồ thị tương tác ở chế độ 2D và 3D. |
+| [run_tests.py](run_tests.py) | Chạy các bài kiểm tra dữ liệu, truy vấn và chức năng tìm đường. |
 
-Mở http://127.0.0.1:8765 và kiểm tra nhãn Neo4j + Qwen3-4B. Thử “Ngô Thanh Vân và Gareth Edwards có liên hệ gì qua The Creator?”. Trang tra cứu nằm ở http://127.0.0.1:8765/explore.
+## Chức năng chính
 
-## Chạy nhanh bằng CSV
-
-```powershell
-py -3.12 app.py --open
-```
-
-Chế độ này không gọi Qwen hoặc Neo4j. Xem KIEM_TRA.md để đối chiếu kết quả.
-
-## Mạng quan hệ trong khung chat
-
-Nhập tên như “Ngô Thanh Vân” hoặc “The Creator” để mở mạng bên phải. Khi hỏi về phim chung hoặc đường nối, chọn **Theo câu trả lời** để xem các cạnh được dùng, hoặc **Quan hệ trực tiếp** để xem thêm các kết nối của nút đang chọn. Trên điện thoại, nhấn **Xem mạng quan hệ** bên dưới câu trả lời.
-
-Chọn nút để xem chỉ số, mở mạng của thực thể đó hoặc đặt chủ đề cho câu hỏi tiếp theo. Chọn số trên cạnh để đọc nguồn. Ký hiệu ×2 cho biết hai thực thể có hai quan hệ khác nhau.
-
-### Điều khiển đồ thị 3D
-
-Kéo để xoay, dùng con lăn hoặc hai ngón tay để thu phóng từ 35% đến 500%. Giữ Shift khi kéo hoặc di chuyển hai ngón tay để dịch khung nhìn. Nút ↺ đưa đồ thị về vị trí ban đầu, nút ⛶ mở rộng vùng xem. Khi đồ thị có tiêu điểm, có thể dùng phím mũi tên, +, - và Home.
-
-Chế độ 3D hiển thị toàn bộ các nút liên quan trực tiếp đến thực thể đã chọn hoặc đường đi của câu trả lời. Khi nhãn chồng nhau, một số tên sẽ ẩn. Di chuột lên nút, chọn nút hoặc phóng to để xem. Vị trí trong không gian dùng để sắp xếp hình, không biểu thị độ mạnh của quan hệ. Chế độ 2D chia trang cho những mạng có nhiều nút.
+- **Tra cứu hồ sơ.** Tìm người hoặc phim theo tên và các cách viết khác nhau. Khi có nhiều hồ sơ trùng tên, người dùng có thể xem tác phẩm liên quan để chọn đúng đối tượng.
+- **Hỏi đáp bằng tiếng Việt.** Chatbot GraphRAG truy xuất các quan hệ trên đồ thị để trả lời câu hỏi về dàn diễn viên, vai trò trong phim và những người từng hợp tác.
+- **Tìm đường giữa các diễn viên.** Thuật toán tìm kiếm theo chiều rộng (BFS) tìm đường ngắn nhất qua các phim và bạn diễn. Người dùng có thể chỉ định một diễn viên trung gian.
+- **Khám phá đồ thị.** Chuyển giữa các quan hệ trong câu trả lời và toàn bộ quan hệ trực tiếp của một nút. Người dùng có thể xoay, thu phóng và chọn nút để xem hồ sơ.
+- **Đối chiếu thông tin.** Chọn một cạnh để đọc đoạn trích và mở bài báo gốc.
+- **Phân tích mạng.** Xếp hạng thực thể bằng PageRank, phát hiện cộng đồng bằng Leiden, so sánh với Louvain và xác định phần lõi của mạng bằng k-core.
